@@ -1,0 +1,12 @@
+{
+  "run_name": "mnist_krum_signflip_20",
+  "seed": 42,
+  "dataset": "mnist",
+  "partition": "iid",
+  "aggregator": "krum",
+  "malicious_clients": [
+    0,
+    7
+  ],
+  "device": "cpu"
+}

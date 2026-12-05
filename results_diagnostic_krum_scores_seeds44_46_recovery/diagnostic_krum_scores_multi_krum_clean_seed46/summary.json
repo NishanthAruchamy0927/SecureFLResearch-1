@@ -1,0 +1,9 @@
+{
+  "run_name": "diagnostic_krum_scores_multi_krum_clean_seed46",
+  "seed": 46,
+  "dataset": "mnist",
+  "partition": "iid",
+  "aggregator": "multi_krum",
+  "malicious_clients": [],
+  "device": "cpu"
+}

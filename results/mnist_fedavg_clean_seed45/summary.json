@@ -1,0 +1,9 @@
+{
+  "run_name": "mnist_fedavg_clean_seed45",
+  "seed": 45,
+  "dataset": "mnist",
+  "partition": "iid",
+  "aggregator": "fedavg",
+  "malicious_clients": [],
+  "device": "cpu"
+}

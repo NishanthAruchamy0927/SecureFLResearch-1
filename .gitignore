@@ -1,0 +1,41 @@
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Frontend dependencies and build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.astro/
+
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+
+# Local datasets (retain dataset identity manifests)
+data/raw/
+data/processed/
+
+# Temporary and generated files
+*.log
+reports/generated/
+.DS_Store
+Thumbs.db
+
+# Generated build/package metadata
+*.egg-info/
+*.tsbuildinfo/
+
+# TypeScript build cache
+*.tsbuildinfo

@@ -1,0 +1,9 @@
+{
+  "run_name": "mnist_iid_fedavg_smoke",
+  "seed": 42,
+  "dataset": "mnist",
+  "partition": "iid",
+  "aggregator": "fedavg",
+  "malicious_clients": [],
+  "device": "cpu"
+}

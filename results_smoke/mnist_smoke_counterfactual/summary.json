@@ -1,0 +1,22 @@
+{
+  "run_name": "mnist_smoke_counterfactual",
+  "seed": 43,
+  "dataset": "mnist",
+  "partition": "iid",
+  "aggregator": "fedavg",
+  "malicious_clients": [],
+  "device": "cpu",
+  "actual_malicious_fraction": 0.0,
+  "assumed_byzantine_count": 0,
+  "attack_type": "none",
+  "clients_per_round": 2,
+  "num_clients": 2,
+  "config_sha256": "91ca82453f295330772f1e28964f3ed63de91eb283a7cce883f0b78910203c73",
+  "source_sha256": "cc95b550c3dbc90d9201a6155ed6a18aeb3eea551ebd7686c8cceb7d7de74a91",
+  "started_at_utc": "2026-12-04T14:39:12.523468+00:00",
+  "finished_at_utc": "2026-12-04T14:41:36.755534+00:00",
+  "runtime_seconds": 144.235,
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "torch_version": "2.15.0+cpu"
+}

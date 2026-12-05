@@ -1,0 +1,25 @@
+{
+  "run_name": "pilot_mnist_krum_scaled_sign_flip_seed43",
+  "seed": 43,
+  "dataset": "mnist",
+  "partition": "iid",
+  "aggregator": "krum",
+  "malicious_clients": [
+    4,
+    6
+  ],
+  "device": "cpu",
+  "actual_malicious_fraction": 0.2,
+  "assumed_byzantine_count": 2,
+  "attack_type": "scaled_sign_flip",
+  "clients_per_round": 10,
+  "num_clients": 10,
+  "config_sha256": "9a986a222f0ff2e075ae6c64452a58bdb0429f9f9947218903463e78ff0fa88d",
+  "source_sha256": "cc95b550c3dbc90d9201a6155ed6a18aeb3eea551ebd7686c8cceb7d7de74a91",
+  "started_at_utc": "2026-12-04T18:39:08.707362+00:00",
+  "finished_at_utc": "2026-12-04T18:43:52.109553+00:00",
+  "runtime_seconds": 283.391,
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "torch_version": "2.15.0+cpu"
+}

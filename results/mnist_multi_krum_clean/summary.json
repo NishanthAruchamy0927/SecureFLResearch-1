@@ -1,0 +1,9 @@
+{
+  "run_name": "mnist_multi_krum_clean",
+  "seed": 42,
+  "dataset": "mnist",
+  "partition": "iid",
+  "aggregator": "multi_krum",
+  "malicious_clients": [],
+  "device": "cpu"
+}

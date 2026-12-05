@@ -1,0 +1,54 @@
+{
+  "version": "pilot-multi-krum-m6-v1",
+  "status": "configured_not_executed",
+  "conditions": [
+    "identity",
+    "none",
+    "scaled_sign_flip",
+    "sign_flip"
+  ],
+  "seeds": [
+    43,
+    44
+  ],
+  "clients_per_round": 10,
+  "f_assumed": 2,
+  "m": 6,
+  "output_dir": "results_pilot_mk_m6",
+  "generator": "scripts/generate_pilot_mk_m6_configs.py",
+  "generator_sha256": "13b739aa969c1ea3aae57c80bfd79cc0e26f2244743d2bed7f541d124296b508",
+  "configs": [
+    {
+      "file": "pilot_mnist_multi_krum_m6_identity_seed43.yaml",
+      "sha256": "beb9884fba19af5543cabb55c48809cd798f62d72a5c47aebd3230c77005ffd3"
+    },
+    {
+      "file": "pilot_mnist_multi_krum_m6_none_seed43.yaml",
+      "sha256": "25e600723d2d49e6d1d7dd03112805271652fc73b798889a1133a78da4b88b6a"
+    },
+    {
+      "file": "pilot_mnist_multi_krum_m6_scaled_sign_flip_seed43.yaml",
+      "sha256": "406fe6462253b2f0b9e39cc921a60e1898b9b43017129cfd5104de81fe1aa215"
+    },
+    {
+      "file": "pilot_mnist_multi_krum_m6_sign_flip_seed43.yaml",
+      "sha256": "d2c98581f3fa0790e80cefd3f322625afdff575adbfad11768069897a7d43b3b"
+    },
+    {
+      "file": "pilot_mnist_multi_krum_m6_identity_seed44.yaml",
+      "sha256": "e42c10bb2773636d8d5b115f4607bcb60443dc21bac06be0cfeba5dc983334ce"
+    },
+    {
+      "file": "pilot_mnist_multi_krum_m6_none_seed44.yaml",
+      "sha256": "8ff262fcc8ed1e5c3c3d05dc06445e71b6446330be381f2aca7b40650ca95fb1"
+    },
+    {
+      "file": "pilot_mnist_multi_krum_m6_scaled_sign_flip_seed44.yaml",
+      "sha256": "3d2b0b5cd7c474ec564d5335cba21f57a4673e900298496681485dc2144614bd"
+    },
+    {
+      "file": "pilot_mnist_multi_krum_m6_sign_flip_seed44.yaml",
+      "sha256": "1a7423fc4dddd07523ea48e205f4977fc4ba6723e2d853e081ab18805dc13900"
+    }
+  ]
+}

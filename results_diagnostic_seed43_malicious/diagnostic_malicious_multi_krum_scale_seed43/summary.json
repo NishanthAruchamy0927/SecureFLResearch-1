@@ -1,0 +1,12 @@
+{
+  "run_name": "diagnostic_malicious_multi_krum_scale_seed43",
+  "seed": 43,
+  "dataset": "mnist",
+  "partition": "iid",
+  "aggregator": "multi_krum",
+  "malicious_clients": [
+    4,
+    6
+  ],
+  "device": "cpu"
+}

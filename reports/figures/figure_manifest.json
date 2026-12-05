@@ -1,0 +1,69 @@
+{
+  "created_for": "SecureFL MNIST research figures",
+  "input_files": {
+    "reports\\final_verified_metrics_4seeds.csv": {
+      "sha256": "29f356aaa210b7f6566292367bb2452012ba076eecfdba75f39cf67c1e0cfcaf",
+      "records": 96
+    },
+    "reports\\final_verified_krum_scores_4seeds.csv": {
+      "sha256": "6e80a86e1819dba90607476dfb5ff6b72a88df91440e7e702a91f5cc13bb6f4a",
+      "records": 960
+    }
+  },
+  "script": {
+    "path": "scripts\\create_final_research_figures.py",
+    "sha256": "23fda06f51188a3e5fbc4f432b674821efa2a9a7c7875ea1b9e0085366a6ad07"
+  },
+  "environment": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "scipy": "1.17.1"
+  },
+  "methodology": {
+    "seeds": [
+      43,
+      44,
+      45,
+      46
+    ],
+    "attack_condition_shown": "signflip",
+    "other_attack_conditions": "Verified identical evaluation metrics at seed level",
+    "performance_error_bars": "Mean \u00b1 sample SD across four seeds",
+    "paired_effect_intervals": "95% paired t interval, df=3",
+    "diagnostic_attack_rows": "One representative attack condition per seed, aggregator and round"
+  },
+  "outputs": [
+    {
+      "path": "reports\\figures\\figure1_training_performance.png",
+      "bytes": 416461,
+      "sha256": "5085564c68f6eb22bd77e5c8318088443db809808a587a7907a90e9256f0c9fb"
+    },
+    {
+      "path": "reports\\figures\\figure1_training_performance.pdf",
+      "bytes": 22403,
+      "sha256": "5aaec44debaf69e6a865ccea177b530352bd53305871a0b568af21634e200f6f"
+    },
+    {
+      "path": "reports\\figures\\figure2_paired_attack_effects.png",
+      "bytes": 240266,
+      "sha256": "f3f0f564d26f5bde362b74f915de569b2833d845a88df81e154b4565ff54a9a5"
+    },
+    {
+      "path": "reports\\figures\\figure2_paired_attack_effects.pdf",
+      "bytes": 22013,
+      "sha256": "0320a0d158b0abdbfe1154aa7635fba616652006cb240dbd6a34603f85396c5f"
+    },
+    {
+      "path": "reports\\figures\\figure3_krum_diagnostics.png",
+      "bytes": 160107,
+      "sha256": "30a78811852c1a68960d3080118663970af4a0a28a57dda1f4961c77abfd1dd7"
+    },
+    {
+      "path": "reports\\figures\\figure3_krum_diagnostics.pdf",
+      "bytes": 18922,
+      "sha256": "87db60c8fe16a1cd0bc60c8d17fbd28f5d18e2377ad767b5a8645e28dc33fad7"
+    }
+  ]
+}

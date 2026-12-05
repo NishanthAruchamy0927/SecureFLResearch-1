@@ -1,0 +1,98 @@
+{
+  "dataset_name": "SecureFL four-seed verified analysis dataset",
+  "created_from": "read-only source experiment and diagnostic reports",
+  "seeds": [
+    43,
+    44,
+    45,
+    46
+  ],
+  "aggregators": [
+    "krum",
+    "multi_krum"
+  ],
+  "conditions": [
+    "clean",
+    "signflip",
+    "scale",
+    "labelflip"
+  ],
+  "rounds": [
+    1,
+    2,
+    3
+  ],
+  "client_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "canonical_metrics": {
+    "file": "final_verified_metrics_4seeds.csv",
+    "records": 96,
+    "source_type": "original experiment results",
+    "source_files": {
+      "results/mnist_krum_clean_seed43/metrics.csv": "6da7f0cf873521401321c1b90a556f4a8093a4da30142b57da1b39e9dcfa6c1b",
+      "results/mnist_krum_signflip_20_seed43/metrics.csv": "699ca62aead2331f5986bc23611fed4a7159067df003ab7293bedf7deab3616b",
+      "results/mnist_krum_scale_20_seed43/metrics.csv": "699ca62aead2331f5986bc23611fed4a7159067df003ab7293bedf7deab3616b",
+      "results/mnist_krum_labelflip_20_seed43/metrics.csv": "699ca62aead2331f5986bc23611fed4a7159067df003ab7293bedf7deab3616b",
+      "results/mnist_multi_krum_clean_seed43/metrics.csv": "3bac0466b31296c4bfb151994cb45d983435a72d9fd6ba39aae5f0bca035f801",
+      "results/mnist_multi_krum_signflip_20_seed43/metrics.csv": "b9d1abe25759a446e2693e1547daa98e7f9eea2e138a00cc5a0e0aa25565b26c",
+      "results/mnist_multi_krum_scale_20_seed43/metrics.csv": "b9d1abe25759a446e2693e1547daa98e7f9eea2e138a00cc5a0e0aa25565b26c",
+      "results/mnist_multi_krum_labelflip_20_seed43/metrics.csv": "b9d1abe25759a446e2693e1547daa98e7f9eea2e138a00cc5a0e0aa25565b26c",
+      "results/mnist_krum_clean_seed44/metrics.csv": "5a28ed79c31a47a5c33f80097866d3eb15dffc178a09a859cb000960a319781a",
+      "results/mnist_krum_signflip_20_seed44/metrics.csv": "dc67815aef013a1339466306f665fa5255000ff1d22a18b0999953a59e83c7f6",
+      "results/mnist_krum_scale_20_seed44/metrics.csv": "dc67815aef013a1339466306f665fa5255000ff1d22a18b0999953a59e83c7f6",
+      "results/mnist_krum_labelflip_20_seed44/metrics.csv": "dc67815aef013a1339466306f665fa5255000ff1d22a18b0999953a59e83c7f6",
+      "results/mnist_multi_krum_clean_seed44/metrics.csv": "90bc779ec1e80fb3ecad39f64baf929b5fde39ae89c914b2429fcd38915024b1",
+      "results/mnist_multi_krum_signflip_20_seed44/metrics.csv": "3dddcbc28295b1db626d4794dc54fbae48da69f2f49e45bedb4c90b056367a0a",
+      "results/mnist_multi_krum_scale_20_seed44/metrics.csv": "3dddcbc28295b1db626d4794dc54fbae48da69f2f49e45bedb4c90b056367a0a",
+      "results/mnist_multi_krum_labelflip_20_seed44/metrics.csv": "3dddcbc28295b1db626d4794dc54fbae48da69f2f49e45bedb4c90b056367a0a",
+      "results/mnist_krum_clean_seed45/metrics.csv": "6fa19a95f3e89cad42b77f27d6cb9c8d9fda4d22eedf8f5d6971a3c8979fa22c",
+      "results/mnist_krum_signflip_20_seed45/metrics.csv": "4cf4c584a466524de57f3778bc5eb721b0547a97d02d6131340b8e675e8afc93",
+      "results/mnist_krum_scale_20_seed45/metrics.csv": "4cf4c584a466524de57f3778bc5eb721b0547a97d02d6131340b8e675e8afc93",
+      "results/mnist_krum_labelflip_20_seed45/metrics.csv": "4cf4c584a466524de57f3778bc5eb721b0547a97d02d6131340b8e675e8afc93",
+      "results/mnist_multi_krum_clean_seed45/metrics.csv": "aee9231a2c7843d519b15fad31ff40afa41af98c0630ed5f72264339097fdc17",
+      "results/mnist_multi_krum_signflip_20_seed45/metrics.csv": "e03dd55135c4eb5351bc579ae523c5689ffe410f9775f6a98695acd16505624d",
+      "results/mnist_multi_krum_scale_20_seed45/metrics.csv": "e03dd55135c4eb5351bc579ae523c5689ffe410f9775f6a98695acd16505624d",
+      "results/mnist_multi_krum_labelflip_20_seed45/metrics.csv": "e03dd55135c4eb5351bc579ae523c5689ffe410f9775f6a98695acd16505624d",
+      "results/mnist_krum_clean_seed46/metrics.csv": "da54b71fbfff35e48af7991d61bcbe650b8b79c60daa4a15268db120c85f415d",
+      "results/mnist_krum_signflip_20_seed46/metrics.csv": "870d295dbeb0e0a2f9d230febd56fe89cd8f494042487e0bcc003fa65de08aa6",
+      "results/mnist_krum_scale_20_seed46/metrics.csv": "870d295dbeb0e0a2f9d230febd56fe89cd8f494042487e0bcc003fa65de08aa6",
+      "results/mnist_krum_labelflip_20_seed46/metrics.csv": "870d295dbeb0e0a2f9d230febd56fe89cd8f494042487e0bcc003fa65de08aa6",
+      "results/mnist_multi_krum_clean_seed46/metrics.csv": "7f0b2a3f9ceb771adeb4864add6089d3adfb518ee9520d83ac736cb5188abf76",
+      "results/mnist_multi_krum_signflip_20_seed46/metrics.csv": "7d11e75c02d853c03164066a0ae2a894f451546fdc4065433d9508319c66d4e2",
+      "results/mnist_multi_krum_scale_20_seed46/metrics.csv": "7d11e75c02d853c03164066a0ae2a894f451546fdc4065433d9508319c66d4e2",
+      "results/mnist_multi_krum_labelflip_20_seed46/metrics.csv": "7d11e75c02d853c03164066a0ae2a894f451546fdc4065433d9508319c66d4e2"
+    },
+    "sha256": "29f356aaa210b7f6566292367bb2452012ba076eecfdba75f39cf67c1e0cfcaf"
+  },
+  "diagnostic_scores": {
+    "file": "final_verified_krum_scores_4seeds.csv",
+    "records": 960,
+    "groups": 96,
+    "source_files": {
+      "reports/seed43_krum_scores.csv": "8c26b835cebb2617ee51d076a41911fa2999f0339e996091fa796974532bd0d2",
+      "reports/krum_scores_seeds44_46_recovery.csv": "57ad783648623efdae82568e07b4b471cfe9b5932b37f96135453f0bfff46a93"
+    },
+    "sha256": "6e80a86e1819dba90607476dfb5ff6b72a88df91440e7e702a91f5cc13bb6f4a"
+  },
+  "validation": {
+    "metric_unique_keys": true,
+    "metric_round_coverage": true,
+    "score_unique_keys": true,
+    "score_groups_have_all_10_clients": true,
+    "score_groups_have_ranks_1_to_10": true,
+    "malicious_labels_match_expected_seed_ids": true,
+    "no_malicious_client_selected": true,
+    "selected_counts_match_flags": true,
+    "all_scores_finite": true
+  }
+}

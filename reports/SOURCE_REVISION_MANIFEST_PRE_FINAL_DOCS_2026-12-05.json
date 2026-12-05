@@ -1,0 +1,843 @@
+{
+  "manifest_type": "SecureFLResearch source-content revision",
+  "schema_version": 1,
+  "created_at_utc": "2026-12-05T09:36:27.191854+00:00",
+  "source_revision": "content-addressed snapshot; no VCS revision available",
+  "scope": {
+    "included_extensions": [
+      ".cfg",
+      ".css",
+      ".html",
+      ".ini",
+      ".js",
+      ".json",
+      ".jsx",
+      ".lock",
+      ".md",
+      ".ps1",
+      ".py",
+      ".pyi",
+      ".sh",
+      ".toml",
+      ".ts",
+      ".tsx",
+      ".txt",
+      ".yaml",
+      ".yml"
+    ],
+    "excluded_categories": [
+      "version-control, editor, cache, build, and virtual-environment directories",
+      "root-level result and backup trees, generated output trees, and reports/generated",
+      "raw and processed dataset bytes",
+      "secret-named and machine-local files, including environment files and key material",
+      "dataset/source manifest snapshots and the self-referential reproducibility report"
+    ]
+  },
+  "aggregate_sha256": "fc8633f9252e548d3f0a42830e2ff3718cba47e72f9cdbe771d88e987f58feb5",
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "f9a8bcc56c5e745f537d7f6b7dd30f51f0eec73958ad56a2e01227210eebcbaf"
+    },
+    {
+      "path": "MULTI_KRUM_PARAMETER_DECISION.md",
+      "sha256": "9254ae223618081675c3cff4b9c71cb9231971b2f9a8f85f9d60a9b3fe1214a4"
+    },
+    {
+      "path": "PROJECT_COMPLETION_TRACKER.md",
+      "sha256": "d7cbd1aef3eecb620af756ca369bc94546197fafd2b70ff6a406b407a11bf9b9"
+    },
+    {
+      "path": "README.md",
+      "sha256": "0f3462f8ce2f7ccba909e2ce4abccfc814fe28e04bc83d247a519b9520e3039e"
+    },
+    {
+      "path": "configs/cifar10_dirichlet.yaml",
+      "sha256": "0e9fdd9680a9ea7c06b53edd621d71c3a6590cead3917002263d8832783301e2"
+    },
+    {
+      "path": "configs/mnist_fedavg_clean_seed43.yaml",
+      "sha256": "414981f3fde7febe8d598ff8f73cd53d7aa3ce0e66394d6f9e4303badc659498"
+    },
+    {
+      "path": "configs/mnist_fedavg_clean_seed44.yaml",
+      "sha256": "5a690a48bb87591c4234e5393ee39977b83d82700c0d9386b376bfdc416d2961"
+    },
+    {
+      "path": "configs/mnist_fedavg_clean_seed45.yaml",
+      "sha256": "81c05c8bbc0aa142ff4fba2f0683c2e9f7acbaa28a8e3325dc2aad019d0974ba"
+    },
+    {
+      "path": "configs/mnist_fedavg_clean_seed46.yaml",
+      "sha256": "f72a03299de302353be90f1ea3bb5c8bf63fbf1fe87f04cb6edd59de50f706ab"
+    },
+    {
+      "path": "configs/mnist_fedavg_labelflip_20.yaml",
+      "sha256": "350eb65cb04063a7f464f0b21d9aa5af0bf9628be3ce6df45c2af3db14d704ed"
+    },
+    {
+      "path": "configs/mnist_fedavg_labelflip_20_seed43.yaml",
+      "sha256": "1801995321d5ed4645ec659c35d90352d648c817a96526471bde254517b31df9"
+    },
+    {
+      "path": "configs/mnist_fedavg_labelflip_20_seed44.yaml",
+      "sha256": "5859ed09fa264f29ee5371e5de1620a61c05666618494fe02d7bfd37eabdd0bd"
+    },
+    {
+      "path": "configs/mnist_fedavg_labelflip_20_seed45.yaml",
+      "sha256": "7097f01ba906eef611330db6143071eb0124fb87c896f6c34362ca42178ee5df"
+    },
+    {
+      "path": "configs/mnist_fedavg_labelflip_20_seed46.yaml",
+      "sha256": "bf0ed2ae3d4ce4fd7110946c7fb016d92b36a71cca729212a198a3c7e1eb186d"
+    },
+    {
+      "path": "configs/mnist_fedavg_scale_20.yaml",
+      "sha256": "d649d6745257f3d1a1fc84652571f11bad8070a8e005bc100f28d974c6770d1f"
+    },
+    {
+      "path": "configs/mnist_fedavg_scale_20_seed43.yaml",
+      "sha256": "d5bc05a422a5588caf2d5196898859b0b1dbcbde6ad7c01ab9785c791338b7dc"
+    },
+    {
+      "path": "configs/mnist_fedavg_scale_20_seed44.yaml",
+      "sha256": "63b0e6aed7dfa9227017a9a0ff2f4d31f0a3d6472ad9e32f4f88157f6945b6d3"
+    },
+    {
+      "path": "configs/mnist_fedavg_scale_20_seed45.yaml",
+      "sha256": "c52259a7696e489df847056ea7fbd5638d490f60c0bb2052068bfe36f6da80fe"
+    },
+    {
+      "path": "configs/mnist_fedavg_scale_20_seed46.yaml",
+      "sha256": "b57ee59ecf35c8755da526d887ac38c7762f8b140447c83690802d3f7d2e856b"
+    },
+    {
+      "path": "configs/mnist_fedavg_signflip_20.yaml",
+      "sha256": "a5f2c11c43ac51baf5f534cd7cd2e53b9d4017c876a01bc3231d69627a0fb454"
+    },
+    {
+      "path": "configs/mnist_fedavg_signflip_20_seed43.yaml",
+      "sha256": "ca480c4c4d3cdfbe810545e5ed97cd0bc7072543862343c78b11d30f0259c9f5"
+    },
+    {
+      "path": "configs/mnist_fedavg_signflip_20_seed44.yaml",
+      "sha256": "9a7c31b873b886f8b7513b8909193e6f419fc47039992d70c393477911371419"
+    },
+    {
+      "path": "configs/mnist_fedavg_signflip_20_seed45.yaml",
+      "sha256": "d23e7c30a7f7ed464f843adfc430362562ff203e6935dcd4932b81dd207c3885"
+    },
+    {
+      "path": "configs/mnist_fedavg_signflip_20_seed46.yaml",
+      "sha256": "3f2726ee3af344f3a83ff0efdb1e5834bef20e4b0fc8df7f0beac83205799a29"
+    },
+    {
+      "path": "configs/mnist_fedprox_clean.yaml",
+      "sha256": "d8a0675a9f2edcb1e9a5109e3d242f7a9c7eddc8acfa8997f1f8101688a24d6e"
+    },
+    {
+      "path": "configs/mnist_iid.yaml",
+      "sha256": "47f65e2c2fe36408a919c3b03c0a797e755370beb63c3d2b8085c7030149490f"
+    },
+    {
+      "path": "configs/mnist_iid_corrected_smoke.yaml",
+      "sha256": "9a8111fa09025552db8902576fdf3deba11b5c776c984c1dbcbb254b5f8ffd6f"
+    },
+    {
+      "path": "configs/mnist_krum_clean.yaml",
+      "sha256": "efafb16a1c5cffefb6ea7cd5c06739600bec668e2ac7bb8a75623ac3992089a3"
+    },
+    {
+      "path": "configs/mnist_krum_clean_seed43.yaml",
+      "sha256": "52e1e0a1280e84aa5f5556be8329a30912d706947b90b308acd2906d8bf2fb98"
+    },
+    {
+      "path": "configs/mnist_krum_clean_seed44.yaml",
+      "sha256": "672e94b66eb958cce71c6b22fb832dc4723952283285c5fb02884e26de7c58bc"
+    },
+    {
+      "path": "configs/mnist_krum_clean_seed45.yaml",
+      "sha256": "9c16b525442b7c6327e89e8b6fb4237c2f59b7b9bfd8caf85de770498b2053da"
+    },
+    {
+      "path": "configs/mnist_krum_clean_seed46.yaml",
+      "sha256": "e572596c59e753f650cb7e992b7399fa5f6043d13d95d73f29c255f9bdbe1b82"
+    },
+    {
+      "path": "configs/mnist_krum_labelflip_20.yaml",
+      "sha256": "f51c827bc142226256e32da3e051cd3e216faa62ea7f4c6aa9badffd9767d50f"
+    },
+    {
+      "path": "configs/mnist_krum_labelflip_20_seed43.yaml",
+      "sha256": "371ba446e028ba30e5bb5f41c7c273cd20baaaa1bdc249f17b3888190fc5882a"
+    },
+    {
+      "path": "configs/mnist_krum_labelflip_20_seed44.yaml",
+      "sha256": "331da0bf718e7ad9a38a19de6a953917516661c86589c61e6dd8aca858fe3608"
+    },
+    {
+      "path": "configs/mnist_krum_labelflip_20_seed45.yaml",
+      "sha256": "48c182356ed5b80509c00553e465caa2b84d9f2a1e6e7ef84bbb3f021249e6d9"
+    },
+    {
+      "path": "configs/mnist_krum_labelflip_20_seed46.yaml",
+      "sha256": "30a2b0fd0e99f538d04d509aa3e4b76156b35cff3559d3d3635ca14dfaf57aec"
+    },
+    {
+      "path": "configs/mnist_krum_scale_20.yaml",
+      "sha256": "c4c5d7547a8cc72b4bb0c5d578148e1a5cdbe5dbb31d19cfb16f7fc7a8838f89"
+    },
+    {
+      "path": "configs/mnist_krum_scale_20_seed43.yaml",
+      "sha256": "579c3e2d453e3758f53d80294b869dad7eec46f11c30677ec533123abd9c2a30"
+    },
+    {
+      "path": "configs/mnist_krum_scale_20_seed44.yaml",
+      "sha256": "92ec7a152604cd6d2dbf903953f2bf3841e91bc6657777b14d10351a709aae84"
+    },
+    {
+      "path": "configs/mnist_krum_scale_20_seed45.yaml",
+      "sha256": "186f612d1e8b663f1c2ba02d35367f8a78427a38894b62ea6ae52b2a45d80385"
+    },
+    {
+      "path": "configs/mnist_krum_scale_20_seed46.yaml",
+      "sha256": "345b621faa68a52e1a7d8f711e90206e711471ea23d8a93397866bf74c7c10ab"
+    },
+    {
+      "path": "configs/mnist_krum_signflip_20.yaml",
+      "sha256": "bb28cfa5aba64994960e61f20aa9bf5363c5a57a77ffd81e686b7153eb0e2f01"
+    },
+    {
+      "path": "configs/mnist_krum_signflip_20_seed43.yaml",
+      "sha256": "284c640b9e1aa8cec7514e5248aed8cd9eaf6a898826bb90d7cf7684e796bce4"
+    },
+    {
+      "path": "configs/mnist_krum_signflip_20_seed44.yaml",
+      "sha256": "5d02bff8fac382f72874dd72b4815fb5da536dfbc786d75cecf3ebff23836783"
+    },
+    {
+      "path": "configs/mnist_krum_signflip_20_seed45.yaml",
+      "sha256": "c08bb2274f915ea463cd57108c421a4286e1849363a8817247b1d81f3b3bff14"
+    },
+    {
+      "path": "configs/mnist_krum_signflip_20_seed46.yaml",
+      "sha256": "cdadcf704893512ad5e95872f50617d43c32bc211931a050715d46f4526a0842"
+    },
+    {
+      "path": "configs/mnist_multi_krum_clean.yaml",
+      "sha256": "a773163c9581e34379ba079e7f615675573cc8cfe05e1783a41afce3d187c418"
+    },
+    {
+      "path": "configs/mnist_multi_krum_clean_seed43.yaml",
+      "sha256": "b880a9f160ca5e5fa87ab792efef51bd77feb2a4703f8b836fe22331c0c4509c"
+    },
+    {
+      "path": "configs/mnist_multi_krum_clean_seed44.yaml",
+      "sha256": "8fb9bf9857758be9c21cd2baa429567e841589fd9a8d082285147961194a87ca"
+    },
+    {
+      "path": "configs/mnist_multi_krum_clean_seed45.yaml",
+      "sha256": "1362001b4579e0edea2fa577ac3e61c3d9f8d637b759db5c211bd4a15bca5e0a"
+    },
+    {
+      "path": "configs/mnist_multi_krum_clean_seed46.yaml",
+      "sha256": "ea7a59d6d2fcc273db6bafe69841c2679b1f99351305f6470781542f336a29bf"
+    },
+    {
+      "path": "configs/mnist_multi_krum_labelflip_20.yaml",
+      "sha256": "d53735e05df52a0133e84cd91df85e03bba372578d2b9bf4f48bf0f92183a832"
+    },
+    {
+      "path": "configs/mnist_multi_krum_labelflip_20_seed43.yaml",
+      "sha256": "6b25cff32365f9079b58a46a564a09d694e0bc32780a7dd9b9f12ddd01dc5525"
+    },
+    {
+      "path": "configs/mnist_multi_krum_labelflip_20_seed44.yaml",
+      "sha256": "167117f6b9e8cac60fb777a89a586cd49714cfd195bc747831a8b9b74f11cab4"
+    },
+    {
+      "path": "configs/mnist_multi_krum_labelflip_20_seed45.yaml",
+      "sha256": "29cf674d159b6f4ae4a04029dddcd19e82d34e460f3c1ab61760b03fe664a5c4"
+    },
+    {
+      "path": "configs/mnist_multi_krum_labelflip_20_seed46.yaml",
+      "sha256": "79ad256d4cdc34cbd22122ff281dcba9658d959b97e154962a09300a9032d1fa"
+    },
+    {
+      "path": "configs/mnist_multi_krum_scale_20.yaml",
+      "sha256": "f11eec82aed63ea55131b67f6e9dfb5d275969c4e3555b7f5dd43cbb496d0e7b"
+    },
+    {
+      "path": "configs/mnist_multi_krum_scale_20_seed43.yaml",
+      "sha256": "0deb535f828177532e07b306b6d509196766bf4001f7534bfec7c5f72ac832ab"
+    },
+    {
+      "path": "configs/mnist_multi_krum_scale_20_seed44.yaml",
+      "sha256": "987fa2c301c70dcb54ffef230105dfc09eb14f27e36dd9d72efaf21907becc89"
+    },
+    {
+      "path": "configs/mnist_multi_krum_scale_20_seed45.yaml",
+      "sha256": "4cb7f62c0e416c83938b64524baffc17cfcfcebb6ed4e178bc5f43f9bba4cea7"
+    },
+    {
+      "path": "configs/mnist_multi_krum_scale_20_seed46.yaml",
+      "sha256": "5eba85f7ba9cee3a1b2aa88280c874af4faae5ce4c23c921b656501568935292"
+    },
+    {
+      "path": "configs/mnist_multi_krum_signflip_20.yaml",
+      "sha256": "c972140ee78e075686dd228dfeb5ff7436913b5929ce3ae962e5055e793a2d52"
+    },
+    {
+      "path": "configs/mnist_multi_krum_signflip_20_seed43.yaml",
+      "sha256": "13fcf75bca34ae9cc73d84dbcb14b3a06367e6b9ea4fa321afe75715fcd668d6"
+    },
+    {
+      "path": "configs/mnist_multi_krum_signflip_20_seed44.yaml",
+      "sha256": "50053c750359f5ecf63a40b2c44666c934020e3f21f6f7d43594f204d07e9e48"
+    },
+    {
+      "path": "configs/mnist_multi_krum_signflip_20_seed45.yaml",
+      "sha256": "216a3e59313ef8a40de1c524849d964250426eb0c7590c8cd9aeb149c952db02"
+    },
+    {
+      "path": "configs/mnist_multi_krum_signflip_20_seed46.yaml",
+      "sha256": "038c5870b8209f1a72d83045c084ae8644b1a5659e9eb45545ef67ab0ba3868e"
+    },
+    {
+      "path": "configs/mnist_non_iid_attack.yaml",
+      "sha256": "f2e77ae2e9598ceee746d710b5718b5c2d049e5fa93806b4a1e0019a3725e740"
+    },
+    {
+      "path": "configs/mnist_smoke_counterfactual.yaml",
+      "sha256": "3410d63e4dbcf8dd9bfec4c08b26eb04d4e1ea6e3e45183d971d7bc5e89af69a"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_identity_seed43.yaml",
+      "sha256": "2664ff81d25094407014f67f1630856383b8995d11b1b8c996724bcce7f02c8a"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_identity_seed44.yaml",
+      "sha256": "6f269f014397f22575a835bf779f5405ec0b584d56f7c991f22dfc3dd21c7733"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_none_seed43.yaml",
+      "sha256": "c967c36164f1fc2d6a7a979f7da5bfb5dae4f88dfa1323e51517534f442088b1"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_none_seed44.yaml",
+      "sha256": "0dd200dab3b592a15d45f56b327041a0edc1318e81e4a383e23d7e469ea66d83"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_scaled_sign_flip_seed43.yaml",
+      "sha256": "dbba5f0632b5225196d5d0287ae5a96c5102acc8a5c8f41b5bfb1835a6bcff26"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_scaled_sign_flip_seed44.yaml",
+      "sha256": "908ce25c42a2ab73c4055a4da3aedf495e429036202e5b9ff15ecded818bea4c"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_sign_flip_seed43.yaml",
+      "sha256": "ad06a990513f537736189f4505dbba3350ca32d43edfff609b8104abbbcb7e8a"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_sign_flip_seed44.yaml",
+      "sha256": "30008c18da9d7900a351a2880026a1b060faff18d31905acc1f123fcbcfcfdee"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_identity_seed43.yaml",
+      "sha256": "af051304bc58d1e41150c0f1c7ce6b6a5305ab81b07024553a42c2932add2509"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_identity_seed44.yaml",
+      "sha256": "4899c53fdf4764ea89f171298d8bd99378d56f6d60b592273fdf447930209c63"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_none_seed43.yaml",
+      "sha256": "fd27f15b6c3d6d29f6bd1e857e8fe8162aec75dcd9fb402ea9dd11f9422f6ee0"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_none_seed44.yaml",
+      "sha256": "c9dc071bba32a5b0b5c4a2ac7e9bcac5afffbb6fa4e8976d943ba35a6fbd4f0c"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_scaled_sign_flip_seed43.yaml",
+      "sha256": "4f4afa23d4666c6e3958b5e6f126cec21f5ddba9f2f5fa2a46d062a60c752a83"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_scaled_sign_flip_seed44.yaml",
+      "sha256": "ee0ddafdfd3cf6cf737d687c9a767952c7da87994dce39a3c45b9757da62a9d2"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_sign_flip_seed43.yaml",
+      "sha256": "b28d9c60179280a319aed285a3d5f1622a479e76b51c58ecff0cb6160a13f124"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_sign_flip_seed44.yaml",
+      "sha256": "cbfe34da9031d1ec50487c6fb8ec286b342b37793aaaf16c4b49670985eac767"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_identity_seed43.yaml",
+      "sha256": "88eeb3e086984cf4568af58f99cbed98a0dee123ecdac00e42fd574536560c99"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_identity_seed44.yaml",
+      "sha256": "2583ebefd7aa53acc98ed6ac743ba314379f8adcb36f5658e60bd8e39e76a76c"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_none_seed43.yaml",
+      "sha256": "535e955acf63a56e1239b205cf7c3a3e286a21cc30178b5ee3ca0d67d972e7b4"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_none_seed44.yaml",
+      "sha256": "176093c9d8aa6f77e2668f80e4d9e299909b45103dc5f0ca651c00a9f7aee253"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_scaled_sign_flip_seed43.yaml",
+      "sha256": "cd07e2c64fa0c086e84150dac73832226959a7575150754b60bcd0743314086d"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_scaled_sign_flip_seed44.yaml",
+      "sha256": "2f2f59c0ff5e5439ae40db090dcdd4df37b08c4207f44576b4d10c78443fa2c6"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_sign_flip_seed43.yaml",
+      "sha256": "f6fb76ae0ad917723d8d613e411c2a45dc5e556bf5b96c91affc6fbcb69ed420"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_sign_flip_seed44.yaml",
+      "sha256": "c5f4f3275e4883f71350a240d78536fa5a6f28f5b349243706a1012f70d8a0c6"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_identity_seed43.yaml",
+      "sha256": "a39c528786a1aa004cc76724567b4e74687aabcc95fffec0e947e9a6cb0e77ed"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_identity_seed44.yaml",
+      "sha256": "8c64cf0489b84baa11120a71f858c0854bd1abb68a62d62f3ce73f5480b5d4fc"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_none_seed43.yaml",
+      "sha256": "3f908426eebdee116ee6e322030626c58e20c9c930f905a3c0c582a4bdec1691"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_none_seed44.yaml",
+      "sha256": "7051ae088d326f98f6d210103a43799f3e65c8ed222bb0d0be487305a23b411e"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_scaled_sign_flip_seed43.yaml",
+      "sha256": "3a71d8d190afc1fb35cffec316b51c6bb14ae9ecfe3db958a6c8fe3536a54fb2"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_scaled_sign_flip_seed44.yaml",
+      "sha256": "105ade31c3f9be3dbf9018e09ddebd57f792fe14bc5139fdb0ffe64c8d49af98"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_sign_flip_seed43.yaml",
+      "sha256": "e9af6c49d785b0569ef4e2d9459f64480338a937e800bd7db736064581900d01"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_sign_flip_seed44.yaml",
+      "sha256": "2c5095a1aee3b1eae709d6b110180818471162b657077bd629a2a5c8450b2f50"
+    },
+    {
+      "path": "configs/pilot_mk_m6/manifest.json",
+      "sha256": "f5199cce1528cf243d0b8f098008eaaaa120f344e9b4c7273c5472b0887952c8"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_identity_seed43.yaml",
+      "sha256": "beb9884fba19af5543cabb55c48809cd798f62d72a5c47aebd3230c77005ffd3"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_identity_seed44.yaml",
+      "sha256": "e42c10bb2773636d8d5b115f4607bcb60443dc21bac06be0cfeba5dc983334ce"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_none_seed43.yaml",
+      "sha256": "25e600723d2d49e6d1d7dd03112805271652fc73b798889a1133a78da4b88b6a"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_none_seed44.yaml",
+      "sha256": "8ff262fcc8ed1e5c3c3d05dc06445e71b6446330be381f2aca7b40650ca95fb1"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_scaled_sign_flip_seed43.yaml",
+      "sha256": "406fe6462253b2f0b9e39cc921a60e1898b9b43017129cfd5104de81fe1aa215"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_scaled_sign_flip_seed44.yaml",
+      "sha256": "3d2b0b5cd7c474ec564d5335cba21f57a4673e900298496681485dc2144614bd"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_sign_flip_seed43.yaml",
+      "sha256": "d2c98581f3fa0790e80cefd3f322625afdff575adbfad11768069897a7d43b3b"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_sign_flip_seed44.yaml",
+      "sha256": "1a7423fc4dddd07523ea48e205f4977fc4ba6723e2d853e081ab18805dc13900"
+    },
+    {
+      "path": "data/README.md",
+      "sha256": "4984429f5cea4604861c9ff1c2b84ffddd8efd99320b99613bbea02f92c1eb3c"
+    },
+    {
+      "path": "docs/UI_GUIDE.md",
+      "sha256": "aa3703d95761972aaf412058ecade3a08235d75e5e70d370a1988c6f2cdd7502"
+    },
+    {
+      "path": "experiments/README.md",
+      "sha256": "5cbb129f31679adfdc2868e9ae4d508ee1f16e2c15d50277b120342477f83771"
+    },
+    {
+      "path": "frontend/index.html",
+      "sha256": "5ffbff9b57708cc31466b42b58cf02e2e78aa12c67eee6709daa4f3296da49ab"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "sha256": "b084931354a2c1a857a7c9277812451477fac72c4e35e9b278a84bdfe9e83b3e"
+    },
+    {
+      "path": "frontend/package.json",
+      "sha256": "a1d719bdae350bf2e44b6dabf818172c48576f298f321d4d87727a68712eb245"
+    },
+    {
+      "path": "frontend/src/App.tsx",
+      "sha256": "e1a015f650444ca83f86641928a2bd36bf8c0fa2d25549a8049014c7a6a03fea"
+    },
+    {
+      "path": "frontend/src/main.tsx",
+      "sha256": "f18206502bf65fba8aa49d8dd2f48c4e290cf9cf9a059fd49034fd48682b7866"
+    },
+    {
+      "path": "frontend/src/styles.css",
+      "sha256": "cf860957e40a5a4fa7c5b9a4d2f32fe3606d01a4279ef4d095cce7e2c1769aa0"
+    },
+    {
+      "path": "frontend/src/vite-env.d.ts",
+      "sha256": "424faf9241dd699dda995b367ed36665732da1e6ec1f33b2fd40394488ecac92"
+    },
+    {
+      "path": "frontend/tsconfig.json",
+      "sha256": "e39bd20d2df34e47146f2106cc9847aed46e4a3dc57249d1c982112eb2baeac2"
+    },
+    {
+      "path": "frontend/vite.config.ts",
+      "sha256": "be082c5085810c05775258fa62d2a2088cfe9ec7f548d0c38641d32701add0a5"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "567a25d86b56147a5a94fad02593c39129d18362187e768ad1af4180627f6e92"
+    },
+    {
+      "path": "reports/90_PERCENT_COMPLETION_REPORT.md",
+      "sha256": "e2d6a335caeea5491de683ff7786b9a4e5eb9c14b548e8c75264153476b6ec98"
+    },
+    {
+      "path": "reports/C1_C2_CONFIGURATION_VALIDATION.md",
+      "sha256": "c92ca08ccfd969e8e56c5be9b8acb4a7dcb9236cf63dd7a7d4b2fc168b0a3764"
+    },
+    {
+      "path": "reports/C1_C2_RUNTIME_ARTIFACT_VALIDATION.md",
+      "sha256": "e79ffb618cb52e8cd7ce6a067b744eb910068f563ba2e684b8c1e25ec2d2b3d8"
+    },
+    {
+      "path": "reports/C1_C2_RUNTIME_INDEPENDENT_AUDIT.md",
+      "sha256": "a9344fd3d418fa78c04da2b97f774ac8e665e0c4380b32668b92840e0c1aea3e"
+    },
+    {
+      "path": "reports/COUNTERFACTUAL_INDEPENDENT_AUDIT.md",
+      "sha256": "d0e515fbf229cf9cb5b8af75ec679d5082ae7fad7c6cbc150ff7cacb0ea5c0af"
+    },
+    {
+      "path": "reports/COUNTERFACTUAL_INTEGRATION_REPORT.md",
+      "sha256": "639cc7a4c04baf1fde4ded9851ddd03eff74f06fe81522580d6bd4f4f3d9826e"
+    },
+    {
+      "path": "reports/COUNTERFACTUAL_REMEDIATION_PLAN.md",
+      "sha256": "07f73d24488f5e336cf599e6c829a9691893e1d326a83a0e320797608fec9894"
+    },
+    {
+      "path": "reports/DATASET_SHA256SUMS.txt",
+      "sha256": "1487919b2fc88c3a992ef3c9ced885301f274ff49f19044a3a84f6d84c6d95b0"
+    },
+    {
+      "path": "reports/FINAL_ACCEPTANCE_REPORT.md",
+      "sha256": "6b4a2a55e214eb378513c959ed4c31059cd89dec2006af8a243c6ff02c50d3a8"
+    },
+    {
+      "path": "reports/FINAL_RESEARCH_REPORT.md",
+      "sha256": "08c0ae890540ad5cb22ae3989073713f8834b995d73a0a41adb22823ff05c36a"
+    },
+    {
+      "path": "reports/INTERIM_85_PERCENT_REPORT.md",
+      "sha256": "2e0773f381a4386b891a30e1981dd98475a4f9f7c1669ffc5147f6caa5781479"
+    },
+    {
+      "path": "reports/MANUSCRIPT_READINESS.md",
+      "sha256": "801856059706864784f898012882463afb86bcb0773dba87f09355d93c6744dd"
+    },
+    {
+      "path": "reports/PHASE1_PHASE2_PROGRESS.md",
+      "sha256": "b52639b91d8e02b1cd91a27aeb942f1f2570748559ce9557331da5b21107a4c5"
+    },
+    {
+      "path": "reports/PILOT_MK_M6_PRE-RUN_VALIDATION.md",
+      "sha256": "6c8d4f1ab4c3f35de3cb78a50a90dc7559bd0ecdd62ae68343c8d04004589c0a"
+    },
+    {
+      "path": "reports/PILOT_RECONCILIATION.md",
+      "sha256": "703f809c1d37b6e7fb77c003d1838b8cb1fcd5636e03504f65ba5ec05055870d"
+    },
+    {
+      "path": "reports/PROJECT_BASELINE_AUDIT.md",
+      "sha256": "fb8529f1601476819d868f84f0ffb5ccf4711d3fa1e9cfdcc888371e592c086b"
+    },
+    {
+      "path": "reports/README.md",
+      "sha256": "4227cfa0616cfb348385c9dd33713c70333d9f0d04d606c15766f8640f5c36d7"
+    },
+    {
+      "path": "reports/STAGED_EXPERIMENT_PLAN.md",
+      "sha256": "4af768c1cdde55e06b0f4e5f1f2e7919ac263bb037618d348653b79d0a60c644"
+    },
+    {
+      "path": "reports/STATISTICAL_ANALYSIS.md",
+      "sha256": "5f71734a487bdf5c2a3e3a96bead2e2db0d862ccb3b772170e87795fbe00c30a"
+    },
+    {
+      "path": "reports/SecureFLResearch_Final_Report.md",
+      "sha256": "83ac98f35a9e984798d8d082997996eb98f879d867cf5cdea036afef50d04950"
+    },
+    {
+      "path": "reports/TESTING_AND_REPRODUCIBILITY.md",
+      "sha256": "1fd351102f635ea178a1967de6577df40fbac65cd3e8d5c08754c04ccbc15778"
+    },
+    {
+      "path": "reports/figures/figure_manifest.json",
+      "sha256": "3800cff28cc675a6858ba775366ccf769b07d7a5e89a7e40c665b0e3b62b67ab"
+    },
+    {
+      "path": "reports/final_verified_dataset_manifest.json",
+      "sha256": "266ea5de2ce980c50cd78bbc586574a2823544a232c2051c512c67149ffda4b4"
+    },
+    {
+      "path": "requirements.lock.txt",
+      "sha256": "ddd52b56b3fc0542cc519998722cf107d308780b77e73dbcac495cecdcfbd023"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "37b970f634b9f23bf00d6c0e02a8bed55553a02e1089e9f82604bc57102b77af"
+    },
+    {
+      "path": "research/EXPERIMENTAL_PROTOCOL.md",
+      "sha256": "3deb72250053208f55bbbff9a13fc0989111f40f80b17ee0c0706878241fc6f9"
+    },
+    {
+      "path": "research/LITERATURE_REVIEW.md",
+      "sha256": "04ccd25dfffcc0ea4a1c0975a84efa8a574d6901c371d9a92202ceb3c568ef45"
+    },
+    {
+      "path": "research/MANUSCRIPT.md",
+      "sha256": "b4f243d850957f2588444fa4f8ce8a1fc876427c97345f9aa8d7f14c152f0567"
+    },
+    {
+      "path": "research/NOVELTY_ASSESSMENT.md",
+      "sha256": "eceaf9e3fb7d466bb6a21deb32c7a8b9db22ca76c6acbf302dd429a7de208508"
+    },
+    {
+      "path": "research/RELATED_WORK.md",
+      "sha256": "2045db617db4539887ef62aafc978f119a27b969cad2fc9c02ca3357fcee190a"
+    },
+    {
+      "path": "scripts/analyze_all_experiments.py",
+      "sha256": "b2beef4e0b9732db18d673e60e27a9ab37fd1d71df493d5390e225cb168ae514"
+    },
+    {
+      "path": "scripts/analyze_clean_baselines.py",
+      "sha256": "ac937d11fdafcb71b3d5d565a5f4c08034ec48edd8bc3037e1a3ffa534bf75f9"
+    },
+    {
+      "path": "scripts/create_dataset_identity.py",
+      "sha256": "6d3efd338b12505a884c5bcea931c1e56a4138ec66f710ce633234bb34cfe6d2"
+    },
+    {
+      "path": "scripts/create_final_research_figures.py",
+      "sha256": "23fda06f51188a3e5fbc4f432b674821efa2a9a7c7875ea1b9e0085366a6ad07"
+    },
+    {
+      "path": "scripts/create_source_manifest.py",
+      "sha256": "e6edd19d2a953b3982e86e97d69200c81eae56816eed7f8916a3481163e86ad7"
+    },
+    {
+      "path": "scripts/diagnose_krum_scores_seeds44_46.py",
+      "sha256": "05d9133a7eaa15c7413eae5b659b256481a6a9835912590d6dabe997f776ebd9"
+    },
+    {
+      "path": "scripts/diagnose_krum_scores_seeds44_46_recovery.py",
+      "sha256": "ec1f3eb2c8cc9c26d9fdf9caa2a5b193fc23945a70575211ffe84599ce23e96c"
+    },
+    {
+      "path": "scripts/diagnose_seed43_benign_updates.py",
+      "sha256": "d530f33a09a5855c93261e46daa84aa253a0e505f4bd14b6963cd803ac1054c3"
+    },
+    {
+      "path": "scripts/diagnose_seed43_krum_scores.py",
+      "sha256": "3eafa3b42b063e81997bd8918f3d00084006b0caf33cab12a6a9e3f364b41c1b"
+    },
+    {
+      "path": "scripts/diagnose_seed43_malicious_updates.py",
+      "sha256": "9cac92741d3414846b89b7e6a23e9cdf5bc417c476676e0502c0e856a8b2ebb3"
+    },
+    {
+      "path": "scripts/generate_pilot_configs.py",
+      "sha256": "2e15eeeb2bbaa1f20936e0dfe0f83fc99c33f977f57076a332b5aef6115fb22f"
+    },
+    {
+      "path": "scripts/generate_pilot_mk_m6_configs.py",
+      "sha256": "13b739aa969c1ea3aae57c80bfd79cc0e26f2244743d2bed7f541d124296b508"
+    },
+    {
+      "path": "scripts/reproduce_verified_analysis.py",
+      "sha256": "40096e8bc6edeb6e1170a2442ad8fa7b4e30cab905e766570dadd0575f9574f4"
+    },
+    {
+      "path": "scripts/run_pilot.py",
+      "sha256": "eb2d7e13551693aa1db494bee26325a8598c203faa46217a029f929c47ec2130"
+    },
+    {
+      "path": "scripts/run_verified_statistical_analysis.py",
+      "sha256": "6920e32db4c97235e3b67feb610c8b2b4ff2556e045386c5f2eca95cf88d4215"
+    },
+    {
+      "path": "src/securefl/__init__.py",
+      "sha256": "91447944015cec709e8aa7655f7e9d64e1e4508e7023a57fe3746911c0fc6fed"
+    },
+    {
+      "path": "src/securefl/aggregators/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/aggregators/aggregation.py",
+      "sha256": "222f2b8a293fbe715fd84c850fec42d12f923f83d201c3d21bcb536997dd244d"
+    },
+    {
+      "path": "src/securefl/api.py",
+      "sha256": "1dbf7e8ef664d3ce57fd7b30f71d7a2e664b017d71f02d98821660b124dd9aa6"
+    },
+    {
+      "path": "src/securefl/attacks/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/attacks/attacks.py",
+      "sha256": "8b7aceb000a45df4c5c2d20b50f38008440773e75adcb4f65accefc94a533991"
+    },
+    {
+      "path": "src/securefl/cli.py",
+      "sha256": "6483245df391ac3c014893a7a20ea3c08a1da068580916f79036051ec2ea9b05"
+    },
+    {
+      "path": "src/securefl/clients/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/clients/models.py",
+      "sha256": "5ce5efab79e7667ac4234965cadc4f4eaac612c9244e848ac7120504f23f14af"
+    },
+    {
+      "path": "src/securefl/clients/train.py",
+      "sha256": "2a353c283ad3df7384fb682da8dd9f88d03338c564b9178375c1c260aea7e6a5"
+    },
+    {
+      "path": "src/securefl/counterfactual.py",
+      "sha256": "37e7960c24db7dc4e3813cbdbcfedccf077074384ee6b9884412ef14efcdc852"
+    },
+    {
+      "path": "src/securefl/counterfactual_pair.py",
+      "sha256": "6fdae90d44027b0979599d8c0bb0df9eab3fb69951a7cc9b6addcbf82b38e057"
+    },
+    {
+      "path": "src/securefl/data/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/data/datasets.py",
+      "sha256": "0b3ff985047f02a4c2c9c2515d7902a2fbd986935a1dc2653836c96d6dc9c09d"
+    },
+    {
+      "path": "src/securefl/data/partition.py",
+      "sha256": "231fa4cf87ca7a69bbf923303516024a7b2846e976b61a07e095588f7a2a1762"
+    },
+    {
+      "path": "src/securefl/evaluation/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/evaluation/metrics.py",
+      "sha256": "40b5cff02f8c0a34ea04766209ac47e0095590ace681973a1c6226ce32d8f11e"
+    },
+    {
+      "path": "src/securefl/provenance.py",
+      "sha256": "70a05a161613e742551b8be13f783972145db69d0ac0aed94eee928845d506c4"
+    },
+    {
+      "path": "src/securefl/server/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/server/simulation.py",
+      "sha256": "47f3fdbba7b7ef9f7ce8bd15500eb8aa0e64282748fac701ee6755857ffa2da1"
+    },
+    {
+      "path": "src/securefl/utils.py",
+      "sha256": "69a10a836ebc880c5eb3c09300732a91452de15af8d5b278ff2ebac0e8a1ab99"
+    },
+    {
+      "path": "src/securefl/validation.py",
+      "sha256": "3f70e5b6012b0750a2fcfc555770d0696a1e01c76da796ee4fe29e4dd353d67a"
+    },
+    {
+      "path": "tests/test_aggregation.py",
+      "sha256": "ef41d1b8923e7d3ff44c870be3a535050e90700e5faf03953768dfd9b60e3e12"
+    },
+    {
+      "path": "tests/test_api.py",
+      "sha256": "969ec1a80788c736bd679e60c492c94e0f8ed08c791253a203a7971a170c9d7b"
+    },
+    {
+      "path": "tests/test_attacks.py",
+      "sha256": "6b8117685dedf6de7389c9b41a6470183b6d82ddbf9407aa31d706e782756f6b"
+    },
+    {
+      "path": "tests/test_counterfactual.py",
+      "sha256": "0f87c1a3cf03e6a90e8e4eb84ea379c1c5aec9684f239887fcae0623d77e8b3c"
+    },
+    {
+      "path": "tests/test_counterfactual_pair.py",
+      "sha256": "e6ab32f605b472e58d51491be2331cc5b693bf3e67c2353059cbf2de3312085b"
+    },
+    {
+      "path": "tests/test_fedavg_weight_validation.py",
+      "sha256": "062da69930f9a71c028cc3abff50f65ae52ff544bbac96cbb97455691ee7ec21"
+    },
+    {
+      "path": "tests/test_krum_feasibility.py",
+      "sha256": "7d48c68207c9723cbf4b41af181858179cd1c0a1242fe69a1395a261112b55c6"
+    },
+    {
+      "path": "tests/test_partition.py",
+      "sha256": "a2a7e760bef01a7a6cc661595d73a671e05354a7e44ab529aa736ae0097207ab"
+    },
+    {
+      "path": "tests/test_provenance.py",
+      "sha256": "6faf7b7a771a3480ab748386b41532cd0cd6f19724949dff947edb28ef812566"
+    },
+    {
+      "path": "tests/test_simulation_integration.py",
+      "sha256": "34c2b7532afc08c1dfa0d569877b164cb43b5b75783622e633fd05cc77cf9435"
+    },
+    {
+      "path": "tests/test_validation.py",
+      "sha256": "4c2c3165c081c7cb21b4329942e8a53c1a51bf7f76dd63f2f69829c983ae145b"
+    }
+  ]
+}

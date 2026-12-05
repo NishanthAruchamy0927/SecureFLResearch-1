@@ -1,0 +1,12 @@
+{
+  "run_name": "mnist_krum_scale_20_seed43",
+  "seed": 43,
+  "dataset": "mnist",
+  "partition": "iid",
+  "aggregator": "krum",
+  "malicious_clients": [
+    4,
+    6
+  ],
+  "device": "cpu"
+}

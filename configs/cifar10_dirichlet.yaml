@@ -1,0 +1,32 @@
+run:
+  name: cifar10_dirichlet_fedavg
+  seed: 42
+  device: auto
+  output_dir: results
+data:
+  name: cifar10
+  root: data/raw
+  download: true
+  num_clients: 10
+  partition: dirichlet
+  dirichlet_alpha: 0.3
+  min_samples_per_client: 20
+model:
+  name: cifar10_cnn
+training:
+  rounds: 5
+  local_epochs: 1
+  batch_size: 64
+  learning_rate: 0.01
+  momentum: 0.9
+  mu: 0.01
+federation:
+  clients_per_round: 10
+  aggregator: fedavg
+  m: null
+attack:
+  type: none
+  malicious_fraction: 0.0
+  scale_factor: 10.0
+  flip_source: 1
+  flip_target: 7

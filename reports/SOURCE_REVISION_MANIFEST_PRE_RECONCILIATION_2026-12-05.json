@@ -1,0 +1,1426 @@
+{
+  "manifest_type": "SecureFLResearch source-content revision",
+  "created_at_utc": "2026-12-05T07:02:37.178676+00:00",
+  "source_revision": "recovered-project-no-git",
+  "aggregate_sha256": "5caf61ad99ed8370cf1fb2db6c495a8fa91f0dbb9199cb0bfdb9e29ec4f084f9",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "f9a8bcc56c5e745f537d7f6b7dd30f51f0eec73958ad56a2e01227210eebcbaf"
+    },
+    {
+      "path": "backups_milestone_20261204_193757/attacks.py",
+      "sha256": "fa62380e5e0146ff2870adbcd6496acbb45114ab2674519255ebf17b772c7f68"
+    },
+    {
+      "path": "backups_milestone_20261204_193757/EXPERIMENTAL_PROTOCOL.md",
+      "sha256": "4146e99b2e721c6cf1d628f0a070adb50aae12680574df556ac7ffdaed329424"
+    },
+    {
+      "path": "backups_milestone_20261204_193757/simulation.py",
+      "sha256": "f1ec7f2c1ed73fbc657c1809e8ba2b532da7dae77f0200defa8b639e095fc257"
+    },
+    {
+      "path": "backups_pre_correction_20261128_143349/src/securefl/aggregators/aggregation.py",
+      "sha256": "f068e25ba7922bb552dfed2777ea0f53596b62db29d69b14a4cc93ab2ed7f970"
+    },
+    {
+      "path": "backups_pre_correction_20261128_143349/src/securefl/server/simulation.py",
+      "sha256": "4295741e9870fe1c67503682f76e0187073adef06257e940b87c1c2d9f6a5ac5"
+    },
+    {
+      "path": "configs/cifar10_dirichlet.yaml",
+      "sha256": "0e9fdd9680a9ea7c06b53edd621d71c3a6590cead3917002263d8832783301e2"
+    },
+    {
+      "path": "configs/mnist_fedavg_clean_seed43.yaml",
+      "sha256": "414981f3fde7febe8d598ff8f73cd53d7aa3ce0e66394d6f9e4303badc659498"
+    },
+    {
+      "path": "configs/mnist_fedavg_clean_seed44.yaml",
+      "sha256": "5a690a48bb87591c4234e5393ee39977b83d82700c0d9386b376bfdc416d2961"
+    },
+    {
+      "path": "configs/mnist_fedavg_clean_seed45.yaml",
+      "sha256": "81c05c8bbc0aa142ff4fba2f0683c2e9f7acbaa28a8e3325dc2aad019d0974ba"
+    },
+    {
+      "path": "configs/mnist_fedavg_clean_seed46.yaml",
+      "sha256": "f72a03299de302353be90f1ea3bb5c8bf63fbf1fe87f04cb6edd59de50f706ab"
+    },
+    {
+      "path": "configs/mnist_fedavg_labelflip_20.yaml",
+      "sha256": "350eb65cb04063a7f464f0b21d9aa5af0bf9628be3ce6df45c2af3db14d704ed"
+    },
+    {
+      "path": "configs/mnist_fedavg_labelflip_20_seed43.yaml",
+      "sha256": "1801995321d5ed4645ec659c35d90352d648c817a96526471bde254517b31df9"
+    },
+    {
+      "path": "configs/mnist_fedavg_labelflip_20_seed44.yaml",
+      "sha256": "5859ed09fa264f29ee5371e5de1620a61c05666618494fe02d7bfd37eabdd0bd"
+    },
+    {
+      "path": "configs/mnist_fedavg_labelflip_20_seed45.yaml",
+      "sha256": "7097f01ba906eef611330db6143071eb0124fb87c896f6c34362ca42178ee5df"
+    },
+    {
+      "path": "configs/mnist_fedavg_labelflip_20_seed46.yaml",
+      "sha256": "bf0ed2ae3d4ce4fd7110946c7fb016d92b36a71cca729212a198a3c7e1eb186d"
+    },
+    {
+      "path": "configs/mnist_fedavg_scale_20.yaml",
+      "sha256": "d649d6745257f3d1a1fc84652571f11bad8070a8e005bc100f28d974c6770d1f"
+    },
+    {
+      "path": "configs/mnist_fedavg_scale_20_seed43.yaml",
+      "sha256": "d5bc05a422a5588caf2d5196898859b0b1dbcbde6ad7c01ab9785c791338b7dc"
+    },
+    {
+      "path": "configs/mnist_fedavg_scale_20_seed44.yaml",
+      "sha256": "63b0e6aed7dfa9227017a9a0ff2f4d31f0a3d6472ad9e32f4f88157f6945b6d3"
+    },
+    {
+      "path": "configs/mnist_fedavg_scale_20_seed45.yaml",
+      "sha256": "c52259a7696e489df847056ea7fbd5638d490f60c0bb2052068bfe36f6da80fe"
+    },
+    {
+      "path": "configs/mnist_fedavg_scale_20_seed46.yaml",
+      "sha256": "b57ee59ecf35c8755da526d887ac38c7762f8b140447c83690802d3f7d2e856b"
+    },
+    {
+      "path": "configs/mnist_fedavg_signflip_20.yaml",
+      "sha256": "a5f2c11c43ac51baf5f534cd7cd2e53b9d4017c876a01bc3231d69627a0fb454"
+    },
+    {
+      "path": "configs/mnist_fedavg_signflip_20_seed43.yaml",
+      "sha256": "ca480c4c4d3cdfbe810545e5ed97cd0bc7072543862343c78b11d30f0259c9f5"
+    },
+    {
+      "path": "configs/mnist_fedavg_signflip_20_seed44.yaml",
+      "sha256": "9a7c31b873b886f8b7513b8909193e6f419fc47039992d70c393477911371419"
+    },
+    {
+      "path": "configs/mnist_fedavg_signflip_20_seed45.yaml",
+      "sha256": "d23e7c30a7f7ed464f843adfc430362562ff203e6935dcd4932b81dd207c3885"
+    },
+    {
+      "path": "configs/mnist_fedavg_signflip_20_seed46.yaml",
+      "sha256": "3f2726ee3af344f3a83ff0efdb1e5834bef20e4b0fc8df7f0beac83205799a29"
+    },
+    {
+      "path": "configs/mnist_fedprox_clean.yaml",
+      "sha256": "d8a0675a9f2edcb1e9a5109e3d242f7a9c7eddc8acfa8997f1f8101688a24d6e"
+    },
+    {
+      "path": "configs/mnist_iid.yaml",
+      "sha256": "47f65e2c2fe36408a919c3b03c0a797e755370beb63c3d2b8085c7030149490f"
+    },
+    {
+      "path": "configs/mnist_iid_corrected_smoke.yaml",
+      "sha256": "9a8111fa09025552db8902576fdf3deba11b5c776c984c1dbcbb254b5f8ffd6f"
+    },
+    {
+      "path": "configs/mnist_krum_clean.yaml",
+      "sha256": "efafb16a1c5cffefb6ea7cd5c06739600bec668e2ac7bb8a75623ac3992089a3"
+    },
+    {
+      "path": "configs/mnist_krum_clean_seed43.yaml",
+      "sha256": "52e1e0a1280e84aa5f5556be8329a30912d706947b90b308acd2906d8bf2fb98"
+    },
+    {
+      "path": "configs/mnist_krum_clean_seed44.yaml",
+      "sha256": "672e94b66eb958cce71c6b22fb832dc4723952283285c5fb02884e26de7c58bc"
+    },
+    {
+      "path": "configs/mnist_krum_clean_seed45.yaml",
+      "sha256": "9c16b525442b7c6327e89e8b6fb4237c2f59b7b9bfd8caf85de770498b2053da"
+    },
+    {
+      "path": "configs/mnist_krum_clean_seed46.yaml",
+      "sha256": "e572596c59e753f650cb7e992b7399fa5f6043d13d95d73f29c255f9bdbe1b82"
+    },
+    {
+      "path": "configs/mnist_krum_labelflip_20.yaml",
+      "sha256": "f51c827bc142226256e32da3e051cd3e216faa62ea7f4c6aa9badffd9767d50f"
+    },
+    {
+      "path": "configs/mnist_krum_labelflip_20_seed43.yaml",
+      "sha256": "371ba446e028ba30e5bb5f41c7c273cd20baaaa1bdc249f17b3888190fc5882a"
+    },
+    {
+      "path": "configs/mnist_krum_labelflip_20_seed44.yaml",
+      "sha256": "331da0bf718e7ad9a38a19de6a953917516661c86589c61e6dd8aca858fe3608"
+    },
+    {
+      "path": "configs/mnist_krum_labelflip_20_seed45.yaml",
+      "sha256": "48c182356ed5b80509c00553e465caa2b84d9f2a1e6e7ef84bbb3f021249e6d9"
+    },
+    {
+      "path": "configs/mnist_krum_labelflip_20_seed46.yaml",
+      "sha256": "30a2b0fd0e99f538d04d509aa3e4b76156b35cff3559d3d3635ca14dfaf57aec"
+    },
+    {
+      "path": "configs/mnist_krum_scale_20.yaml",
+      "sha256": "c4c5d7547a8cc72b4bb0c5d578148e1a5cdbe5dbb31d19cfb16f7fc7a8838f89"
+    },
+    {
+      "path": "configs/mnist_krum_scale_20_seed43.yaml",
+      "sha256": "579c3e2d453e3758f53d80294b869dad7eec46f11c30677ec533123abd9c2a30"
+    },
+    {
+      "path": "configs/mnist_krum_scale_20_seed44.yaml",
+      "sha256": "92ec7a152604cd6d2dbf903953f2bf3841e91bc6657777b14d10351a709aae84"
+    },
+    {
+      "path": "configs/mnist_krum_scale_20_seed45.yaml",
+      "sha256": "186f612d1e8b663f1c2ba02d35367f8a78427a38894b62ea6ae52b2a45d80385"
+    },
+    {
+      "path": "configs/mnist_krum_scale_20_seed46.yaml",
+      "sha256": "345b621faa68a52e1a7d8f711e90206e711471ea23d8a93397866bf74c7c10ab"
+    },
+    {
+      "path": "configs/mnist_krum_signflip_20.yaml",
+      "sha256": "bb28cfa5aba64994960e61f20aa9bf5363c5a57a77ffd81e686b7153eb0e2f01"
+    },
+    {
+      "path": "configs/mnist_krum_signflip_20_seed43.yaml",
+      "sha256": "284c640b9e1aa8cec7514e5248aed8cd9eaf6a898826bb90d7cf7684e796bce4"
+    },
+    {
+      "path": "configs/mnist_krum_signflip_20_seed44.yaml",
+      "sha256": "5d02bff8fac382f72874dd72b4815fb5da536dfbc786d75cecf3ebff23836783"
+    },
+    {
+      "path": "configs/mnist_krum_signflip_20_seed45.yaml",
+      "sha256": "c08bb2274f915ea463cd57108c421a4286e1849363a8817247b1d81f3b3bff14"
+    },
+    {
+      "path": "configs/mnist_krum_signflip_20_seed46.yaml",
+      "sha256": "cdadcf704893512ad5e95872f50617d43c32bc211931a050715d46f4526a0842"
+    },
+    {
+      "path": "configs/mnist_multi_krum_clean.yaml",
+      "sha256": "a773163c9581e34379ba079e7f615675573cc8cfe05e1783a41afce3d187c418"
+    },
+    {
+      "path": "configs/mnist_multi_krum_clean_seed43.yaml",
+      "sha256": "b880a9f160ca5e5fa87ab792efef51bd77feb2a4703f8b836fe22331c0c4509c"
+    },
+    {
+      "path": "configs/mnist_multi_krum_clean_seed44.yaml",
+      "sha256": "8fb9bf9857758be9c21cd2baa429567e841589fd9a8d082285147961194a87ca"
+    },
+    {
+      "path": "configs/mnist_multi_krum_clean_seed45.yaml",
+      "sha256": "1362001b4579e0edea2fa577ac3e61c3d9f8d637b759db5c211bd4a15bca5e0a"
+    },
+    {
+      "path": "configs/mnist_multi_krum_clean_seed46.yaml",
+      "sha256": "ea7a59d6d2fcc273db6bafe69841c2679b1f99351305f6470781542f336a29bf"
+    },
+    {
+      "path": "configs/mnist_multi_krum_labelflip_20.yaml",
+      "sha256": "d53735e05df52a0133e84cd91df85e03bba372578d2b9bf4f48bf0f92183a832"
+    },
+    {
+      "path": "configs/mnist_multi_krum_labelflip_20_seed43.yaml",
+      "sha256": "6b25cff32365f9079b58a46a564a09d694e0bc32780a7dd9b9f12ddd01dc5525"
+    },
+    {
+      "path": "configs/mnist_multi_krum_labelflip_20_seed44.yaml",
+      "sha256": "167117f6b9e8cac60fb777a89a586cd49714cfd195bc747831a8b9b74f11cab4"
+    },
+    {
+      "path": "configs/mnist_multi_krum_labelflip_20_seed45.yaml",
+      "sha256": "29cf674d159b6f4ae4a04029dddcd19e82d34e460f3c1ab61760b03fe664a5c4"
+    },
+    {
+      "path": "configs/mnist_multi_krum_labelflip_20_seed46.yaml",
+      "sha256": "79ad256d4cdc34cbd22122ff281dcba9658d959b97e154962a09300a9032d1fa"
+    },
+    {
+      "path": "configs/mnist_multi_krum_scale_20.yaml",
+      "sha256": "f11eec82aed63ea55131b67f6e9dfb5d275969c4e3555b7f5dd43cbb496d0e7b"
+    },
+    {
+      "path": "configs/mnist_multi_krum_scale_20_seed43.yaml",
+      "sha256": "0deb535f828177532e07b306b6d509196766bf4001f7534bfec7c5f72ac832ab"
+    },
+    {
+      "path": "configs/mnist_multi_krum_scale_20_seed44.yaml",
+      "sha256": "987fa2c301c70dcb54ffef230105dfc09eb14f27e36dd9d72efaf21907becc89"
+    },
+    {
+      "path": "configs/mnist_multi_krum_scale_20_seed45.yaml",
+      "sha256": "4cb7f62c0e416c83938b64524baffc17cfcfcebb6ed4e178bc5f43f9bba4cea7"
+    },
+    {
+      "path": "configs/mnist_multi_krum_scale_20_seed46.yaml",
+      "sha256": "5eba85f7ba9cee3a1b2aa88280c874af4faae5ce4c23c921b656501568935292"
+    },
+    {
+      "path": "configs/mnist_multi_krum_signflip_20.yaml",
+      "sha256": "c972140ee78e075686dd228dfeb5ff7436913b5929ce3ae962e5055e793a2d52"
+    },
+    {
+      "path": "configs/mnist_multi_krum_signflip_20_seed43.yaml",
+      "sha256": "13fcf75bca34ae9cc73d84dbcb14b3a06367e6b9ea4fa321afe75715fcd668d6"
+    },
+    {
+      "path": "configs/mnist_multi_krum_signflip_20_seed44.yaml",
+      "sha256": "50053c750359f5ecf63a40b2c44666c934020e3f21f6f7d43594f204d07e9e48"
+    },
+    {
+      "path": "configs/mnist_multi_krum_signflip_20_seed45.yaml",
+      "sha256": "216a3e59313ef8a40de1c524849d964250426eb0c7590c8cd9aeb149c952db02"
+    },
+    {
+      "path": "configs/mnist_multi_krum_signflip_20_seed46.yaml",
+      "sha256": "038c5870b8209f1a72d83045c084ae8644b1a5659e9eb45545ef67ab0ba3868e"
+    },
+    {
+      "path": "configs/mnist_non_iid_attack.yaml",
+      "sha256": "f2e77ae2e9598ceee746d710b5718b5c2d049e5fa93806b4a1e0019a3725e740"
+    },
+    {
+      "path": "configs/mnist_smoke_counterfactual.yaml",
+      "sha256": "3410d63e4dbcf8dd9bfec4c08b26eb04d4e1ea6e3e45183d971d7bc5e89af69a"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_identity_seed43.yaml",
+      "sha256": "2664ff81d25094407014f67f1630856383b8995d11b1b8c996724bcce7f02c8a"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_identity_seed44.yaml",
+      "sha256": "6f269f014397f22575a835bf779f5405ec0b584d56f7c991f22dfc3dd21c7733"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_none_seed43.yaml",
+      "sha256": "c967c36164f1fc2d6a7a979f7da5bfb5dae4f88dfa1323e51517534f442088b1"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_none_seed44.yaml",
+      "sha256": "0dd200dab3b592a15d45f56b327041a0edc1318e81e4a383e23d7e469ea66d83"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_scaled_sign_flip_seed43.yaml",
+      "sha256": "dbba5f0632b5225196d5d0287ae5a96c5102acc8a5c8f41b5bfb1835a6bcff26"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_scaled_sign_flip_seed44.yaml",
+      "sha256": "908ce25c42a2ab73c4055a4da3aedf495e429036202e5b9ff15ecded818bea4c"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_sign_flip_seed43.yaml",
+      "sha256": "ad06a990513f537736189f4505dbba3350ca32d43edfff609b8104abbbcb7e8a"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_sign_flip_seed44.yaml",
+      "sha256": "30008c18da9d7900a351a2880026a1b060faff18d31905acc1f123fcbcfcfdee"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_identity_seed43.yaml",
+      "sha256": "af051304bc58d1e41150c0f1c7ce6b6a5305ab81b07024553a42c2932add2509"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_identity_seed44.yaml",
+      "sha256": "4899c53fdf4764ea89f171298d8bd99378d56f6d60b592273fdf447930209c63"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_none_seed43.yaml",
+      "sha256": "fd27f15b6c3d6d29f6bd1e857e8fe8162aec75dcd9fb402ea9dd11f9422f6ee0"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_none_seed44.yaml",
+      "sha256": "c9dc071bba32a5b0b5c4a2ac7e9bcac5afffbb6fa4e8976d943ba35a6fbd4f0c"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_scaled_sign_flip_seed43.yaml",
+      "sha256": "4f4afa23d4666c6e3958b5e6f126cec21f5ddba9f2f5fa2a46d062a60c752a83"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_scaled_sign_flip_seed44.yaml",
+      "sha256": "ee0ddafdfd3cf6cf737d687c9a767952c7da87994dce39a3c45b9757da62a9d2"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_sign_flip_seed43.yaml",
+      "sha256": "b28d9c60179280a319aed285a3d5f1622a479e76b51c58ecff0cb6160a13f124"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_sign_flip_seed44.yaml",
+      "sha256": "cbfe34da9031d1ec50487c6fb8ec286b342b37793aaaf16c4b49670985eac767"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_identity_seed43.yaml",
+      "sha256": "88eeb3e086984cf4568af58f99cbed98a0dee123ecdac00e42fd574536560c99"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_identity_seed44.yaml",
+      "sha256": "2583ebefd7aa53acc98ed6ac743ba314379f8adcb36f5658e60bd8e39e76a76c"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_none_seed43.yaml",
+      "sha256": "535e955acf63a56e1239b205cf7c3a3e286a21cc30178b5ee3ca0d67d972e7b4"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_none_seed44.yaml",
+      "sha256": "176093c9d8aa6f77e2668f80e4d9e299909b45103dc5f0ca651c00a9f7aee253"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_scaled_sign_flip_seed43.yaml",
+      "sha256": "cd07e2c64fa0c086e84150dac73832226959a7575150754b60bcd0743314086d"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_scaled_sign_flip_seed44.yaml",
+      "sha256": "2f2f59c0ff5e5439ae40db090dcdd4df37b08c4207f44576b4d10c78443fa2c6"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_sign_flip_seed43.yaml",
+      "sha256": "f6fb76ae0ad917723d8d613e411c2a45dc5e556bf5b96c91affc6fbcb69ed420"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_sign_flip_seed44.yaml",
+      "sha256": "c5f4f3275e4883f71350a240d78536fa5a6f28f5b349243706a1012f70d8a0c6"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_identity_seed43.yaml",
+      "sha256": "a39c528786a1aa004cc76724567b4e74687aabcc95fffec0e947e9a6cb0e77ed"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_identity_seed44.yaml",
+      "sha256": "8c64cf0489b84baa11120a71f858c0854bd1abb68a62d62f3ce73f5480b5d4fc"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_none_seed43.yaml",
+      "sha256": "3f908426eebdee116ee6e322030626c58e20c9c930f905a3c0c582a4bdec1691"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_none_seed44.yaml",
+      "sha256": "7051ae088d326f98f6d210103a43799f3e65c8ed222bb0d0be487305a23b411e"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_scaled_sign_flip_seed43.yaml",
+      "sha256": "3a71d8d190afc1fb35cffec316b51c6bb14ae9ecfe3db958a6c8fe3536a54fb2"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_scaled_sign_flip_seed44.yaml",
+      "sha256": "105ade31c3f9be3dbf9018e09ddebd57f792fe14bc5139fdb0ffe64c8d49af98"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_sign_flip_seed43.yaml",
+      "sha256": "e9af6c49d785b0569ef4e2d9459f64480338a937e800bd7db736064581900d01"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_sign_flip_seed44.yaml",
+      "sha256": "2c5095a1aee3b1eae709d6b110180818471162b657077bd629a2a5c8450b2f50"
+    },
+    {
+      "path": "configs/pilot_mk_m6/manifest.json",
+      "sha256": "f5199cce1528cf243d0b8f098008eaaaa120f344e9b4c7273c5472b0887952c8"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_identity_seed43.yaml",
+      "sha256": "beb9884fba19af5543cabb55c48809cd798f62d72a5c47aebd3230c77005ffd3"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_identity_seed44.yaml",
+      "sha256": "e42c10bb2773636d8d5b115f4607bcb60443dc21bac06be0cfeba5dc983334ce"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_none_seed43.yaml",
+      "sha256": "25e600723d2d49e6d1d7dd03112805271652fc73b798889a1133a78da4b88b6a"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_none_seed44.yaml",
+      "sha256": "8ff262fcc8ed1e5c3c3d05dc06445e71b6446330be381f2aca7b40650ca95fb1"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_scaled_sign_flip_seed43.yaml",
+      "sha256": "406fe6462253b2f0b9e39cc921a60e1898b9b43017129cfd5104de81fe1aa215"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_scaled_sign_flip_seed44.yaml",
+      "sha256": "3d2b0b5cd7c474ec564d5335cba21f57a4673e900298496681485dc2144614bd"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_sign_flip_seed43.yaml",
+      "sha256": "d2c98581f3fa0790e80cefd3f322625afdff575adbfad11768069897a7d43b3b"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_sign_flip_seed44.yaml",
+      "sha256": "1a7423fc4dddd07523ea48e205f4977fc4ba6723e2d853e081ab18805dc13900"
+    },
+    {
+      "path": "data/manifest.json",
+      "sha256": "40c54bb38d5a747e0ae3c26f2fa270e5efd694552fecb3ee3ac7129c9eb99ce2"
+    },
+    {
+      "path": "data/README.md",
+      "sha256": "59c90ca03e0f7f5916bc0339b78e55f1bd3cbab82cc6b240241f28888b5fcbf7"
+    },
+    {
+      "path": "docs/UI_GUIDE.md",
+      "sha256": "aa3703d95761972aaf412058ecade3a08235d75e5e70d370a1988c6f2cdd7502"
+    },
+    {
+      "path": "experiments/README.md",
+      "sha256": "5cbb129f31679adfdc2868e9ae4d508ee1f16e2c15d50277b120342477f83771"
+    },
+    {
+      "path": "frontend/index.html",
+      "sha256": "5ffbff9b57708cc31466b42b58cf02e2e78aa12c67eee6709daa4f3296da49ab"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "sha256": "b084931354a2c1a857a7c9277812451477fac72c4e35e9b278a84bdfe9e83b3e"
+    },
+    {
+      "path": "frontend/package.json",
+      "sha256": "a1d719bdae350bf2e44b6dabf818172c48576f298f321d4d87727a68712eb245"
+    },
+    {
+      "path": "frontend/src/App.tsx",
+      "sha256": "e1a015f650444ca83f86641928a2bd36bf8c0fa2d25549a8049014c7a6a03fea"
+    },
+    {
+      "path": "frontend/src/main.tsx",
+      "sha256": "f18206502bf65fba8aa49d8dd2f48c4e290cf9cf9a059fd49034fd48682b7866"
+    },
+    {
+      "path": "frontend/src/styles.css",
+      "sha256": "cf860957e40a5a4fa7c5b9a4d2f32fe3606d01a4279ef4d095cce7e2c1769aa0"
+    },
+    {
+      "path": "frontend/src/vite-env.d.ts",
+      "sha256": "424faf9241dd699dda995b367ed36665732da1e6ec1f33b2fd40394488ecac92"
+    },
+    {
+      "path": "frontend/tsconfig.json",
+      "sha256": "e39bd20d2df34e47146f2106cc9847aed46e4a3dc57249d1c982112eb2baeac2"
+    },
+    {
+      "path": "frontend/vite.config.ts",
+      "sha256": "be082c5085810c05775258fa62d2a2088cfe9ec7f548d0c38641d32701add0a5"
+    },
+    {
+      "path": "MULTI_KRUM_PARAMETER_DECISION.md",
+      "sha256": "9254ae223618081675c3cff4b9c71cb9231971b2f9a8f85f9d60a9b3fe1214a4"
+    },
+    {
+      "path": "PROJECT_COMPLETION_TRACKER.md",
+      "sha256": "d7cbd1aef3eecb620af756ca369bc94546197fafd2b70ff6a406b407a11bf9b9"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "567a25d86b56147a5a94fad02593c39129d18362187e768ad1af4180627f6e92"
+    },
+    {
+      "path": "README.md",
+      "sha256": "0f3462f8ce2f7ccba909e2ce4abccfc814fe28e04bc83d247a519b9520e3039e"
+    },
+    {
+      "path": "reports/90_PERCENT_COMPLETION_REPORT.md",
+      "sha256": "e2d6a335caeea5491de683ff7786b9a4e5eb9c14b548e8c75264153476b6ec98"
+    },
+    {
+      "path": "reports/COUNTERFACTUAL_INTEGRATION_REPORT.md",
+      "sha256": "639cc7a4c04baf1fde4ded9851ddd03eff74f06fe81522580d6bd4f4f3d9826e"
+    },
+    {
+      "path": "reports/DATASET_SHA256SUMS.txt",
+      "sha256": "1487919b2fc88c3a992ef3c9ced885301f274ff49f19044a3a84f6d84c6d95b0"
+    },
+    {
+      "path": "reports/figures/figure_manifest.json",
+      "sha256": "3800cff28cc675a6858ba775366ccf769b07d7a5e89a7e40c665b0e3b62b67ab"
+    },
+    {
+      "path": "reports/FINAL_ACCEPTANCE_REPORT.md",
+      "sha256": "6b4a2a55e214eb378513c959ed4c31059cd89dec2006af8a243c6ff02c50d3a8"
+    },
+    {
+      "path": "reports/FINAL_RESEARCH_REPORT.md",
+      "sha256": "08c0ae890540ad5cb22ae3989073713f8834b995d73a0a41adb22823ff05c36a"
+    },
+    {
+      "path": "reports/final_verified_dataset_manifest.json",
+      "sha256": "266ea5de2ce980c50cd78bbc586574a2823544a232c2051c512c67149ffda4b4"
+    },
+    {
+      "path": "reports/INTERIM_85_PERCENT_REPORT.md",
+      "sha256": "2e0773f381a4386b891a30e1981dd98475a4f9f7c1669ffc5147f6caa5781479"
+    },
+    {
+      "path": "reports/MANUSCRIPT_READINESS.md",
+      "sha256": "801856059706864784f898012882463afb86bcb0773dba87f09355d93c6744dd"
+    },
+    {
+      "path": "reports/PHASE1_PHASE2_PROGRESS.md",
+      "sha256": "b52639b91d8e02b1cd91a27aeb942f1f2570748559ce9557331da5b21107a4c5"
+    },
+    {
+      "path": "reports/PILOT_MK_M6_PRE-RUN_VALIDATION.md",
+      "sha256": "6c8d4f1ab4c3f35de3cb78a50a90dc7559bd0ecdd62ae68343c8d04004589c0a"
+    },
+    {
+      "path": "reports/PILOT_RECONCILIATION.md",
+      "sha256": "703f809c1d37b6e7fb77c003d1838b8cb1fcd5636e03504f65ba5ec05055870d"
+    },
+    {
+      "path": "reports/PROJECT_BASELINE_AUDIT.md",
+      "sha256": "fb8529f1601476819d868f84f0ffb5ccf4711d3fa1e9cfdcc888371e592c086b"
+    },
+    {
+      "path": "reports/README.md",
+      "sha256": "4227cfa0616cfb348385c9dd33713c70333d9f0d04d606c15766f8640f5c36d7"
+    },
+    {
+      "path": "reports/SecureFLResearch_Final_Report.md",
+      "sha256": "83ac98f35a9e984798d8d082997996eb98f879d867cf5cdea036afef50d04950"
+    },
+    {
+      "path": "reports/STAGED_EXPERIMENT_PLAN.md",
+      "sha256": "4af768c1cdde55e06b0f4e5f1f2e7919ac263bb037618d348653b79d0a60c644"
+    },
+    {
+      "path": "reports/STATISTICAL_ANALYSIS.md",
+      "sha256": "5f71734a487bdf5c2a3e3a96bead2e2db0d862ccb3b772170e87795fbe00c30a"
+    },
+    {
+      "path": "reports/TESTING_AND_REPRODUCIBILITY.md",
+      "sha256": "1fd351102f635ea178a1967de6577df40fbac65cd3e8d5c08754c04ccbc15778"
+    },
+    {
+      "path": "requirements.lock.txt",
+      "sha256": "ddd52b56b3fc0542cc519998722cf107d308780b77e73dbcac495cecdcfbd023"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "37b970f634b9f23bf00d6c0e02a8bed55553a02e1089e9f82604bc57102b77af"
+    },
+    {
+      "path": "research/EXPERIMENTAL_PROTOCOL.md",
+      "sha256": "1ab3e2027534a3ddf01717fa7b8de9aaee429a0f0cee52364d835bfc632dfc4c"
+    },
+    {
+      "path": "research/LITERATURE_REVIEW.md",
+      "sha256": "04ccd25dfffcc0ea4a1c0975a84efa8a574d6901c371d9a92202ceb3c568ef45"
+    },
+    {
+      "path": "research/MANUSCRIPT.md",
+      "sha256": "b4f243d850957f2588444fa4f8ce8a1fc876427c97345f9aa8d7f14c152f0567"
+    },
+    {
+      "path": "research/NOVELTY_ASSESSMENT.md",
+      "sha256": "eceaf9e3fb7d466bb6a21deb32c7a8b9db22ca76c6acbf302dd429a7de208508"
+    },
+    {
+      "path": "research/RELATED_WORK.md",
+      "sha256": "2045db617db4539887ef62aafc978f119a27b969cad2fc9c02ca3357fcee190a"
+    },
+    {
+      "path": "results/mnist_fedavg_clean_seed43/summary.json",
+      "sha256": "08f2c5772301bdad2ead6b7d50666d2b551f0a511f424c14cf384c1b54ddeb0a"
+    },
+    {
+      "path": "results/mnist_fedavg_clean_seed44/summary.json",
+      "sha256": "edc6e03b495f229b35f5ce603136e3806fdeb8fd0f517bac05ca2c69f6c02e37"
+    },
+    {
+      "path": "results/mnist_fedavg_clean_seed45/summary.json",
+      "sha256": "0c50dd116fc0a7f74012bc9261e187ccc70ec3080b3066a7f943e381bac0975f"
+    },
+    {
+      "path": "results/mnist_fedavg_clean_seed46/summary.json",
+      "sha256": "cf25543033d2fcdf4e0b22950449aa5503b3f0a60bab45ac9638a2e974f8b0ab"
+    },
+    {
+      "path": "results/mnist_fedavg_labelflip_20/summary.json",
+      "sha256": "f393b1d3c092e3e8d52964c4dac9199942ea99b1995b7d96975fb7f992a703f4"
+    },
+    {
+      "path": "results/mnist_fedavg_labelflip_20_seed43/summary.json",
+      "sha256": "9b294b43dce8d2001bd2b5c0570fa824ecf91cff85c9dba8d01dd0c46c4b1041"
+    },
+    {
+      "path": "results/mnist_fedavg_labelflip_20_seed44/summary.json",
+      "sha256": "fa53b7a11d456d525c8077eb48f8e5cfb8aaaac3e80de14c707d559d38ca3e54"
+    },
+    {
+      "path": "results/mnist_fedavg_labelflip_20_seed45/summary.json",
+      "sha256": "1f523dd441a28b14aef4bc5bd9b5da7194b6c77a7af9c1308f7545f948c0930a"
+    },
+    {
+      "path": "results/mnist_fedavg_labelflip_20_seed46/summary.json",
+      "sha256": "23f3f669e3d556436fdcffdbaf50f3555fc8f24e3ec414750834ab68914e793b"
+    },
+    {
+      "path": "results/mnist_fedavg_scale_20/summary.json",
+      "sha256": "76024634c2f69202d9fdabecc07ec675c678720f8175a49de45f2c3a50fda148"
+    },
+    {
+      "path": "results/mnist_fedavg_scale_20_seed43/summary.json",
+      "sha256": "c1e66dcfa1202eaf53804fb963380a4472314f406f2e88b275920715938228de"
+    },
+    {
+      "path": "results/mnist_fedavg_scale_20_seed44/summary.json",
+      "sha256": "963646832728d5fcba15623402935c7f2cac3709f337e56ef7ef49c27e4dd8f1"
+    },
+    {
+      "path": "results/mnist_fedavg_scale_20_seed45/summary.json",
+      "sha256": "07fbad9dc053d2f5826e48966e671aea260beac9dbc511ddb1f497fcc11adf36"
+    },
+    {
+      "path": "results/mnist_fedavg_scale_20_seed46/summary.json",
+      "sha256": "95cc83465844ab32d3851c322f02d29bb2914ae05de329cdd350625ccbd5dfd5"
+    },
+    {
+      "path": "results/mnist_fedavg_signflip_20/summary.json",
+      "sha256": "ba018273b7974860626d4a969e0b8d5e84c9e80dc324ad8aca3fba2312b61476"
+    },
+    {
+      "path": "results/mnist_fedavg_signflip_20_seed43/summary.json",
+      "sha256": "71bbc3a14abdeece36aa480e16637e6d1a624c56bf62c94f48569a67518c3755"
+    },
+    {
+      "path": "results/mnist_fedavg_signflip_20_seed44/summary.json",
+      "sha256": "fe05a38f952a222b5bbd239c558efdd6726b170695024bebec1f456744c7031d"
+    },
+    {
+      "path": "results/mnist_fedavg_signflip_20_seed45/summary.json",
+      "sha256": "fc38790495f468c04def65eaac3b1cbf6a86f6fe56b81b2da76a2181070982bb"
+    },
+    {
+      "path": "results/mnist_fedavg_signflip_20_seed46/summary.json",
+      "sha256": "a98900688204fcb5fa4c2ea7f5bf9a9a5d82e8d61485b149451e440fcc52ba81"
+    },
+    {
+      "path": "results/mnist_fedprox_clean/summary.json",
+      "sha256": "d86c7f9f470991dc94d5ee4dd1df4268fb005a0d3d2a7db7fb3010a4d82d0982"
+    },
+    {
+      "path": "results/mnist_iid_fedavg_corrected_smoke/summary.json",
+      "sha256": "190dc6d91412ca119068ea43bf4b5aef0359d2fdc3da194e2532777e5b842721"
+    },
+    {
+      "path": "results/mnist_iid_fedavg_smoke/summary.json",
+      "sha256": "097e58b308fa703a79f5db54b6500b0025809db54589127fae42e26449cc3cdf"
+    },
+    {
+      "path": "results/mnist_krum_clean/summary.json",
+      "sha256": "2a553301590186061db00d3e44fbc097f0f69b9cf5aa5883f8a8913aeb8dd3a8"
+    },
+    {
+      "path": "results/mnist_krum_clean_seed43/summary.json",
+      "sha256": "9eb7ca8ddb9c100744e4e5920f30634d9f99f1bf0a3db5a9573f27a3070e9b07"
+    },
+    {
+      "path": "results/mnist_krum_clean_seed44/summary.json",
+      "sha256": "bdddd9281431be3f1dee57c68db50e2df07ea0a665aebe794dcf8e38ce94f2ed"
+    },
+    {
+      "path": "results/mnist_krum_clean_seed45/summary.json",
+      "sha256": "3a1117012f3e7697b871badd5c4a19885cced88a81db71a8c90e6e4cb9382cea"
+    },
+    {
+      "path": "results/mnist_krum_clean_seed46/summary.json",
+      "sha256": "efa6da8e832d5309cbff2b9b190d9f6d736f6ba12e39836ddcf30a9114214a73"
+    },
+    {
+      "path": "results/mnist_krum_labelflip_20/summary.json",
+      "sha256": "aaed2e95886ae53506e9036e50dc5ba2964fa01b0cc10e0f1dde51a81eb63ce5"
+    },
+    {
+      "path": "results/mnist_krum_labelflip_20_seed43/summary.json",
+      "sha256": "ce34ba37001fbfc365e664eb3b8ec94c977af40a438962299bbe75d536108f8b"
+    },
+    {
+      "path": "results/mnist_krum_labelflip_20_seed44/summary.json",
+      "sha256": "57a974b5d2891f0f92e2c42dd28f1a956a5cd06420e7d64fc597ed7e516c6a94"
+    },
+    {
+      "path": "results/mnist_krum_labelflip_20_seed45/summary.json",
+      "sha256": "700dbc4c558f063274f73f5447453325df1078b90e0008c4b24145c5c9ce6731"
+    },
+    {
+      "path": "results/mnist_krum_labelflip_20_seed46/summary.json",
+      "sha256": "2f8f4fdfbdef81adda871ed2d451dc932052d339d1005421dbe5748ce2b61564"
+    },
+    {
+      "path": "results/mnist_krum_scale_20/summary.json",
+      "sha256": "2911b2b5a0a6425f84fc0468c67dfa40f6e2f5040ffac2f18b5c25dc29a793f6"
+    },
+    {
+      "path": "results/mnist_krum_scale_20_seed43/summary.json",
+      "sha256": "dc47ff35b29af3e08d39ec57664f0e391c28d958d827957c52e5a830367ec4c0"
+    },
+    {
+      "path": "results/mnist_krum_scale_20_seed44/summary.json",
+      "sha256": "dc6f057faf520a8e8626c096003433461e0405ccf02c1a89b42fb9f38bd38d56"
+    },
+    {
+      "path": "results/mnist_krum_scale_20_seed45/summary.json",
+      "sha256": "f73bc14b8b6fa7729d6bc48a42c22421501fddd8d5e787cb2d819ac7b837e5fe"
+    },
+    {
+      "path": "results/mnist_krum_scale_20_seed46/summary.json",
+      "sha256": "88947137cd50384458b182ea4ee60071e725d2eb1defe62414bc47014083ed61"
+    },
+    {
+      "path": "results/mnist_krum_signflip_20/summary.json",
+      "sha256": "8741e26768e4bdc28ccad75ad1aa53259aaa79774923e622c556ba7142ccd571"
+    },
+    {
+      "path": "results/mnist_krum_signflip_20_seed43/summary.json",
+      "sha256": "97fc23abb6cec10773211048c8c8206d3ea2f7d77e529a2fbfc56f1e29177880"
+    },
+    {
+      "path": "results/mnist_krum_signflip_20_seed44/summary.json",
+      "sha256": "fb75f0c95ee85716b47e921e218de3ef8893d74ecc838cc84d5cd97b904db726"
+    },
+    {
+      "path": "results/mnist_krum_signflip_20_seed45/summary.json",
+      "sha256": "bf8f99817a010f3e81c4491642ed7cb49cc83067d3bceeea2a3e78bc3d3986e3"
+    },
+    {
+      "path": "results/mnist_krum_signflip_20_seed46/summary.json",
+      "sha256": "a6ea2418a9209bcf66fc458bc9ac70d0e629ee8c64267d5f75e5c6eab3677321"
+    },
+    {
+      "path": "results/mnist_multi_krum_clean/summary.json",
+      "sha256": "5737414a810d7165249741505c73c9132bdd95998dec762015cea63d4d5497da"
+    },
+    {
+      "path": "results/mnist_multi_krum_clean_seed43/summary.json",
+      "sha256": "7c775e41927c3069ab1d4855c53090e01b7d3955e941df83d758a3f029c3f158"
+    },
+    {
+      "path": "results/mnist_multi_krum_clean_seed44/summary.json",
+      "sha256": "b26fb97c3dde97928f0c6a2d1de39100e3d82d7d30e664aa7e3dd3b2f0e23258"
+    },
+    {
+      "path": "results/mnist_multi_krum_clean_seed45/summary.json",
+      "sha256": "e833014234ce38c8b4d8bf028d2aa5435addba972819b6979b6bdcb3b9002a68"
+    },
+    {
+      "path": "results/mnist_multi_krum_clean_seed46/summary.json",
+      "sha256": "41c12dbeca779f1928b0a4888fb5db2f99c875f8075a5281710db231469b0fe5"
+    },
+    {
+      "path": "results/mnist_multi_krum_labelflip_20/summary.json",
+      "sha256": "4c1238dce3176c8f58883ca685f527714ec6482271341dd950668fea3de543eb"
+    },
+    {
+      "path": "results/mnist_multi_krum_labelflip_20_seed43/summary.json",
+      "sha256": "cf61dc1604a1ec169daf13e7d986123db1a4748cf858cbbfdcdb9f3088fc0d3b"
+    },
+    {
+      "path": "results/mnist_multi_krum_labelflip_20_seed44/summary.json",
+      "sha256": "c24472f390e05695942e8053be89d246bf2ed99d32dd9b99ef7532decb09cf1d"
+    },
+    {
+      "path": "results/mnist_multi_krum_labelflip_20_seed45/summary.json",
+      "sha256": "b38b63d745f901ea2f9c26fcaba79e3ed2b4e0d7402afd1886ff24fdbfd0c370"
+    },
+    {
+      "path": "results/mnist_multi_krum_labelflip_20_seed46/summary.json",
+      "sha256": "21993a20c9c2db57ea465c0b9ffc4f04d6541cdea505337b1050d7e51c210512"
+    },
+    {
+      "path": "results/mnist_multi_krum_scale_20/summary.json",
+      "sha256": "979d73408998ab25b1c16818e669edaf2ee3ac621fa74b363900d9a8b54a8d34"
+    },
+    {
+      "path": "results/mnist_multi_krum_scale_20_seed43/summary.json",
+      "sha256": "336fbcf9da1fb376d2daaf34646fd674347c52604b4aef8555723f80602fa8a6"
+    },
+    {
+      "path": "results/mnist_multi_krum_scale_20_seed44/summary.json",
+      "sha256": "f429f45af00db7803db9cdbfadbef101dad515af78224f4683d76b20609d5344"
+    },
+    {
+      "path": "results/mnist_multi_krum_scale_20_seed45/summary.json",
+      "sha256": "c9280995fbfa6bea3138a9c8cfa53f581f3c1acbe483be950913ab9831062049"
+    },
+    {
+      "path": "results/mnist_multi_krum_scale_20_seed46/summary.json",
+      "sha256": "ff723d7b6bce36dbf0c66c6ac7f3d4f602ff25dd686faf3b1f36f53fa2c1e697"
+    },
+    {
+      "path": "results/mnist_multi_krum_signflip_20/summary.json",
+      "sha256": "40219102ed2028bc637a06fd5df6905f933db64e5ecaa666af71b02e6222042b"
+    },
+    {
+      "path": "results/mnist_multi_krum_signflip_20_seed43/summary.json",
+      "sha256": "279375c2d2454c2b15b9d48b49b00ba198e5eb79df2f356543391ddc2247fbec"
+    },
+    {
+      "path": "results/mnist_multi_krum_signflip_20_seed44/summary.json",
+      "sha256": "6256c14b3b0f8a01e036279d644332a16c1b79f737aaf1ec28cd3175a903ca63"
+    },
+    {
+      "path": "results/mnist_multi_krum_signflip_20_seed45/summary.json",
+      "sha256": "896b76258b25fe7a36322ef0dba6f59f946ecca7fb89b1bd8320a6ce32ae3911"
+    },
+    {
+      "path": "results/mnist_multi_krum_signflip_20_seed46/summary.json",
+      "sha256": "02346441596d552e1c7bfea6b20afe90d0befeba567c2ed9d195594bb468969a"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_krum_clean_seed44/summary.json",
+      "sha256": "9318dd8fc03dc43a8c23df8cbdf0c55c17ab05247921c3cc162241cb52c37202"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_krum_clean_seed45/summary.json",
+      "sha256": "e7161b15986417e8a5ded08dbd04bd3610b7001e67fff6c94a19f071412e8064"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_krum_clean_seed46/summary.json",
+      "sha256": "561e48337107d581c8f19c5dc46de1e1b631ef0e3808681b14d623ce7a8d4785"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_krum_labelflip_seed44/summary.json",
+      "sha256": "0ec08498e31d315c25a6cc8b04d89e602c148fae3d08d01f77e09219543d45d4"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_krum_labelflip_seed45/summary.json",
+      "sha256": "162c3f6856eb77b3e8ec9a8c745f20dac8aed303f6531d3d6913e3642e1e0b47"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_krum_scale_seed44/summary.json",
+      "sha256": "b1a2a1efa88cd551efb716d1d5e1ea500933cdb8b24f85e527d1b727baca30ba"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_krum_scale_seed45/summary.json",
+      "sha256": "2d2ba2c4196cb26d5ea6434eb1adbd5bf69aa877ac25b8594e6bf4b8d4c82248"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_krum_signflip_seed44/summary.json",
+      "sha256": "6e334a6b53a1ba334acfbd96b6ab2b1bb03eb60553e2063d1444952d55cc1054"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_krum_signflip_seed45/summary.json",
+      "sha256": "739103cb454531833466ea9cdb601a26a9f114162cd0aeba9defb36782f7dce1"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_multi_krum_clean_seed44/summary.json",
+      "sha256": "480b8e14dfe51b9f34a13a1f8b4af57a89ae3ca2800a15fa726489db5d3515b5"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_multi_krum_clean_seed45/summary.json",
+      "sha256": "4be8ebcd20cc188177ad4162796b2cb85614b6c4a50a74e95f1f22f352b76ec3"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_multi_krum_labelflip_seed44/summary.json",
+      "sha256": "3eb7165f7c4ac8f8bd637126e910100d470aeba1f3dff2d4a9bd396a13e2d71e"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_multi_krum_labelflip_seed45/summary.json",
+      "sha256": "12a2dd8326d7feafa27ca5a10b87db764556453267abe8d3b2638f644f034745"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_multi_krum_scale_seed44/summary.json",
+      "sha256": "0b54c485e27cf6d38a7b6cf8cd26938656cd5dd9dbc428b54d0a6dd70311b7c6"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_multi_krum_scale_seed45/summary.json",
+      "sha256": "97e9ce4b3eb0ce6f2dd8410a1f1c48438a6ee35e6de319d33cb1885be8fe1386"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_multi_krum_signflip_seed44/summary.json",
+      "sha256": "995a5273fb9ef92e2fa2f589d94f5b69a6b499b058fa7e5fd377496d11972ff4"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46/diagnostic_krum_scores_multi_krum_signflip_seed45/summary.json",
+      "sha256": "4b3255043093b456f78450e5de052bb906fab5f2c363f9d4aa84741998427c91"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_krum_clean_seed44/summary.json",
+      "sha256": "9318dd8fc03dc43a8c23df8cbdf0c55c17ab05247921c3cc162241cb52c37202"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_krum_clean_seed45/summary.json",
+      "sha256": "e7161b15986417e8a5ded08dbd04bd3610b7001e67fff6c94a19f071412e8064"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_krum_clean_seed46/summary.json",
+      "sha256": "561e48337107d581c8f19c5dc46de1e1b631ef0e3808681b14d623ce7a8d4785"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_krum_labelflip_seed44/summary.json",
+      "sha256": "0ec08498e31d315c25a6cc8b04d89e602c148fae3d08d01f77e09219543d45d4"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_krum_labelflip_seed45/summary.json",
+      "sha256": "162c3f6856eb77b3e8ec9a8c745f20dac8aed303f6531d3d6913e3642e1e0b47"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_krum_labelflip_seed46/summary.json",
+      "sha256": "0dfe25d568f22c489b733dc0b219df74c4ce2afa4525aec36db9a4bd5a7d4a66"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_krum_scale_seed44/summary.json",
+      "sha256": "b1a2a1efa88cd551efb716d1d5e1ea500933cdb8b24f85e527d1b727baca30ba"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_krum_scale_seed45/summary.json",
+      "sha256": "2d2ba2c4196cb26d5ea6434eb1adbd5bf69aa877ac25b8594e6bf4b8d4c82248"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_krum_scale_seed46/summary.json",
+      "sha256": "f17232d6ca83aa54418d0e73d02dfa6943ffdc3654588b495a5b85086c639720"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_krum_signflip_seed44/summary.json",
+      "sha256": "6e334a6b53a1ba334acfbd96b6ab2b1bb03eb60553e2063d1444952d55cc1054"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_krum_signflip_seed45/summary.json",
+      "sha256": "739103cb454531833466ea9cdb601a26a9f114162cd0aeba9defb36782f7dce1"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_krum_signflip_seed46/summary.json",
+      "sha256": "a36bbca60893d653ab8d5c4f719ee6ab851046125edae37371a3f27de269a38b"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_multi_krum_clean_seed44/summary.json",
+      "sha256": "480b8e14dfe51b9f34a13a1f8b4af57a89ae3ca2800a15fa726489db5d3515b5"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_multi_krum_clean_seed45/summary.json",
+      "sha256": "4be8ebcd20cc188177ad4162796b2cb85614b6c4a50a74e95f1f22f352b76ec3"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_multi_krum_clean_seed46/summary.json",
+      "sha256": "bb79ab01bcc69322bc7745958589f3ce06beb89647753defff1ecb5465205d38"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_multi_krum_labelflip_seed44/summary.json",
+      "sha256": "3eb7165f7c4ac8f8bd637126e910100d470aeba1f3dff2d4a9bd396a13e2d71e"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_multi_krum_labelflip_seed45/summary.json",
+      "sha256": "12a2dd8326d7feafa27ca5a10b87db764556453267abe8d3b2638f644f034745"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_multi_krum_labelflip_seed46/summary.json",
+      "sha256": "069b1120eb67869d72e328f2b4ca03b94293470cc098d2933607852837a05408"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_multi_krum_scale_seed44/summary.json",
+      "sha256": "0b54c485e27cf6d38a7b6cf8cd26938656cd5dd9dbc428b54d0a6dd70311b7c6"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_multi_krum_scale_seed45/summary.json",
+      "sha256": "97e9ce4b3eb0ce6f2dd8410a1f1c48438a6ee35e6de319d33cb1885be8fe1386"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_multi_krum_scale_seed46/summary.json",
+      "sha256": "6c3a3796ce5aaee216cdf57bb9298ecb73d1683daac0f524e8668f34c1bbcede"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_multi_krum_signflip_seed44/summary.json",
+      "sha256": "995a5273fb9ef92e2fa2f589d94f5b69a6b499b058fa7e5fd377496d11972ff4"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_multi_krum_signflip_seed45/summary.json",
+      "sha256": "4b3255043093b456f78450e5de052bb906fab5f2c363f9d4aa84741998427c91"
+    },
+    {
+      "path": "results_diagnostic_krum_scores_seeds44_46_recovery/diagnostic_krum_scores_multi_krum_signflip_seed46/summary.json",
+      "sha256": "b75809298ca3bc92aa1ff245d35eba0e2e6a0c0f5c0f22721f9b902534ea3ada"
+    },
+    {
+      "path": "results_diagnostic_seed43/diagnostic_krum_labelflip_seed43/summary.json",
+      "sha256": "e7714583e472701fe7300f74ead54f35797de3a14b6df893c8173f32a9351210"
+    },
+    {
+      "path": "results_diagnostic_seed43/diagnostic_krum_scale_seed43/summary.json",
+      "sha256": "f1a9d694370f439aa36cd84e6e8e73da706be1e44e867e27a52ed5c9f7e0d21c"
+    },
+    {
+      "path": "results_diagnostic_seed43/diagnostic_krum_signflip_seed43/summary.json",
+      "sha256": "3916a9194cde99aafb2cbf1057d4b5a0db2bf6f516a2e632c664db4c64c2ec31"
+    },
+    {
+      "path": "results_diagnostic_seed43/diagnostic_multi_krum_labelflip_seed43/summary.json",
+      "sha256": "6e88fef79aec7b7319e2e92f1e75f9568402aa336a10545cfe5b0eb022e69885"
+    },
+    {
+      "path": "results_diagnostic_seed43/diagnostic_multi_krum_scale_seed43/summary.json",
+      "sha256": "da5fb7b0b35567917cb0251dec8bc73f534d94ee171c0a444f561a25aa365640"
+    },
+    {
+      "path": "results_diagnostic_seed43/diagnostic_multi_krum_signflip_seed43/summary.json",
+      "sha256": "8a6c0dd41b6aee6b95a8725c3fe8d04781a1e17168e6228d54602b2d857d2233"
+    },
+    {
+      "path": "results_diagnostic_seed43_krum_scores/diagnostic_krum_scores_krum_clean_seed43/summary.json",
+      "sha256": "e399067570727912d848cd7b7908910c8568a15356af32ee956316b5951779bb"
+    },
+    {
+      "path": "results_diagnostic_seed43_krum_scores/diagnostic_krum_scores_krum_labelflip_seed43/summary.json",
+      "sha256": "2c7d16fff76e351b0ad4ce0917bdef7001a2af7e10d60d5951af3c0a14dc445e"
+    },
+    {
+      "path": "results_diagnostic_seed43_krum_scores/diagnostic_krum_scores_krum_scale_seed43/summary.json",
+      "sha256": "4e4c7cc76f4a930dd533d5441e4b586c257fd2d904b1e30d9ffe23480d36f84f"
+    },
+    {
+      "path": "results_diagnostic_seed43_krum_scores/diagnostic_krum_scores_krum_signflip_seed43/summary.json",
+      "sha256": "6fa7279f8e4fc8382fe925931c9b675f4cddc962aad01561a32c14c1279eb713"
+    },
+    {
+      "path": "results_diagnostic_seed43_krum_scores/diagnostic_krum_scores_multi_krum_clean_seed43/summary.json",
+      "sha256": "dd9a9f75d25467494effdba0078ac24a92bd4bf6437e7296eea9fa06307cbea5"
+    },
+    {
+      "path": "results_diagnostic_seed43_krum_scores/diagnostic_krum_scores_multi_krum_labelflip_seed43/summary.json",
+      "sha256": "c7cbfab38bd8cddb1fb5fd26520becfdbc23f501e865c1c42286e5780a5248e1"
+    },
+    {
+      "path": "results_diagnostic_seed43_krum_scores/diagnostic_krum_scores_multi_krum_scale_seed43/summary.json",
+      "sha256": "bbdfc039e8c41f2084855a499869b37c098709f71558c3f020b4aef9626047f6"
+    },
+    {
+      "path": "results_diagnostic_seed43_krum_scores/diagnostic_krum_scores_multi_krum_signflip_seed43/summary.json",
+      "sha256": "2c8fbf24ec86cf37d73347143e4ca4c7479c3ab289f5f377556a5824a8610c87"
+    },
+    {
+      "path": "results_diagnostic_seed43_malicious/diagnostic_malicious_krum_clean_seed43/summary.json",
+      "sha256": "4fcdc4edc03d2e38c7738bf3307e585f593bd8d409f3711d3650694a2d50d3a5"
+    },
+    {
+      "path": "results_diagnostic_seed43_malicious/diagnostic_malicious_krum_labelflip_seed43/summary.json",
+      "sha256": "2048740892dddd3d7f53db3846d16ba2b4a54dfc066ed394af8270144492605c"
+    },
+    {
+      "path": "results_diagnostic_seed43_malicious/diagnostic_malicious_krum_scale_seed43/summary.json",
+      "sha256": "c6dd5bd5afc8077069ce6fb93f6b6ff334325a090e95762cafba8509fed63823"
+    },
+    {
+      "path": "results_diagnostic_seed43_malicious/diagnostic_malicious_krum_signflip_seed43/summary.json",
+      "sha256": "3127b16a782d0d4166fd771e56518b942fae747c81c57f2469e205eebaa76cab"
+    },
+    {
+      "path": "results_diagnostic_seed43_malicious/diagnostic_malicious_multi_krum_clean_seed43/summary.json",
+      "sha256": "6f525867a1984cfb16e154c40d33c2fb1b4f08ed8d1018fb12aff766d6795f56"
+    },
+    {
+      "path": "results_diagnostic_seed43_malicious/diagnostic_malicious_multi_krum_labelflip_seed43/summary.json",
+      "sha256": "b55ebcc98aec1138da879034fd6a93ffdab0ae2810ef5d576f84f80a6ed48188"
+    },
+    {
+      "path": "results_diagnostic_seed43_malicious/diagnostic_malicious_multi_krum_scale_seed43/summary.json",
+      "sha256": "e04878244f7c9c7d08b155674e8821624496b750fb1a7d989a811d59301f9446"
+    },
+    {
+      "path": "results_diagnostic_seed43_malicious/diagnostic_malicious_multi_krum_signflip_seed43/summary.json",
+      "sha256": "18c40ea7aa56b56c190ccc377ea365de04cbeb33529d6870d1f0a975a1fedd5e"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_fedavg_identity_seed43/summary.json",
+      "sha256": "eef9cc9a23bcf3ef0097ac9f8295d2655c797e647486c056b70a8132cfea6ff2"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_fedavg_identity_seed44/summary.json",
+      "sha256": "5817b6d167a29152f54e687d7dfd48fe8801bd067f3f76dcde1c51f3ce56c590"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_fedavg_none_seed43/summary.json",
+      "sha256": "4132a2041a7848b7d8c4019820469e02c1c6aa91c92f5c8423432b7bb52c2516"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_fedavg_none_seed44/summary.json",
+      "sha256": "79ef2635bfb939c40f09558f108073bae54ecd16c5a06938d3f45e08cc1a4ea0"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_fedavg_scaled_sign_flip_seed43/summary.json",
+      "sha256": "78bf724f303cb3804767a6a4bb7628ac648c4e9d07e5ebcebe09d1d9cb52c465"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_fedavg_scaled_sign_flip_seed44/summary.json",
+      "sha256": "ae13d56d06befb18480b5e638f7a0ce01aab789d142d87baafaff4eefa1a0db1"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_fedavg_sign_flip_seed43/summary.json",
+      "sha256": "2981015607ca0393809e4becc7e53a0f7cdfd43800d93d7652e213be17aea043"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_fedavg_sign_flip_seed44/summary.json",
+      "sha256": "09a96a9ed62c10162a553604df5c9fd6983234482f1e9601b695dc1491a39e77"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_fedprox_identity_seed43/summary.json",
+      "sha256": "0a8d398cd8d7bbf71a43325ecb5fad95a2bb81fd1840c632567117e8c08631aa"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_fedprox_identity_seed44/summary.json",
+      "sha256": "125e426d5dc8a710642024b9edc2b5f9733789bf6b4a410b8d26c4bbe4f72fc3"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_fedprox_none_seed43/summary.json",
+      "sha256": "420a4e689a56685d64e39fdd45bd637491b92edaca75a54aa32fa2894dddb5ef"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_fedprox_none_seed44/summary.json",
+      "sha256": "bb29085a0e73cbc1d7eda83246d215b87617a682c62a40d01aea57aa2a2783ee"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_fedprox_scaled_sign_flip_seed43/summary.json",
+      "sha256": "24af5cf9f4dc138054abf2a989a54c6a1c51c5810ec6b9b6a90a41ae903d33f1"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_fedprox_scaled_sign_flip_seed44/summary.json",
+      "sha256": "03f53ed9978dde3de68ec3d63f4709795f8be7c1c0d7fe1a1f676af077d72380"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_fedprox_sign_flip_seed43/summary.json",
+      "sha256": "70d561104bace5b06c1e06dc9e104f427471a8f4c382b3203b71a67a86e10023"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_fedprox_sign_flip_seed44/summary.json",
+      "sha256": "eea799d615a700eb99abdfde91f8ec9acfe7de3d01fbc4723e3f78ad1035de0c"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_krum_identity_seed43/summary.json",
+      "sha256": "2a130540cf1ad84f8964bcc6daff92507b49ee7284ca51915c35e0ec5480862b"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_krum_identity_seed44/summary.json",
+      "sha256": "dca50062470ef4d69c5b4d37af8d5f7997d80b2a852f4d9166ec5ef6a665eb6c"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_krum_none_seed43/summary.json",
+      "sha256": "2c91ce54bb17f1107d0a24e00e4128e658ec5f6fe39dc40b60bf1be0df61b7db"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_krum_none_seed44/summary.json",
+      "sha256": "bb1fc211a2f97c919686f3bd8416fe4f53674e5a9a5eb7d70fa35380f7bd9a5e"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_krum_scaled_sign_flip_seed43/summary.json",
+      "sha256": "384b0fbfd6036db31c9112e63650802d934506922deccbcd8108bba48f52f4fd"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_krum_scaled_sign_flip_seed44/summary.json",
+      "sha256": "db9b5a2b03bc198e3f4c3bad3a506c099e4c34cbdfff7933b594b04bfef13e1e"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_krum_sign_flip_seed43/summary.json",
+      "sha256": "d7dc58e6b0ef9fc1f8e26ee28128edbb275b8fd88a482edd895a830b89c80fc2"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_krum_sign_flip_seed44/summary.json",
+      "sha256": "e6f09274cd02c06c6201d5f5bbd0aabfee0bc0ca4ad10facf41a18d0fe5b9ad1"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_multi_krum_none_seed43/summary.json",
+      "sha256": "06fd056168c2e0211c06d7bede61aa4fffa7e880f0134e452fa96b01d3b64270"
+    },
+    {
+      "path": "results_pilot/pilot_mnist_multi_krum_none_seed44/summary.json",
+      "sha256": "f4030f9bd4a07b9a0100ad3b9ecb79f33416363e05e55ceb099ee6cae1a05f65"
+    },
+    {
+      "path": "results_smoke/mnist_smoke_counterfactual/summary.json",
+      "sha256": "a1c7648868085d3d4898e06e53ab81c14ebcb9b8b5864381f9edbc9635d47f9c"
+    },
+    {
+      "path": "scripts/analyze_all_experiments.py",
+      "sha256": "b2beef4e0b9732db18d673e60e27a9ab37fd1d71df493d5390e225cb168ae514"
+    },
+    {
+      "path": "scripts/analyze_clean_baselines.py",
+      "sha256": "ac937d11fdafcb71b3d5d565a5f4c08034ec48edd8bc3037e1a3ffa534bf75f9"
+    },
+    {
+      "path": "scripts/create_final_research_figures.py",
+      "sha256": "23fda06f51188a3e5fbc4f432b674821efa2a9a7c7875ea1b9e0085366a6ad07"
+    },
+    {
+      "path": "scripts/create_source_manifest.py",
+      "sha256": "d0f92e29e444001c1584405834965bb8b0af5106f3de85a12ad0d1f49d990223"
+    },
+    {
+      "path": "scripts/diagnose_krum_scores_seeds44_46.py",
+      "sha256": "05d9133a7eaa15c7413eae5b659b256481a6a9835912590d6dabe997f776ebd9"
+    },
+    {
+      "path": "scripts/diagnose_krum_scores_seeds44_46_recovery.py",
+      "sha256": "ec1f3eb2c8cc9c26d9fdf9caa2a5b193fc23945a70575211ffe84599ce23e96c"
+    },
+    {
+      "path": "scripts/diagnose_seed43_benign_updates.py",
+      "sha256": "d530f33a09a5855c93261e46daa84aa253a0e505f4bd14b6963cd803ac1054c3"
+    },
+    {
+      "path": "scripts/diagnose_seed43_krum_scores.py",
+      "sha256": "3eafa3b42b063e81997bd8918f3d00084006b0caf33cab12a6a9e3f364b41c1b"
+    },
+    {
+      "path": "scripts/diagnose_seed43_malicious_updates.py",
+      "sha256": "9cac92741d3414846b89b7e6a23e9cdf5bc417c476676e0502c0e856a8b2ebb3"
+    },
+    {
+      "path": "scripts/generate_pilot_configs.py",
+      "sha256": "2e15eeeb2bbaa1f20936e0dfe0f83fc99c33f977f57076a332b5aef6115fb22f"
+    },
+    {
+      "path": "scripts/generate_pilot_mk_m6_configs.py",
+      "sha256": "13b739aa969c1ea3aae57c80bfd79cc0e26f2244743d2bed7f541d124296b508"
+    },
+    {
+      "path": "scripts/reproduce_verified_analysis.py",
+      "sha256": "40096e8bc6edeb6e1170a2442ad8fa7b4e30cab905e766570dadd0575f9574f4"
+    },
+    {
+      "path": "scripts/run_pilot.py",
+      "sha256": "eb2d7e13551693aa1db494bee26325a8598c203faa46217a029f929c47ec2130"
+    },
+    {
+      "path": "scripts/run_verified_statistical_analysis.py",
+      "sha256": "6920e32db4c97235e3b67feb610c8b2b4ff2556e045386c5f2eca95cf88d4215"
+    },
+    {
+      "path": "src/securefl/__init__.py",
+      "sha256": "91447944015cec709e8aa7655f7e9d64e1e4508e7023a57fe3746911c0fc6fed"
+    },
+    {
+      "path": "src/securefl/aggregators/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/aggregators/aggregation.py",
+      "sha256": "222f2b8a293fbe715fd84c850fec42d12f923f83d201c3d21bcb536997dd244d"
+    },
+    {
+      "path": "src/securefl/api.py",
+      "sha256": "1dbf7e8ef664d3ce57fd7b30f71d7a2e664b017d71f02d98821660b124dd9aa6"
+    },
+    {
+      "path": "src/securefl/attacks/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/attacks/attacks.py",
+      "sha256": "8b7aceb000a45df4c5c2d20b50f38008440773e75adcb4f65accefc94a533991"
+    },
+    {
+      "path": "src/securefl/cli.py",
+      "sha256": "c708013e5506f8335cbd68e5dd40a70d1b10e9c9a0131c6c2a0d66f3b30643ff"
+    },
+    {
+      "path": "src/securefl/clients/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/clients/models.py",
+      "sha256": "5ce5efab79e7667ac4234965cadc4f4eaac612c9244e848ac7120504f23f14af"
+    },
+    {
+      "path": "src/securefl/clients/train.py",
+      "sha256": "2a353c283ad3df7384fb682da8dd9f88d03338c564b9178375c1c260aea7e6a5"
+    },
+    {
+      "path": "src/securefl/counterfactual.py",
+      "sha256": "37e7960c24db7dc4e3813cbdbcfedccf077074384ee6b9884412ef14efcdc852"
+    },
+    {
+      "path": "src/securefl/data/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/data/datasets.py",
+      "sha256": "07b83e04f73bbbd93a19dd4a599f933a1190a035b8f8cb46dbe7188549b7ec6c"
+    },
+    {
+      "path": "src/securefl/data/partition.py",
+      "sha256": "b43c029417304a1446b75a285d1791b2ae353948515f5c70fb848fd6a5cf49bf"
+    },
+    {
+      "path": "src/securefl/evaluation/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/evaluation/metrics.py",
+      "sha256": "40b5cff02f8c0a34ea04766209ac47e0095590ace681973a1c6226ce32d8f11e"
+    },
+    {
+      "path": "src/securefl/server/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/server/simulation.py",
+      "sha256": "a08e94c3d28b0cbf19c2af0b1de2f823088cc07aeae5f51121bc8c8c56f62cb7"
+    },
+    {
+      "path": "src/securefl/utils.py",
+      "sha256": "69a10a836ebc880c5eb3c09300732a91452de15af8d5b278ff2ebac0e8a1ab99"
+    },
+    {
+      "path": "src/securefl/validation.py",
+      "sha256": "3f70e5b6012b0750a2fcfc555770d0696a1e01c76da796ee4fe29e4dd353d67a"
+    },
+    {
+      "path": "src/secureflresearch.egg-info/dependency_links.txt",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "src/secureflresearch.egg-info/entry_points.txt",
+      "sha256": "ac052bb5c5c1f52bb1cb6b11af1327c78117fa9fb1c847b597613ff88e57a924"
+    },
+    {
+      "path": "src/secureflresearch.egg-info/requires.txt",
+      "sha256": "409af33589d5090c412d9861c0ee260962e27a2070783e9192e702c9ce2e35bf"
+    },
+    {
+      "path": "src/secureflresearch.egg-info/SOURCES.txt",
+      "sha256": "41c688c497bdfc2805c35971263ea608dffd3952ea5598e5ca3f36b06d668b21"
+    },
+    {
+      "path": "src/secureflresearch.egg-info/top_level.txt",
+      "sha256": "d86442331e1de16350218754e2236ac1c13734ebe4cd9f000a4f384a19532fc4"
+    },
+    {
+      "path": "tests/test_aggregation.py",
+      "sha256": "ef41d1b8923e7d3ff44c870be3a535050e90700e5faf03953768dfd9b60e3e12"
+    },
+    {
+      "path": "tests/test_api.py",
+      "sha256": "969ec1a80788c736bd679e60c492c94e0f8ed08c791253a203a7971a170c9d7b"
+    },
+    {
+      "path": "tests/test_attacks.py",
+      "sha256": "6b8117685dedf6de7389c9b41a6470183b6d82ddbf9407aa31d706e782756f6b"
+    },
+    {
+      "path": "tests/test_counterfactual.py",
+      "sha256": "0f87c1a3cf03e6a90e8e4eb84ea379c1c5aec9684f239887fcae0623d77e8b3c"
+    },
+    {
+      "path": "tests/test_fedavg_weight_validation.py",
+      "sha256": "062da69930f9a71c028cc3abff50f65ae52ff544bbac96cbb97455691ee7ec21"
+    },
+    {
+      "path": "tests/test_krum_feasibility.py",
+      "sha256": "7d48c68207c9723cbf4b41af181858179cd1c0a1242fe69a1395a261112b55c6"
+    },
+    {
+      "path": "tests/test_partition.py",
+      "sha256": "a2a7e760bef01a7a6cc661595d73a671e05354a7e44ab529aa736ae0097207ab"
+    },
+    {
+      "path": "tests/test_simulation_integration.py",
+      "sha256": "ec8f80e3f5f31da2d977208c536be660fcdac3ba1c96d2ab493316038ca37f37"
+    },
+    {
+      "path": "tests/test_validation.py",
+      "sha256": "4c2c3165c081c7cb21b4329942e8a53c1a51bf7f76dd63f2f69829c983ae145b"
+    }
+  ]
+}

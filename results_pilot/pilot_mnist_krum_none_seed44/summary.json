@@ -1,0 +1,22 @@
+{
+  "run_name": "pilot_mnist_krum_none_seed44",
+  "seed": 44,
+  "dataset": "mnist",
+  "partition": "iid",
+  "aggregator": "krum",
+  "malicious_clients": [],
+  "device": "cpu",
+  "actual_malicious_fraction": 0.0,
+  "assumed_byzantine_count": 0,
+  "attack_type": "none",
+  "clients_per_round": 10,
+  "num_clients": 10,
+  "config_sha256": "be5d69eb6f032c4c9840627506bca98a5cc2dcbf7a37873ce291fde0b5709cba",
+  "source_sha256": "cc95b550c3dbc90d9201a6155ed6a18aeb3eea551ebd7686c8cceb7d7de74a91",
+  "started_at_utc": "2026-12-04T18:33:25.079617+00:00",
+  "finished_at_utc": "2026-12-04T18:38:57.356923+00:00",
+  "runtime_seconds": 332.266,
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "torch_version": "2.15.0+cpu"
+}

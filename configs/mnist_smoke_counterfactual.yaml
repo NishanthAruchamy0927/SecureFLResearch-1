@@ -1,0 +1,33 @@
+run:
+  name: mnist_smoke_counterfactual
+  seed: 43
+  device: cpu
+  output_dir: results_smoke
+data:
+  name: mnist
+  root: data/raw
+  download: false
+  num_clients: 2
+  partition: iid
+  dirichlet_alpha: 0.5
+  min_samples_per_client: 10
+model:
+  name: mnist_cnn
+training:
+  rounds: 1
+  local_epochs: 1
+  batch_size: 128
+  learning_rate: 0.01
+  momentum: 0.0
+  mu: 0.01
+federation:
+  clients_per_round: 2
+  aggregator: fedavg
+  f_assumed: 0
+  m: null
+attack:
+  type: none
+  malicious_fraction: 0.0
+  scale_factor: 10.0
+  flip_source: 1
+  flip_target: 7

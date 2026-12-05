@@ -1,0 +1,39 @@
+{
+  "dataset": "mnist",
+  "source": "torchvision.datasets",
+  "recorded_at_utc": "2026-11-27T20:21:41.864833+00:00",
+  "files": [
+    {
+      "relative_path": "MNIST\\raw\\t10k-images-idx3-ubyte",
+      "bytes": 7840016
+    },
+    {
+      "relative_path": "MNIST\\raw\\t10k-images-idx3-ubyte.gz",
+      "bytes": 1648877
+    },
+    {
+      "relative_path": "MNIST\\raw\\t10k-labels-idx1-ubyte",
+      "bytes": 10008
+    },
+    {
+      "relative_path": "MNIST\\raw\\t10k-labels-idx1-ubyte.gz",
+      "bytes": 4542
+    },
+    {
+      "relative_path": "MNIST\\raw\\train-images-idx3-ubyte",
+      "bytes": 47040016
+    },
+    {
+      "relative_path": "MNIST\\raw\\train-images-idx3-ubyte.gz",
+      "bytes": 9912422
+    },
+    {
+      "relative_path": "MNIST\\raw\\train-labels-idx1-ubyte",
+      "bytes": 60008
+    },
+    {
+      "relative_path": "MNIST\\raw\\train-labels-idx1-ubyte.gz",
+      "bytes": 28881
+    }
+  ]
+}

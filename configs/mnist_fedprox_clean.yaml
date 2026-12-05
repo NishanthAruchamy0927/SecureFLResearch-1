@@ -1,0 +1,34 @@
+﻿run:
+  name: mnist_fedprox_clean
+  seed: 42
+  device: auto
+  output_dir: results
+data:
+  name: mnist
+  root: data/raw
+  download: true
+  num_clients: 10
+  partition: iid
+  dirichlet_alpha: 0.5
+  min_samples_per_client: 10
+model:
+  name: mnist_cnn
+training:
+  rounds: 3
+  local_epochs: 1
+  batch_size: 64
+  learning_rate: 0.01
+  momentum: 0.0
+  mu: 0.01
+federation:
+  clients_per_round: 10
+  aggregator: fedprox
+  m: null
+attack:
+  type: none
+  malicious_fraction: 0.0
+  scale_factor: 10.0
+  flip_source: 1
+  flip_target: 7
+
+

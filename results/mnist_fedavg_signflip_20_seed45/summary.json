@@ -1,0 +1,12 @@
+{
+  "run_name": "mnist_fedavg_signflip_20_seed45",
+  "seed": 45,
+  "dataset": "mnist",
+  "partition": "iid",
+  "aggregator": "fedavg",
+  "malicious_clients": [
+    5,
+    8
+  ],
+  "device": "cpu"
+}
