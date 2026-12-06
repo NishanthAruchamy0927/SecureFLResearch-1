@@ -1,175 +1,138 @@
 # SecureFLResearch
 
-A reproducible baseline laboratory for cross-silo / federated-learning robustness research.
-This repository deliberately starts with established baselines. It does **not** claim a novel
-defense or implement a final proposed research contribution.
+A reproducible simulation study of **Byzantine-robust aggregation in federated learning**. It compares FedAvg, Krum and Multi-Krum on MNIST under three model-poisoning attacks: update scaling, sign flipping and label flipping. The study comes with a provenance-checked experiment runner, a statistical analysis pipeline, a FastAPI backend and a research dashboard.
 
-## Included
+> **Scope.** This repository evaluates *established* aggregation rules under a frozen, pre-registered protocol. It does not propose a new defence. It is a simulation, not a deployment: there is no secure aggregation, no differential privacy and no formal guarantee.
 
-- Automatic MNIST and CIFAR-10 acquisition through `torchvision`
-- IID and Dirichlet label-skew client partitions
-- FedAvg, FedProx, Krum and Multi-Krum aggregation
-- Label-flipping, scaling, sign-flipping, scaled-sign-flip, identity, ALIE, and IPM attack utilities
-- Explicit C0-C3 simulation conditions, deterministic client training streams, and shadow-aggregate diagnostics
-- FastAPI backend and React/Vite research dashboard
-- Seed-controlled simulations, YAML experiment configuration, CSV/JSON/JSONL results
-- Unit tests for partitioning, aggregation and attacks
-- Optional FEMNIST acquisition notes (download/conversion is kept separate because
-  FEMNIST distributions vary by source and representation)
+| Document | Purpose |
+|---|---|
+| [`EXPERIMENTAL_PROTOCOL.md`](EXPERIMENTAL_PROTOCOL.md) | Protocol v2.0: hypotheses, design, metrics and statistics, all fixed before any run |
+| [`RESULTS_ANALYSIS.md`](RESULTS_ANALYSIS.md) | Results of the protocol-v2 campaign, with tables, figures and tests |
+| [`FINAL_RESEARCH_PAPER.md`](FINAL_RESEARCH_PAPER.md) | The paper |
+| [`PROJECT_COMPLETION_AUDIT.md`](PROJECT_COMPLETION_AUDIT.md) | What was wrong in the published baseline and how each problem was handled |
+| [`REPRODUCIBILITY_GUIDE.md`](REPRODUCIBILITY_GUIDE.md) | How to verify or reproduce every number |
+| [`API_DOCUMENTATION.md`](API_DOCUMENTATION.md) | Backend endpoints |
+| [`FINAL_TEST_REPORT.md`](FINAL_TEST_REPORT.md) | Test results for this release |
+| [`CHANGELOG.md`](CHANGELOG.md) | Changes since the baseline |
 
-## Requirements
+---
 
-- Python 3.10 or 3.11 recommended
-- CPU works for smoke tests; CUDA is optional
-- Internet access on first run to download datasets
+## Study design in brief
 
-## Windows PowerShell setup
+| Item | Setting |
+|---|---|
+| Data | MNIST: 55,000 training images split among 10 clients (IID, or Dirichlet α = 0.5), a 5,000-image validation set and the 10,000-image test set |
+| Model | Small CNN (two convolutional layers, two fully connected layers); SGD with learning rate 0.01, batch 64, 1 local epoch, **10 rounds** |
+| Aggregators | FedAvg (weighted by sample count), Krum, Multi-Krum (m = 6). **f_assumed = 2 in every arm**, clean or attacked |
+| Attacks | 2 of 10 clients are malicious. Attacks: scaling (update ×10), sign flip (update reversed, ×−1), label flip (class 1 → 7) |
+| Seeds | 10 paired seeds per cell. Every aggregator sees the same partition, the same attackers and the same client randomness |
+| Statistics | Exact paired sign-flip permutation tests, Holm-corrected over 12 confirmatory comparisons, bootstrap 95% CIs, Cohen's d_z |
+| Further experiments | non-IID (E5), C1/C2 counterfactual pairs that measure each attacker's influence (E6), sensitivity to the malicious fraction and to m (E7), bitwise reproducibility re-runs |
+
+There are 314 frozen configurations in `configs/protocol_v2/`, each listed with its SHA-256 hash. Results are in `results_v2/`, `results_v2_pairs/`, `results_v2_sensitivity/` and `results_v2_repro/`.
+
+The runs in `results/` are the **historical** baseline experiments. They used 3 rounds and set f from the true number of attackers, so they are kept as evidence only and no claim rests on them. See `PROJECT_COMPLETION_AUDIT.md`, C-3.
+
+---
+
+## Quick start (Windows PowerShell)
 
 ```powershell
-cd D:\SecureFLResearch_v2
-py -3.11 -m venv .venv
+py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-pip install -e ".[dev,web]"
+pip install --index-url https://download.pytorch.org/whl/cu128 torch==2.11.0+cu128 torchvision==0.26.0+cu128
+pip install -r requirements.lock.protocol_v2.txt
+pip install -e ".[dev,web,analysis]"
+
+python -m securefl.cli download --config configs/mnist_iid.yaml    # MNIST into data/raw (checked against its byte hashes)
+python scripts/create_source_manifest.py --verify                  # provenance gate must print "valid": true
+python -m pytest -q
 ```
 
-If Python 3.11 is not installed, use `py -0p` to inspect installed versions and create
-the environment with an available supported Python version.
+On a machine without CUDA, install the CPU builds of torch and torchvision instead and set `device: cpu`.
 
-## Download and verify data
-
+### Rebuild the analysis from the saved runs
 ```powershell
-python -m securefl.cli download --config configs/mnist_iid.yaml
-python -m securefl.cli download --config configs/cifar10_dirichlet.yaml
+python scripts/analyze_protocol_v2.py
 ```
+This writes tables to `reports/protocol_v2/` and figures, as PNG and PDF, to `reports/figures/protocol_v2/`.
 
-Datasets are stored under `data/raw/` by default. They are not included in the source ZIP.
-The downloader writes `data/manifest.json` with dataset, source, timestamp and basic
-file metadata. `torchvision` performs its own download/extraction checks.
-
-## Run a baseline experiment
-
+### Run experiments
 ```powershell
-python -m securefl.cli run --config configs/mnist_iid.yaml
+python -m securefl.cli run --config configs/protocol_v2/main_iid/v2_iid_krum_scale_s43.yaml   # one run
+python scripts/run_protocol_v2.py status                                                     # campaign progress
+python scripts/run_protocol_v2.py run --workers 3                                            # all pending runs (resumable)
 ```
+A run refuses to start in three cases:
+- the source tree does not match `reports/SOURCE_REVISION_MANIFEST.json`;
+- the MNIST bytes do not match `data/mnist_dataset_identity.json`;
+- its output folder already exists.
 
-For a quick CPU smoke test, edit the YAML to use fewer clients, fewer rounds and one local
-epoch. Results are written to `results/<run_name>/metrics.csv` and `summary.json`.
-Every run uses a new output directory; an existing run directory is rejected rather than overwritten.
+Finished results are never overwritten. See `REPRODUCIBILITY_GUIDE.md`.
 
-## Counterfactual runs
-
-The optional top-level `counterfactual.condition` selects one protocol condition (`C0`, `C1`,
-`C2`, or `C3`). Conditions run separately; the simulator does not launch multiple conditions
-automatically. C0-C2 require 10 configured clients and full participation. C3 requires 10
-configured clients, exactly two designated identities, and `clients_per_round: 8`; it removes
-the designated identities and trains only the remaining eight honest clients.
-
-Example configuration fragment for a C2 scaled-sign-flip shadow replay:
-
-```yaml
-counterfactual:
-  condition: C2
-attack:
-  type: scaled_sign_flip
-  malicious_fraction: 0.2
-  scale_factor: 10.0
-federation:
-  clients_per_round: 10
-  f_assumed: 2
-```
-
-The complete configuration still needs the ordinary run, data, model, training, and federation
-fields. C0 instead requires `attack.type: none` and `malicious_fraction: 0.0`. C1/C2 require
-a non-`none` attack that designates exactly two clients, and an explicit `f_assumed`. C3 requires a configured non-`none`
-attack only to designate the two identities to remove; it does not apply the attack to retained
-clients. Krum-based C3 runs require `f_assumed: 0` or omit it.
-
-For these explicit conditions, local training uses a SHA-256-derived seed for each
-`(run seed, round, client ID)` and isolates Python, NumPy, and PyTorch random state. The same
-client/round stream is reused for C2 honest replay, enabling matched DataLoader shuffle order.
-This does not make attacked and honest examples or global trajectories identical. CPU tests
-verify deterministic replay; CUDA kernels and external RNG sources are not certified.
-
-Each run writes `run_status.json`. Explicit C0-C3 runs also write `counterfactual.jsonl` with
-client/update/global/shadow hashes, stream IDs and seeds, condition metadata, and failure
-records. The protocol is still a draft, and no full MNIST C0-C3 experiment has been run.
-
-## Run tests
-
+### Dashboard
 ```powershell
-pytest -q
+python -m uvicorn securefl.api:app --host 127.0.0.1 --port 8000      # terminal 1
+cd frontend; npm ci; npm run dev -- --host 127.0.0.1                 # terminal 2 → http://127.0.0.1:5173
 ```
+The dashboard has nine pages:
 
-## Start the research dashboard
+| Page | Contents |
+|---|---|
+| Overview | Headline results |
+| Architecture | Simulation pipeline and threat model |
+| Configuration | Parameterised run builder |
+| Simulation | Live log, plus round-by-round replay of client selection and update norms |
+| Attacks | Attacked run compared with the matching clean run |
+| Comparison | Statistical tables and small multiples |
+| Results | Run explorer, file downloads, figure gallery |
+| Provenance | Manifest and dataset checks, campaign log, reproducibility checks |
+| Documentation | The project documents |
 
-```powershell
-# Terminal 1: backend
-cd D:\SecureFLResearch_v2
-.\.venv\Scripts\Activate.ps1
-python -m uvicorn securefl.api:app --host 127.0.0.1 --port 8000
+Every value on these pages comes from the API, which reads the saved results. Screenshots are in `reports/ui_screenshots/` (`bash scripts/capture_ui_screenshots.sh` regenerates them).
 
-# Terminal 2: frontend
-cd D:\SecureFLResearch_v2\frontend
-npm run dev -- --host 127.0.0.1
-```
+---
 
-Open `http://127.0.0.1:5173`. The API is available at `http://127.0.0.1:8000/docs`.
-
-The dashboard displays real historical experiment summaries, configuration files, result history, exports, analytics, client/malicious/selected status, and run controls. It does not fabricate metrics.
-
-## Run reproducibility checks
-
-```powershell
-pytest -q
-python scripts\create_source_manifest.py
-python scripts\run_verified_statistical_analysis.py
-npm --prefix frontend run build
-```
-
-The latest verified Python suite result is recorded in `reports/TESTING_AND_REPRODUCIBILITY.md`.
-
-## Project layout
+## Repository layout
 
 ```text
-configs/                  Reproducible YAML experiment configurations
-data/                     Downloaded datasets and manifests (git-ignored)
+configs/protocol_v2/      Frozen protocol-v2 configs and their SHA-256 manifest
+configs/*.yaml            Historical and example configurations
 src/securefl/
-  data/                   Dataset loading and client partitioning
-  clients/                Local training
-  server/                 Federated simulation loop
-  aggregators/            FedAvg, FedProx-compatible updates, Krum
-  attacks/                Attack transformations
-  evaluation/             Metrics
-  cli.py                  Download/run commands
+  data/                   MNIST loading, byte-identity check, train/validation split, IID/Dirichlet partitions
+  clients/                Local training (one RNG stream per client)
+  server/                 Simulation loop, per-round diagnostics, run records
+  aggregators/            FedAvg, Krum, Multi-Krum (with feasibility checks)
+  attacks/                Scaling, sign flip, label flip, and further attacks
+  evaluation/             Accuracy, macro-F1, loss, confusion matrix, targeted flip rate
+  counterfactual*.py      C0–C3 counterfactual conditions and C1/C2 pair verification
+  provenance.py           Source manifest (schema 2)
   api.py                  FastAPI research API
-  counterfactual.py       C0-C3 replay, deterministic stream, and hashing helpers
-  validation.py           Configuration validation
-frontend/                 React/Vite research dashboard
-research/                 Literature, protocol, and novelty documents
-experiments/              Experiment notes and entry points
-reports/                  Generated reports
-results/                  Generated metrics (git-ignored)
-tests/                    Unit tests
+scripts/
+  run_protocol_v2.py      Campaign generator and runner (resumable)
+  analyze_protocol_v2.py  Statistics, tables and figures
+  create_source_manifest.py
+  capture_ui_screenshots.sh
+frontend/                 React 19 + Vite dashboard
+results/                  Historical baseline runs (kept unchanged)
+results_v2*/              Protocol-v2 runs
+reports/                  Analysis outputs, figures, audits and earlier reports
+research/                 Literature review, references, protocol v1.1 (superseded)
+tests/                    pytest suite
 ```
 
-## Important scientific safeguards
+## Scientific safeguards built into the code
 
-1. Keep a clean test set separate from all client training data.
-2. Report seeds, partition concentration (`alpha`), malicious fraction and attacker strategy.
-3. Do not compare algorithms using different client partitions or attack realizations.
-4. Krum's standard assumptions include a bound on the number of Byzantine clients; configure
-   `f` consistently with the experiment and ensure the number of clients is sufficient.
-5. This starter simulator is a research baseline, not a production secure-FL deployment.
-   It does not yet provide cryptographic secure aggregation, differential privacy, or
-   formal security proofs.
-6. FEMNIST should be evaluated with writer-level grouping; do not randomly mix writers
-   and then describe the result as a natural federated partition.
-7. Common random numbers in C0-C2 currently mean matching per-client/round random streams
-   and DataLoader ordering, not identical trajectories. Full research datasets, GPU execution,
-   and external RNG sources still require validation.
+1. Clients train only on the 55k training portion. Model selection may use only the validation set; the test set is used for reporting only.
+2. Arms are compared on the same partition, the same attacker identities and the same client random streams, so differences come from the aggregator.
+3. Krum and Multi-Krum use a fixed `f_assumed` from the config. The true number of attackers is never passed to them.
+4. Every run records hashes of its config, source revision, dataset, split, partition and execution id. Each round records Krum scores, client update norms, selections and the global-state hash.
+5. Hypotheses and tests were fixed before data collection. The analysis reports every confirmatory comparison, significant or not.
 
-## Next research milestone
+## Limitations
 
-After baseline validation, reconstruct and faithfully implement the selected closest published
-defenses, then freeze the threat model and contribution before adding a proposed algorithm.
+The study uses one dataset, one small model, 10 clients and 10 rounds. Attackers are not adaptive and do not collude beyond using the same attack. Results may not carry over to larger models, cross-device settings or adaptive attacks. See `FINAL_RESEARCH_PAPER.md`, Limitations.
+
+## License
+
+The repository has no license file, so reuse needs the authors' permission. MNIST is not included here; it is downloaded from its original source.

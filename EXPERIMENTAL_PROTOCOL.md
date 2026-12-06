@@ -144,3 +144,21 @@ Each run directory contains `config.json`, `run_status.json`, `summary.json`, `m
 - **Per-round outcomes:** train, validation and test loss, test and validation accuracy and macro-F1, and the test confusion matrix.
 - **Per-round aggregation:** selections, Krum scores, malicious participation and selection, client update norms, and global-state hashes before and after aggregation.
 - **Run metadata:** runtime, device, software versions and execution status.
+
+---
+
+## Erratum (2026-12-06)
+
+§ header, "Implementation": the inventory says **312** generated YAML files. `configs/protocol_v2/` holds **314**, and `configs/protocol_v2/manifest.json` lists all 314:
+
+| Group | Files |
+|---|---|
+| main_iid | 60 |
+| main_iid_ext | 60 |
+| noniid | 60 |
+| pairs | 54 |
+| sens_fraction | 54 |
+| sens_m | 24 |
+| repro | 2 |
+
+The two `repro` configs re-run two main-IID cells to check bitwise reproducibility. They were added before any v2 run started; the count in the header was not updated. No research parameter changed. The original sentence is left as written.
