@@ -1,0 +1,37 @@
+run:
+  device: cuda
+  rng_scheme: per_client_stream
+  name: v2_iid_multi_krum_m4_signflip_s44
+  seed: 44
+  output_dir: results_v2_sensitivity
+data:
+  name: mnist
+  root: data/raw
+  download: false
+  num_clients: 10
+  partition: iid
+  dirichlet_alpha: 0.5
+  min_samples_per_client: 10
+  validation_size: 5000
+  validation_seed: 0
+  in_memory: true
+model:
+  name: mnist_cnn
+training:
+  rounds: 10
+  local_epochs: 1
+  batch_size: 64
+  learning_rate: 0.01
+  momentum: 0.0
+  mu: 0.01
+federation:
+  clients_per_round: 10
+  aggregator: multi_krum
+  f_assumed: 2
+  m: 4
+attack:
+  scale_factor: 10.0
+  flip_source: 1
+  flip_target: 7
+  type: sign_flip
+  malicious_fraction: 0.2

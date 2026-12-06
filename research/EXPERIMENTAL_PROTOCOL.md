@@ -1,5 +1,7 @@
 # Revised Experimental Protocol
 
+> **Superseded (2026-12-06):** this draft v1.1 is retained unchanged as a historical record. The frozen protocol used for all protocol-v2 experiments is [`EXPERIMENTAL_PROTOCOL.md`](../EXPERIMENTAL_PROTOCOL.md) (v2.0) in the repository root.
+
 **Status:** DRAFT v1.1 — not frozen; Multi-Krum parameter decision recorded 2026-12-05, while implementation and protocol gaps remain  
 **Scope:** MNIST cross-silo simulation; no claim of universal Byzantine robustness.  
 **Freeze rule:** Endpoint definitions, seed set, hypotheses, and margins must not change after confirmatory data are viewed.

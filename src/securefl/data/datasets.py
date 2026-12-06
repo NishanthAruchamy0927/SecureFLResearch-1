@@ -337,9 +337,27 @@ def write_manifest(dataset_name: str, root: str | Path) -> Path:
     except FileExistsError:
         existing = output.read_text(encoding="utf-8")
         if existing != content:
-            raise FileExistsError(
-                f"Dataset identity already exists with different bytes; refusing to overwrite: {output}"
+            # The identity file is the frozen reference. Environment metadata such as the
+            # installed torchvision version may legitimately differ; what must not differ
+            # is the set of local artifact bytes. Accept the existing reference only when
+            # every recorded artifact hash verifies against the local files.
+            try:
+                recorded = json.loads(existing)
+            except json.JSONDecodeError:
+                recorded = None
+            recorded_check = (
+                validate_dataset_identity(recorded, _dataset_directory(dataset_name, Path(root)))
+                if isinstance(recorded, dict)
+                else {"valid": False}
             )
+            same_artifacts = isinstance(recorded, dict) and recorded.get("artifacts") == identity[
+                "artifacts"
+            ]
+            if not (recorded_check["valid"] and same_artifacts):
+                raise FileExistsError(
+                    "Dataset identity already exists with different artifact bytes; refusing to "
+                    f"overwrite: {output}"
+                )
     return output
 
 

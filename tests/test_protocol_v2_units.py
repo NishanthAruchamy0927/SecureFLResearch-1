@@ -204,3 +204,49 @@ def test_dirichlet_alpha_must_be_positive():
     cfg["data"].update(partition="dirichlet", dirichlet_alpha=0)
     with pytest.raises(ValueError):
         validate_config(cfg)
+
+
+# ---------------------------------------------------------------- fast loader equivalence
+def _nested_materialized():
+    from torch.utils.data import Subset
+
+    from securefl.attacks.attacks import LabelFlippedDataset
+
+    base = MaterializedDataset(torch.randn(300, 1, 4, 4), (np.arange(300) * 7) % 10)
+    pool, _, _ = split_train_validation(base, 50, 1)
+    client = Subset(pool, list(range(3, 203, 2)))
+    return base, client, LabelFlippedDataset(client, 1, 7)
+
+
+@pytest.mark.parametrize("flipped", [False, True])
+def test_tensor_batch_loader_matches_dataloader_exactly(flipped):
+    from torch.utils.data import DataLoader
+
+    from securefl.clients.train import _resolve_tensor_view, _TensorBatchLoader
+
+    _, client, flipped_client = _nested_materialized()
+    dataset = flipped_client if flipped else client
+    g1, g2 = torch.Generator().manual_seed(99), torch.Generator().manual_seed(99)
+    reference = DataLoader(dataset, batch_size=16, shuffle=True, generator=g1)
+    fast = _TensorBatchLoader(_resolve_tensor_view(dataset), 16, g2)
+    for _epoch in range(2):
+        pairs = list(zip(reference, fast, strict=True))
+        for (x_ref, y_ref), (x_fast, y_fast) in pairs:
+            assert torch.equal(x_ref, x_fast)
+            assert torch.equal(y_ref, y_fast)
+    assert torch.equal(g1.get_state(), g2.get_state())
+
+
+def test_train_local_fast_path_is_bitwise_identical(monkeypatch):
+    import securefl.clients.train as train_module
+    from securefl.clients.train import train_local
+
+    _, _, dataset = _nested_materialized()
+    model = torch.nn.Sequential(torch.nn.Flatten(), torch.nn.Linear(16, 10))
+    config = {"batch_size": 8, "learning_rate": 0.05, "local_epochs": 2}
+    fast_state, fast_loss, n = train_local(model, dataset, config, torch.device("cpu"), rng_seed=5)
+    monkeypatch.setattr(train_module, "_resolve_tensor_view", lambda _dataset: None)
+    slow_state, slow_loss, _ = train_local(model, dataset, config, torch.device("cpu"), rng_seed=5)
+    assert n == len(dataset)
+    assert fast_loss == slow_loss
+    assert all(torch.equal(fast_state[k], slow_state[k]) for k in fast_state)

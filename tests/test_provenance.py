@@ -185,3 +185,15 @@ def test_partition_identity_changes_when_seed_changes():
         build_partition_identity(dataset, first, "iid", seed=19)["assignments_sha256"]
         != (build_partition_identity(dataset, second, "iid", seed=20)["assignments_sha256"])
     )
+
+
+def test_existing_dataset_identity_is_reused_when_only_environment_metadata_differs(tmp_path):
+    _write_dataset(tmp_path)
+    manifest_path = write_manifest("mnist", tmp_path)
+    recorded = json.loads(manifest_path.read_text(encoding="utf-8"))
+    recorded["torchvision_version"] = "0.0.0-other-environment"
+    original = json.dumps(recorded, indent=2, sort_keys=True, ensure_ascii=True) + "\n"
+    manifest_path.write_text(original, encoding="utf-8")
+    assert write_manifest("mnist", tmp_path) == manifest_path
+    assert manifest_path.read_text(encoding="utf-8") == original  # reference not rewritten
+    assert verify_dataset_identity(manifest_path, tmp_path)["valid"]

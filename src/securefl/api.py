@@ -29,6 +29,11 @@ RESULT_ROOTS = (
     (ROOT / "results_pilot", "pilot"),
     (ROOT / "results_smoke", "smoke"),
     (ROOT / "results_pilot_mk_m6", "pilot"),
+    (ROOT / "results_v2", "protocol_v2"),
+    (ROOT / "results_v2_pairs", "protocol_v2_pairs"),
+    (ROOT / "results_v2_sensitivity", "protocol_v2_sensitivity"),
+    (ROOT / "results_v2_repro", "protocol_v2_repro"),
+    (ROOT / "results_api", "interactive"),
 )
 REPORT_FILES = {
     "experimental-protocol": ("Experimental protocol", ROOT / "research" / "EXPERIMENTAL_PROTOCOL.md"),

@@ -1,0 +1,2205 @@
+{
+  "protocol_version": "2.0",
+  "generator": "scripts/run_protocol_v2.py",
+  "generated_at_utc": "2026-12-06T14:41:30.872105+00:00",
+  "configs": [
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_clean_s43.yaml",
+      "sha256": "b4b0d19dc554a5c64b0231eddf7d725ed5b6cb5b38a59a372df82326e2920c57",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_clean_s43"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_scale_s43.yaml",
+      "sha256": "c9acdde412a8dfe4955ac2b8e2f2a808eecc98ddf268431e7da2497288e6368b",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_scale_s43"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_signflip_s43.yaml",
+      "sha256": "242b0fdef30faa41d088642b69933e559ce9b152cba3ea9634081bdbe72537ce",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_signflip_s43"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_labelflip_s43.yaml",
+      "sha256": "0e6d1f6b81a1610e0053a2dd1a4d7d1d53b28a3a9c64ec771ed48f50cc619524",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_s43"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_clean_s43.yaml",
+      "sha256": "f3e4efecf55d9cf17573665d00836739ae56858105c4ed9da90f57ea6b931a3c",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_clean_s43"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_scale_s43.yaml",
+      "sha256": "0a0786a6bdec60214c6dc89ab2a2dad3d5831a8c69c78e0340904c555e1b8e97",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_scale_s43"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_signflip_s43.yaml",
+      "sha256": "eb2c2f457d78eb5d014a4b48832e4c3856230785e57fc8799ae96226525b9c9c",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_signflip_s43"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_labelflip_s43.yaml",
+      "sha256": "6ae919fe680621837780d1ef1475bcc6ca75eb64e4c4af2f27e95c4d3b66bb8b",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_labelflip_s43"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_clean_s43.yaml",
+      "sha256": "0be40c03d8b7691f4a275647997fd89773b79c85f395383bb7c362900e4ea50f",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_clean_s43"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_scale_s43.yaml",
+      "sha256": "0ac1cc1994d87588972c457bd2cd9570f5e2e27f8ca4ca0c31ff05e86c223a0c",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_s43"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_signflip_s43.yaml",
+      "sha256": "2bea3b9c13bcca1000e47e5e1ef0a631fc3bb8c44e49fffe9066401541614a89",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_signflip_s43"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_labelflip_s43.yaml",
+      "sha256": "2081b86e00b340ada36c7c40bd44ed6b7c82e02b2d8a04ae25b7f47975397e0b",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_labelflip_s43"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_clean_s44.yaml",
+      "sha256": "3c937762b2e75d96fb1714a23620232fbad14af221888b02b470a3eccda23cac",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_clean_s44"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_scale_s44.yaml",
+      "sha256": "9cc4dd84073a84ca041abf2d8eefd65461cdd01f5af70c97fd183bfca5a246a6",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_scale_s44"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_signflip_s44.yaml",
+      "sha256": "21b27044516fe3e50c518598ce981c295940ff382b83f09862ff4a1d01007149",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_signflip_s44"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_labelflip_s44.yaml",
+      "sha256": "1c14f82fc10ca06f310c77ce0906a6311058a9d0110ad2d8ed15e5bcf016d5d8",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_s44"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_clean_s44.yaml",
+      "sha256": "debc96e8e9253ddbd23986adb7a68085b807af283a6910ab34bbc9e70446c3b1",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_clean_s44"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_scale_s44.yaml",
+      "sha256": "d1c52f5346ec9614732feac0a56d6772400e36868b5496ac61c8a9576e73d0b6",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_scale_s44"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_signflip_s44.yaml",
+      "sha256": "1db5a633bdbd750e2cf08b1dac254e65d923148ba1c589e79ea99007712fd4aa",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_signflip_s44"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_labelflip_s44.yaml",
+      "sha256": "78743162e704a915d6bbd95aa5cfd4f450e879986f3e002292b58a5cf81d9f3a",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_labelflip_s44"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_clean_s44.yaml",
+      "sha256": "4dc202615910d2ecb5d941d3ec07a7b864f822ef4d6f25086d50ac58aee37fe3",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_clean_s44"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_scale_s44.yaml",
+      "sha256": "2a47269da10cf7a662be404c217d1556b17e2747a4fc04bb856dd2fa0cdf4c7e",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_s44"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_signflip_s44.yaml",
+      "sha256": "99f9faa2edc9ffae891adbb133467ff27e2bb5f05cf024749191e26f0d182549",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_signflip_s44"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_labelflip_s44.yaml",
+      "sha256": "bc52a7e1953f285ff70f8e5d49f25d4d49d8c8339e4cc1cb5f1af27fbe1c7dba",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_labelflip_s44"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_clean_s45.yaml",
+      "sha256": "4f3f9706a82c39527257bcb9ae65d9e789278953be963dd5d6e1fc86f46b0e22",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_clean_s45"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_scale_s45.yaml",
+      "sha256": "9e342958d85ddecdc5a99177a188e077aee3ec1de43c81453c8e9fd4353a5e2e",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_scale_s45"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_signflip_s45.yaml",
+      "sha256": "a4bdb78bf51bc9ebcb23af77e5250f972e27386ed535c0d59f27df224ecdfa70",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_signflip_s45"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_labelflip_s45.yaml",
+      "sha256": "ae5a0c9214d4b4ce25469cb53ad1945732e892857993d280745da5a4685451b6",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_s45"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_clean_s45.yaml",
+      "sha256": "436f92c5048c40245177facdbe5479625a40c922290426c5aaeade24fc94e198",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_clean_s45"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_scale_s45.yaml",
+      "sha256": "55d418b4a00152c5ec943690870cf19467e68aa9881c1dbc3cebb5c1c467506e",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_scale_s45"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_signflip_s45.yaml",
+      "sha256": "cf16dfd1272e85bc697ee8d8c654aead804206ea8b07dc870c245ae37070ecad",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_signflip_s45"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_labelflip_s45.yaml",
+      "sha256": "c82c5ca096d0e7c6c6e8196a47968e70f46dacbd29a4881bad5ac84a5dd57a97",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_labelflip_s45"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_clean_s45.yaml",
+      "sha256": "f21bb141670bcffe70727372fed7e6ef4e54fbac5e629d3a9a9d8302311b3c8e",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_clean_s45"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_scale_s45.yaml",
+      "sha256": "97aac8b2be4df45084722274ce0969574400f0e7be3c2ad793829b3f11871eb0",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_s45"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_signflip_s45.yaml",
+      "sha256": "0f30de7cb89fab423203b9465cd5bd7abc41b6aa45901225e0e8ac5dd64414fa",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_signflip_s45"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_labelflip_s45.yaml",
+      "sha256": "e7bb8e3bc56c3bf606458113e5de1ebb480ab308fdca3fefeea8034954331cc5",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_labelflip_s45"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_clean_s46.yaml",
+      "sha256": "729de0a47aceb6ab175cfc1c60740ce003551b99e014a06839454a8160421b2b",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_clean_s46"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_scale_s46.yaml",
+      "sha256": "8f7db590cd6f5bc9866166487bae94ecaa23f81eee31ec7f42caca2f6cfdda6b",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_scale_s46"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_signflip_s46.yaml",
+      "sha256": "4d0f4639ae573d973a1de2d8a83430705e516102fdb2a53435298457b0001b8d",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_signflip_s46"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_labelflip_s46.yaml",
+      "sha256": "4c2d80f1859328e517864ed4a73767227774ed76c91972fe8ec96a4d072d1bca",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_s46"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_clean_s46.yaml",
+      "sha256": "12b74d024f4c0f7442a1613a876933d1ae5ceb51295c68d93734c45f0497f3f2",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_clean_s46"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_scale_s46.yaml",
+      "sha256": "a67b733ad1c69c0a004cf13aa6f726158bfa06f88628d5ffbfcbbbc7d26f3e13",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_scale_s46"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_signflip_s46.yaml",
+      "sha256": "1c0e6a994232dbe0cd4345cdaa435ad24fc7781e4bc758a31c89545da1533da9",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_signflip_s46"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_labelflip_s46.yaml",
+      "sha256": "b56567386ab402337765ad3ce926ea2f53e4229dbe012d11cc6399767f362943",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_labelflip_s46"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_clean_s46.yaml",
+      "sha256": "4195b538228132e458bc9aabb0a82de621aba8519323756a6a21982810637fd7",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_clean_s46"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_scale_s46.yaml",
+      "sha256": "3db0c657bc499277a46ed6c9c67ed30eefb206ac70a4ed1e3b28410b193def36",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_s46"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_signflip_s46.yaml",
+      "sha256": "78d54903143b87dcf8d24b8d91cd606c9a32f3eff1d419d08a48950dac31032d",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_signflip_s46"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_labelflip_s46.yaml",
+      "sha256": "cec23e098ffd21c14e078028e7f7b7e459a29656fa4c34f6ccee2c78653172a7",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_labelflip_s46"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_clean_s47.yaml",
+      "sha256": "5415f8a3bfb2d28aae3674f53d55bc04df0e50800f8a25c4c8a0b936feed48b2",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_clean_s47"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_scale_s47.yaml",
+      "sha256": "7e9362f4de192af8dfa0ad296b3543f5e975b2159c72d7ee1ae479da718d2713",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_scale_s47"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_signflip_s47.yaml",
+      "sha256": "a89857d556d98c2b713ab1d06b86d895ea2f1245fcfb5e487dea58464b5397c2",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_signflip_s47"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_labelflip_s47.yaml",
+      "sha256": "2991cd091b096790eecaa6f89308d2d70a79494d2bafc7d72733e1333b5e6364",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_s47"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_clean_s47.yaml",
+      "sha256": "8147768ed31bf99a559d3c0a83c79336d8af216bca093324ed15f18f698097ed",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_clean_s47"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_scale_s47.yaml",
+      "sha256": "eb56ace03a9f25b1bd58e6d75bbee0bf0dab350c691e38e35c8d080fbc4f7358",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_scale_s47"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_signflip_s47.yaml",
+      "sha256": "e746678f2b3629ed3c29d913641100e1ef5fd6b3366de1b7ab529b2c01253b65",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_signflip_s47"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_labelflip_s47.yaml",
+      "sha256": "e1b918edcc956febc616588805b28c74ad34e45c73a122f07d1a6599f2559ef0",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_krum_labelflip_s47"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_clean_s47.yaml",
+      "sha256": "65ee9a7e0fd83ca4d96d5539f0b0f874ea92fa718fa8cca7b08c376cd11acad9",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_clean_s47"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_scale_s47.yaml",
+      "sha256": "e6fe12cb686046311ea5d094c9c0cca37155d2fd53c80c0ddb807a9d653e12c7",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_s47"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_signflip_s47.yaml",
+      "sha256": "fe912b42c9e57ff91bb9f4bf19e46c0ae4342c8fb26cec4f6f31b5f4d010d764",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_signflip_s47"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_labelflip_s47.yaml",
+      "sha256": "0efcf3202ae6dd3ab52ef313058bdbaf34bec8184b1471d7058f643467a51d0a",
+      "group": "main_iid",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_labelflip_s47"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_clean_s48.yaml",
+      "sha256": "adda17e9b330d2ae849b2697eefeb96b5a8a6b61676f669bf01a44128ff3b230",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_clean_s48"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_scale_s48.yaml",
+      "sha256": "07ec212f4570f44367d54908334e41c17d5ad4165bbbf1fb16f6ad2ce65b8fba",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_scale_s48"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_signflip_s48.yaml",
+      "sha256": "677bde83b2e502ac4de76ab26d15a44af455a863c3789afc83145f962d6fb8c6",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_signflip_s48"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_labelflip_s48.yaml",
+      "sha256": "cb9b54ba05ea9efab080008159f7d39447a4a6ddc0b45dceb6a552304d0e1d3f",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_s48"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_clean_s48.yaml",
+      "sha256": "0024d46da4143eb0360c8710125a957a61ed6585aa9dcdf8f38f93cfe5439db9",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_clean_s48"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_scale_s48.yaml",
+      "sha256": "81ab5a9699b7a938e2d8317f4b5e78f6d2c0653bbc54ad96bd27284da1448eb0",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_scale_s48"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_signflip_s48.yaml",
+      "sha256": "6ec8d9a88f9e9bd63887248d004e4bf526d2d7a48891a6b6592bf914c0cb75c3",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_signflip_s48"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_labelflip_s48.yaml",
+      "sha256": "df57d3ec9e0e6c8114dda940304374726c4b939dd6021610849dd147999564ae",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_labelflip_s48"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_clean_s48.yaml",
+      "sha256": "bc3be1377bc063d3c34e7d38836c69bafdd427b8d7d778c27c36ae258e45ab47",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_clean_s48"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_scale_s48.yaml",
+      "sha256": "bd4f08c26180f948e552685d520a7b8c6b35aa30025c77fab53a2cdfe3d8cdf0",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_s48"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_signflip_s48.yaml",
+      "sha256": "58cf697a00920b8dd23750ce6ecdc3ada394e614259f313d10ede497428985fa",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_signflip_s48"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_labelflip_s48.yaml",
+      "sha256": "ce38cb24b56e89522e1498f06490182655446f33e4f1ab90690922e6907675dc",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_labelflip_s48"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_clean_s49.yaml",
+      "sha256": "e263995ff3b8087b6ab0f180bf1d69dc606d52db30faecd58153acd90f6ff947",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_clean_s49"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_scale_s49.yaml",
+      "sha256": "de8ed55568099db42b58f4ce4361bfdf39dccf57a42c28b9bab170dcd9d38dcd",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_scale_s49"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_signflip_s49.yaml",
+      "sha256": "fc4f15b99149a9429c1a54b4ff873db7c183dd35634af69c66ff1c0b6b8640c3",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_signflip_s49"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_labelflip_s49.yaml",
+      "sha256": "afeb63a244b5f433e860146a439a8babca20f86e8da225b4b168d7429f4f7610",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_s49"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_clean_s49.yaml",
+      "sha256": "ace955604ee02f257a5e47cf1187ec9079c1b732ec335f2a3d31129a2befa9dd",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_clean_s49"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_scale_s49.yaml",
+      "sha256": "47ea30388b70b6e5b73e35a493d5c20be00f166756b27cc397d49d5576e7bab5",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_scale_s49"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_signflip_s49.yaml",
+      "sha256": "db4e011443cb1184cf0c0c8581c6031b6ce72c3fbfdeb3cf5c77090d62ee6a80",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_signflip_s49"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_labelflip_s49.yaml",
+      "sha256": "0dfe94272162192d573a258973331dff01f08eb1e2fe77df4bf78458365cc359",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_labelflip_s49"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_clean_s49.yaml",
+      "sha256": "e232a7a5486461195602ff2d0bac3ba26582ce4a5d421974e7f7c7eecb12b0f6",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_clean_s49"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_scale_s49.yaml",
+      "sha256": "085311df0c5bbe6dc4364941e4b8e037d5c859d24087539f9d69326e9042c857",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_s49"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_signflip_s49.yaml",
+      "sha256": "9124eecf231ec4ec92d05d78e7b787a308692d4909197f00dd71ec83ca3052e8",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_signflip_s49"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_labelflip_s49.yaml",
+      "sha256": "15a677e84c82e231f0b05e7475f8c73d2bc95d3bc8ae5ad564dcc18138c145db",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_labelflip_s49"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_clean_s50.yaml",
+      "sha256": "6828205cbd1e1dd8fac5dac485934dfb03482a0fa27c9ae2b940833fe749e992",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_clean_s50"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_scale_s50.yaml",
+      "sha256": "02ab127e4b832bf9d52e630f4135f33809c48c7bfc31787a53416a8abc5c5fbb",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_scale_s50"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_signflip_s50.yaml",
+      "sha256": "8ff4a48b6f3f1bdc0f2bc41fb4a15cdeb754df75498964305583d6c336589a44",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_signflip_s50"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_labelflip_s50.yaml",
+      "sha256": "1e9d5ccd0d070909bf62ae74e5af144a22f417af833e07713936d962db89f12e",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_s50"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_clean_s50.yaml",
+      "sha256": "2c59ebff0e3c957efb4a96113bb46e4232b87400f03dbae899bffc28f065b256",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_clean_s50"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_scale_s50.yaml",
+      "sha256": "19cdea6b55d1d46d54248e731ae2bc2feb9371601e779765dfb5aa28970c35aa",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_scale_s50"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_signflip_s50.yaml",
+      "sha256": "9ffd1987dcd2f000a476ddab319f6d60ed016517e49a7e43754745a9fcc18cf7",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_signflip_s50"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_labelflip_s50.yaml",
+      "sha256": "a091b601135a56bcdce55f9f8544c2428597697a6d6575ee6e13bead825dec97",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_labelflip_s50"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_clean_s50.yaml",
+      "sha256": "93778f2ef3518bad4dc0815711c30faed60fbcca860c39663c90f2391c135638",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_clean_s50"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_scale_s50.yaml",
+      "sha256": "eeddd6a36dea4b8d493a12d5165f95fc10e9333433ff5a8a008e12277bcd4937",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_s50"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_signflip_s50.yaml",
+      "sha256": "6cd4268cfb537e795fe21e730c2b208a0dd7208d9dc8af1c5dc622dff48f3a1c",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_signflip_s50"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_labelflip_s50.yaml",
+      "sha256": "a16a00c45dd10ea257b45c2d54de3e262e73e28c94d534636c62e98b1fd69fbc",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_labelflip_s50"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_clean_s51.yaml",
+      "sha256": "886c04c1430c4ffdb8ce8dca3d4e32c86e79d66f3f01b09fc203e7a05fdfbc61",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_clean_s51"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_scale_s51.yaml",
+      "sha256": "b53f6ae3172749ebe85ba810357bf8a47f8850ff81701d0faede382dfff87e6f",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_scale_s51"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_signflip_s51.yaml",
+      "sha256": "f9c8e01aedeb148931169c4c33f292d665a9ce4f83d5bd2ae69c06083e2263a2",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_signflip_s51"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_labelflip_s51.yaml",
+      "sha256": "eee580d0e1b4f1deb579fd4f49bec2091e0526a1e49eb6683f146b7ba14cad34",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_s51"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_clean_s51.yaml",
+      "sha256": "c67234e5149fe5dc420667e027fc67e492a922180afdeeca73cc17426fba0ca1",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_clean_s51"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_scale_s51.yaml",
+      "sha256": "2bf56aae109d1a037e81c79a19afbf50eeaed8f10a1b13d1cfdcae626671b7e5",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_scale_s51"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_signflip_s51.yaml",
+      "sha256": "378fa54dd013ea91aee6b1f22423a5f8a5149b6d3b494afe615dcfdae92f9265",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_signflip_s51"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_labelflip_s51.yaml",
+      "sha256": "0b71244aaa09abac4cccec4e97add2ca8b617296da6c31dec85f0ff29af1b388",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_labelflip_s51"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_clean_s51.yaml",
+      "sha256": "9a1379c3fa8aa9b39f30240678395cedad301c6e0fa6901c34775622c64021eb",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_clean_s51"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_scale_s51.yaml",
+      "sha256": "b3afbe3cb28333889be85e295929dc8cf346c76f6f1cb8a2d2e1039bff303465",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_s51"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_signflip_s51.yaml",
+      "sha256": "dd007808b45a79db3a6b225d8ab71ecfb4cff0fe11cad5d8d60df9ce545cdb62",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_signflip_s51"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_labelflip_s51.yaml",
+      "sha256": "f5d0e3caecb7064bb6bc5394b470f85935812ad49fd16c6cdd7467d0718ec981",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_labelflip_s51"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_clean_s52.yaml",
+      "sha256": "f0e3beb21d4cb031babfda1ac5b41bc394302e77c7367ee736e75360b8c24bdb",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_clean_s52"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_scale_s52.yaml",
+      "sha256": "2a25b34fb310f60ec5429085a558dd847e91c584717a53e191b27865e1976281",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_scale_s52"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_signflip_s52.yaml",
+      "sha256": "76abef4c2ef0502441327b481eb738e04c3a2e9eee087a39243ec17cc155fe99",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_signflip_s52"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_labelflip_s52.yaml",
+      "sha256": "7d62b95d3cf6c4fc6d093b3e9aa4bf5238d1837a78b2bb87b90535cf27bb364e",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_s52"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_clean_s52.yaml",
+      "sha256": "bc3844723692dffe241d811241d501cf9a54d684c0ad724718d6b3210ea5f552",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_clean_s52"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_scale_s52.yaml",
+      "sha256": "d74a8637321383fdb73d6ffd0b0e9fadfe57b1e1df619bd7984bc6d2c7ce8cfa",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_scale_s52"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_signflip_s52.yaml",
+      "sha256": "3e469d059188b70bdd573d27b70a1be2d62a7cdb6f0bb111a1f3883a7b18f961",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_signflip_s52"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_labelflip_s52.yaml",
+      "sha256": "db9cf5bc345650f99187d42fc364361a83ab911e73e30d874f5ecc76d7048118",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_krum_labelflip_s52"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_clean_s52.yaml",
+      "sha256": "bcc2f3e59064b61f23ba32eb8183a2ddc7f2d56b1c77ecdfbc7001497889497e",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_clean_s52"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_scale_s52.yaml",
+      "sha256": "15f5d81677ea204e63184a5ebff5123b625edfeccadc721b9269e8d01433debb",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_s52"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_signflip_s52.yaml",
+      "sha256": "b712a2ffbc039cc0ebecb0e21c6902eca154598e5ee3089e1ac8760eb7c6a6aa",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_signflip_s52"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_labelflip_s52.yaml",
+      "sha256": "d754d2d29625febe561f15386cdc57881ab39d4ed1f6be82ed47720800f8c8d5",
+      "group": "main_iid_ext",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_labelflip_s52"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_clean_s43.yaml",
+      "sha256": "bed4eb8f84c4073341de64e2940021e9801b5acf35bc549c101e3a2ddf4026d9",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_clean_s43"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_scale_s43.yaml",
+      "sha256": "86bbb199644de6e8b6e15129273a394e8cd1ec5b24eb0cc724a32408f7ee2b53",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_scale_s43"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_signflip_s43.yaml",
+      "sha256": "83a7600e61a1dd13138440d1710ff5a44cd011d1743adf0825fb7256beb77f06",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_signflip_s43"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_labelflip_s43.yaml",
+      "sha256": "04ef21bde7a880ed46b95081aa0268b0d8b724c011391564e2dcc0e2f3730475",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_labelflip_s43"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_clean_s43.yaml",
+      "sha256": "08c7c101fd7b29a5312d8c7b5457806c1805b8836110619ac0d6d140f7162e86",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_clean_s43"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_scale_s43.yaml",
+      "sha256": "567b38ef04e2b2afd3f580adbcc4454be6f8f293bee7e105fd16a5b71c848377",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_scale_s43"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_signflip_s43.yaml",
+      "sha256": "e40913bceef17adb3854b167b2c55b435191c7248eea85b03fe8343c8d41299f",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_signflip_s43"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_labelflip_s43.yaml",
+      "sha256": "a5c6af1f8914cde6e54e35fa1dc0fb29afd53b446d92ea983c4391575a87192b",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_labelflip_s43"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_clean_s43.yaml",
+      "sha256": "153283262f1a3ba6e1a9280350ef13030a144522364e3180d2a031c1d6340702",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_clean_s43"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_scale_s43.yaml",
+      "sha256": "c585f828db00f5deec7e7e14305b967bc1657c8b80b8bf2470a216ba9333a29c",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_scale_s43"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_signflip_s43.yaml",
+      "sha256": "6f42cc935549f3ac2296bae254336d0a15890eb8da64de0ae3de01f4a22c3004",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_signflip_s43"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_labelflip_s43.yaml",
+      "sha256": "2bf089554610da2d2a64f151b8d8147fe5e1cd8827c42bf03ce9cf23f8794700",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_labelflip_s43"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_clean_s44.yaml",
+      "sha256": "891d42507e5dffd40c5459922e52e20a01787a176ee117d6fc86a9b010b77659",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_clean_s44"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_scale_s44.yaml",
+      "sha256": "0cd2bd3b95b77b78058d9b44adfb57b01c22e6c83a15807f8dbf4e97d2e31e86",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_scale_s44"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_signflip_s44.yaml",
+      "sha256": "5c4ca7772501a7e6e46ad864d930c1ba3cb9dad740e90790468b05eba3eb901e",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_signflip_s44"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_labelflip_s44.yaml",
+      "sha256": "dad8ea0e9524531c4a6ea7e2b691dc7cb01fb34e7520c9a63b0056113b383f4a",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_labelflip_s44"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_clean_s44.yaml",
+      "sha256": "2dfad76bc1d76d5a454635c8ccc96006875be4ea9c02676fee210cf4c136b506",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_clean_s44"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_scale_s44.yaml",
+      "sha256": "e4ad13b5a82a4d98a238f211b32404c4921e9aebe11cb13e80b9a2d9ba6ac8ea",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_scale_s44"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_signflip_s44.yaml",
+      "sha256": "4eee2c4dacc803717d21ee2b4a192e70b4d7a0a005b59ea758d99dc3fed5ceda",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_signflip_s44"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_labelflip_s44.yaml",
+      "sha256": "4acff4601786cb8f06377f823c76d7a36ad947c633422ed707f213c9a16c0e98",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_labelflip_s44"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_clean_s44.yaml",
+      "sha256": "2249f63c324aff9d6e63c6990ca4ab6c942a1c4fc0f339eef7642cae3b515f31",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_clean_s44"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_scale_s44.yaml",
+      "sha256": "09a859eb18735203c69847133867a7b4d8a950a718de8ff1c40728cd4bd05cc0",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_scale_s44"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_signflip_s44.yaml",
+      "sha256": "c181519afa60ca51d730da33618bffe496a3bb4271522e24cab7c65dade45d65",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_signflip_s44"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_labelflip_s44.yaml",
+      "sha256": "65bb6ce9ccc6e04ce0e3a0d41c20ae5454dc2948ae7bc36259d259e80c044823",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_labelflip_s44"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_clean_s45.yaml",
+      "sha256": "c9a4d7b0b8f11858742e4fcfd52296d10975cac7ae94cce9f8b18e8c785e47c4",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_clean_s45"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_scale_s45.yaml",
+      "sha256": "1ed93bb3081a1b0659ea521d75f86ee15c6eca16a810c9ce05ebc56007921290",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_scale_s45"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_signflip_s45.yaml",
+      "sha256": "25d16c13c360596d812fb776c0288d7d7bcaf7eeae240c7b7028e8a13c27d97a",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_signflip_s45"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_labelflip_s45.yaml",
+      "sha256": "b9e89bce4b6a8c691e60325866e4c9b84842cfcfa5f2e1495605a31dca9102e3",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_labelflip_s45"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_clean_s45.yaml",
+      "sha256": "d89db397863881b74421fe8fd75b1691b7d4e7f8fe920f0a673e5ad4e4296d09",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_clean_s45"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_scale_s45.yaml",
+      "sha256": "c282506aa397cdbc18486a2d8fce946e127090cba014ead65600061c6b1e3434",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_scale_s45"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_signflip_s45.yaml",
+      "sha256": "7f7ed6be48dd5877435564a95614b32df45573454ebcd528503cf6a8637d4c12",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_signflip_s45"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_labelflip_s45.yaml",
+      "sha256": "63cc1003baa4549c5e7a8ee1df44d50d87ca62e54b169d2f011a62c652d4450f",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_labelflip_s45"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_clean_s45.yaml",
+      "sha256": "5d94aefb13c685daca2bd79091786a7b2e10e1ef0364ed211bd1697e36a6b1f0",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_clean_s45"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_scale_s45.yaml",
+      "sha256": "847ac39c50c82387e9a2251dbcf21ab0f4060bae4ef8e425c9b6b564ba366d24",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_scale_s45"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_signflip_s45.yaml",
+      "sha256": "6b6b53945b0507252f5e6f8244ac5d9500d16cf8953848746c53db0ac3b430a9",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_signflip_s45"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_labelflip_s45.yaml",
+      "sha256": "acf2e2593816adb11739488aca4fcd62d9febabed200910867987b9658ac9bb2",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_labelflip_s45"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_clean_s46.yaml",
+      "sha256": "94d495e38309c9d47adb052489595711b5d4f1da0d2297082404ae406d087c3f",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_clean_s46"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_scale_s46.yaml",
+      "sha256": "bd0d014ab3aa00e70ca302242abc3ff4f3e63c2ca5aef1ccecebc692dda499de",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_scale_s46"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_signflip_s46.yaml",
+      "sha256": "c9ea6a71931a4951b5b1123053d8fc4834751e5cd18484e685a9d4bf1e847c66",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_signflip_s46"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_labelflip_s46.yaml",
+      "sha256": "572cd32e8b927961a0b1dc199c64a2690e7c1d5980d1c9284f6af94730a1a435",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_labelflip_s46"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_clean_s46.yaml",
+      "sha256": "7e2623fa5db12b17dfee50fc16d90a812d23b9ecfd4234aa7a125c160ac91de5",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_clean_s46"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_scale_s46.yaml",
+      "sha256": "edb72b072a5cb80d08ff117026e9f911dce7f3f3901e067f3ad8dd66998ddf4b",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_scale_s46"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_signflip_s46.yaml",
+      "sha256": "3ad13885b06883bd3e54d865402eaba26d52621b0785c5fe2f7a0255e43e1edc",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_signflip_s46"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_labelflip_s46.yaml",
+      "sha256": "4241c91f9ee1d2c5bb4b80c5a24a174a27b8b179c71d433ab9cf02ff86225195",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_labelflip_s46"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_clean_s46.yaml",
+      "sha256": "7e6c6f283ec449bbeeaaf994e7df5056209bc3bc8cb8a0c678e7f89efe1dc6cf",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_clean_s46"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_scale_s46.yaml",
+      "sha256": "84d366a8e5d240bcc5c4e66b21745dd3d8d223f0005edead63b90b24208daa79",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_scale_s46"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_signflip_s46.yaml",
+      "sha256": "12ccf26e4a0265499e91f1047e8ddfc13131babce7cfdd9112d0fbf3cfdb0440",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_signflip_s46"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_labelflip_s46.yaml",
+      "sha256": "34d8e5dfb38acf59fa6c782ff542eb54a1fc6b15e81d5d665dcf34763b7f5a9c",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_labelflip_s46"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_clean_s47.yaml",
+      "sha256": "ea2814511dc8b139e63b2e227b4050177fc7c0825777abbfbc8f0276943935a0",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_clean_s47"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_scale_s47.yaml",
+      "sha256": "091582f8aebaea3eabe877c7afd24f481e4aaa6e322a637504d16bf4e1a9ba3d",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_scale_s47"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_signflip_s47.yaml",
+      "sha256": "1859b2455221572a0b75be6e1a18af1ef8535ff7f45104992729e3015fccf9a9",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_signflip_s47"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_labelflip_s47.yaml",
+      "sha256": "05fb222b2c7d6a142634ac97cb48e0dc2cbdc807f1476c32f6a7027da248a544",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_fedavg_labelflip_s47"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_clean_s47.yaml",
+      "sha256": "bb0f78370c1c5e6ca51c9e9be9d8659b383d75b8c8a379ef97d8a155339788c1",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_clean_s47"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_scale_s47.yaml",
+      "sha256": "d23ad9ed0e04f7657d634c1fe1f28d7fe74463710ac5303230a831614ea9c504",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_scale_s47"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_signflip_s47.yaml",
+      "sha256": "198234f242257853dfb9c275c95442c625397cafd3d44e5afb91ca0e54bcca77",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_signflip_s47"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_labelflip_s47.yaml",
+      "sha256": "39b110df233d666edf5c968639aaa8c7d5735d411029dd4045b4d552106a4633",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_krum_labelflip_s47"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_clean_s47.yaml",
+      "sha256": "ce03ec12db63aa13187d0be9a8ceffce8aeadc90e3003a4bca4396113605a671",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_clean_s47"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_scale_s47.yaml",
+      "sha256": "2c8d1bd45161a616b6605f0e4af8fb3680b1dab39490476adf71d9ecd3baa130",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_scale_s47"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_signflip_s47.yaml",
+      "sha256": "a9748609734a0cd978e351cdef7099445673d918353093483fcce29f420552eb",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_signflip_s47"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_labelflip_s47.yaml",
+      "sha256": "d4aa1336011a740c3bafe6ff753800319e44d6ed6c1413ca06c680fc40d1f393",
+      "group": "noniid",
+      "kind": "run",
+      "item": "v2_dir05_multi_krum_labelflip_s47"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_scale_mf10_s43.yaml",
+      "sha256": "8a7befce4c253ceecc14e8d8805b3e365601f995eb1afc4cf4822bf0ff4a6beb",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_scale_mf10_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_scale_mf30_s43.yaml",
+      "sha256": "dac18fe5e9c9989ae16de1306f89ecc855ed6a9bf3b13686e9b40a47321022ab",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_scale_mf30_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_signflip_mf10_s43.yaml",
+      "sha256": "05d18e23efa4da466355b7361756f6483a7a7a9d8978bcf12c584b0458fb6eaa",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_signflip_mf10_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_signflip_mf30_s43.yaml",
+      "sha256": "d56dbcaf626e76b1e2e9ab53685e6c5b7ad47974e528afaf45982a55bd2663dd",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_signflip_mf30_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_labelflip_mf10_s43.yaml",
+      "sha256": "aa3664ea5ca0f0b6968bc5a1c231489a9f2aecb20b6a6393288fe248e9d502c4",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_mf10_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_labelflip_mf30_s43.yaml",
+      "sha256": "5d108e634ca794683926f84c95274554d92a306b78d20cdbd98df1e21946e408",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_mf30_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_scale_mf10_s43.yaml",
+      "sha256": "01a7fe10586c493fdbcb4a9329e7dd36618105a63cee65101d3b84115ee6b6ee",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_scale_mf10_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_scale_mf30_s43.yaml",
+      "sha256": "e2efc69810fcbf35e405d5f9d46b7560356c4cf117c6993383947b9fd1e5c063",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_scale_mf30_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_signflip_mf10_s43.yaml",
+      "sha256": "6b7970fc6fd960ae27ccbd70201929d801d76446b8dcff7b1aa61b5c119be4ee",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_signflip_mf10_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_signflip_mf30_s43.yaml",
+      "sha256": "a7db72ed42d68114a35ced29695ff9eac744282ab02bf4137373f990e30adb5e",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_signflip_mf30_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_labelflip_mf10_s43.yaml",
+      "sha256": "3a36db41dd3a035c4d3d44589e6e5a1c0725ea3fb206b2c5e2e0b482c34964cf",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_labelflip_mf10_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_labelflip_mf30_s43.yaml",
+      "sha256": "10cc0476de845fd34e80df3ce4772d22f5d2f2506a62937f46e9613bde343a83",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_labelflip_mf30_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_scale_mf10_s43.yaml",
+      "sha256": "911249bed939b2919751cba55f82d29aca57f946701c6e38dc216c73100f0478",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_mf10_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_scale_mf30_s43.yaml",
+      "sha256": "e21602940c2dbacc5fec085871b7f35115e82d76a559d31c0cf608ea709bedb6",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_mf30_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_signflip_mf10_s43.yaml",
+      "sha256": "a2a6be13f512a7c93c547c01a1b801f3fb0541da40ee117b3c3087475bedce37",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_signflip_mf10_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_signflip_mf30_s43.yaml",
+      "sha256": "25b6fb7a40e38e5b8dc84bf076c4117d23e7ef0ba52d1fa657b5f792533fb7af",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_signflip_mf30_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_labelflip_mf10_s43.yaml",
+      "sha256": "4d677a0ddf535c6c885a8c1494e2b83d37c5cdeefbedfc44cee06e88de30514f",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_labelflip_mf10_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_labelflip_mf30_s43.yaml",
+      "sha256": "c394f4fe846b27c25e559aab00ca72112f0a18c3cce9fa63fa3fe051be56eeee",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_labelflip_mf30_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_clean_s43.yaml",
+      "sha256": "4fdee8a069b92974522d501e13cf81aefd9fff0699adf9a364498f532cf11075",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m2_clean_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_scale_s43.yaml",
+      "sha256": "8bec26f94e9c98911fa74fd27703c069782c80873ffdfb94e85fd4ba4d9f9f09",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m2_scale_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_signflip_s43.yaml",
+      "sha256": "76cb3890ff1d953bffea1caaf6bdcbf64566b95f6d16f150cd5a0615d14979b1",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m2_signflip_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_labelflip_s43.yaml",
+      "sha256": "3205f458c5a7a8fbd2848e9a2307548c58c602dc363c8b20fe0eb5d90cfbb1d3",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m2_labelflip_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_clean_s43.yaml",
+      "sha256": "b68d46fc9ad25d414d16c0d7db3e013e7e49ef792699205c2b162bb8ef1fdb94",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m4_clean_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_scale_s43.yaml",
+      "sha256": "c079e7762e8cd7401eaff294422f4709cae57ba48e4f808563d3285f05860a71",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m4_scale_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_signflip_s43.yaml",
+      "sha256": "b520597ddab6d87404d84ff4b12f8a730fc2c18469c0220a0cd608e9f6694684",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m4_signflip_s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_labelflip_s43.yaml",
+      "sha256": "5ae3ce68a612bfab0e5c672de5841b70c0729a2a6e9a56a76d311a7f6024b5fb",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m4_labelflip_s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_scale_s43_c1.yaml",
+      "sha256": "0af6ca27d17807559dbcfac25bbe7162a522899061bae2239ae7326850e33aca",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-scale-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_scale_s43_c2.yaml",
+      "sha256": "95417a750591dbec0e26caf05bca3ccd181e7ccb7bada7e7709873f7d7cb166e",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-scale-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_signflip_s43_c1.yaml",
+      "sha256": "392aca9b150b9208c756b647c871bbc047c928a9e5da55002b2c259976636994",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-signflip-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_signflip_s43_c2.yaml",
+      "sha256": "f3f71e6f71f3d91b1bf890848841750d8af02790401c17ed09d18eb8842a1eec",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-signflip-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_labelflip_s43_c1.yaml",
+      "sha256": "34dcfbd70a311e5e819f12cb2b17e2ab18626e13de8a85223809adba5207e884",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-labelflip-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_labelflip_s43_c2.yaml",
+      "sha256": "307b62aaba94d247a963ebfc4c3aa6ed9a0bcb7b004396209e3831222a24c0a0",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-labelflip-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_scale_s43_c1.yaml",
+      "sha256": "bceecd6ec9f8ede5981d1854e28e9f5cbf9177762306ec9797e9d89aeacddd92",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-scale-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_scale_s43_c2.yaml",
+      "sha256": "77827256a54a3e0efc8a1884874bd6d5e57b79d864b1ec2925a6531c9e3a5118",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-scale-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_signflip_s43_c1.yaml",
+      "sha256": "9e4cf9aa17043882d72740a4d60fcedd808478f03dcaffa9ed09824bfad793fe",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-signflip-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_signflip_s43_c2.yaml",
+      "sha256": "b529f772569efd1c35098f92f4e93cb0340666b42006db601f202d2e188ca9b5",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-signflip-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_labelflip_s43_c1.yaml",
+      "sha256": "f89ae7eafd73115bd05bd74931cf927864062e8e93c71b35ae6f1c6ac8a97f70",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-labelflip-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_labelflip_s43_c2.yaml",
+      "sha256": "3687e6a4bf09f908e6d1247325953f2d321b9fe56be92c6c71c96fe6fa11591f",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-labelflip-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_scale_s43_c1.yaml",
+      "sha256": "bc091cca5e3be66a238b4911962d35baf07dd0a640623d5af9da10cdca36c70d",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-scale-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_scale_s43_c2.yaml",
+      "sha256": "ed13aa7ea24060f12ff7e446e22803cbe24ef02c3b23b0a0d4003f823d220b0a",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-scale-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_signflip_s43_c1.yaml",
+      "sha256": "e2dc5e9c2a004d1367308d2a68d41714d8942ecfa3c2062639a052bbda57fd3d",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-signflip-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_signflip_s43_c2.yaml",
+      "sha256": "3c3bc127b7ea0d09503ff2fffb97cf0fb60f77f7ac1efbea2357b5a6745acf00",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-signflip-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_labelflip_s43_c1.yaml",
+      "sha256": "a85337f471b62fdc8aff87328520872db8e2b8905872f5e2d73185fb29547f2f",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-labelflip-s43"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_labelflip_s43_c2.yaml",
+      "sha256": "ff078df99cf4c8b545d8af6256ef294f74fa3a2c995b95bd9af451d2dec810b2",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-labelflip-s43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_scale_mf10_s44.yaml",
+      "sha256": "d1e1965521990f88dd952a5bc998b1c28b1c620ec4e146107e47c2f34d0e7c77",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_scale_mf10_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_scale_mf30_s44.yaml",
+      "sha256": "017ea647cfd848d84aeef73ae62a61955f24e457dc52a8c77487182f7145600f",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_scale_mf30_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_signflip_mf10_s44.yaml",
+      "sha256": "1a382598fd9edc774230b185b5fedd16037d57f4d926c27bcd6e7d543279dcf1",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_signflip_mf10_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_signflip_mf30_s44.yaml",
+      "sha256": "22dc65222b13709a2e9d7002d48e4b115ec9bf9b09a75f1c164200839256c71d",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_signflip_mf30_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_labelflip_mf10_s44.yaml",
+      "sha256": "36a60b1ba3a41bb36732102d7a69fac2b65abce2c85634dc4fdf8bb532628b27",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_mf10_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_labelflip_mf30_s44.yaml",
+      "sha256": "dcf28ea47d34754e484f8b2b7b947a7c66f12bb6687ad02eddb202637dc00739",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_mf30_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_scale_mf10_s44.yaml",
+      "sha256": "58c4206b2522d711761ce355d767dea474f19f5bb9ad9d29ee32796b4ca5100b",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_scale_mf10_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_scale_mf30_s44.yaml",
+      "sha256": "78936948d6cbb87f95c936b5fa3a6fd0a169872e2d66db790030447b072be3c2",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_scale_mf30_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_signflip_mf10_s44.yaml",
+      "sha256": "178f14ff84153cd209e13e4c6b4d2f65c2a6d87ee6c5bd8beaf43ae836dba5f4",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_signflip_mf10_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_signflip_mf30_s44.yaml",
+      "sha256": "1c085426d256f7b046fff65f69b4ae2e7c2d4c51ed3b91a6a5bb1105df3ec75d",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_signflip_mf30_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_labelflip_mf10_s44.yaml",
+      "sha256": "a259ce802f72f0aa34f2b2fb933dda58ddb59df6cf93fd0b2b943f33ecc11ac9",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_labelflip_mf10_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_labelflip_mf30_s44.yaml",
+      "sha256": "12b6e2200ad84ad52e0345c50db996a3ff8fdd4be6fd3df1810e6d140c5eb2bf",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_labelflip_mf30_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_scale_mf10_s44.yaml",
+      "sha256": "a7b16cf9a3d5871db61335084e27efd2315cfac1cca18086550de5a186561b71",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_mf10_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_scale_mf30_s44.yaml",
+      "sha256": "cec90e1b55272c3e7e787331436f528bba3b90fb82738bef8b18e60dfbb9ec55",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_mf30_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_signflip_mf10_s44.yaml",
+      "sha256": "db20a8a5805e130e9190293ad65fb21ab46e9ca4890834681c6b2599b02270ba",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_signflip_mf10_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_signflip_mf30_s44.yaml",
+      "sha256": "ada29ff9951c18b3fc010d647bab95722f7470808bff9abc1dd3ed46cd6bc746",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_signflip_mf30_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_labelflip_mf10_s44.yaml",
+      "sha256": "667c07cbd357bcd53be3bf6f4da5885edbe158d7270037afffef21096ad879a0",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_labelflip_mf10_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_labelflip_mf30_s44.yaml",
+      "sha256": "aaa028c7b43fc75f30a1aca9fc69cbf35b528c3b59bb21c1ee8ff4ebf2296a43",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_labelflip_mf30_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_clean_s44.yaml",
+      "sha256": "44a381ec22bcc98b65f09a8daa37d452ef45288730775604c7fbfc0858afe159",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m2_clean_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_scale_s44.yaml",
+      "sha256": "6cc9a14763bf0249fdf31c76fa7359fb890f55b77b014fc47ad0b1670f04c0ee",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m2_scale_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_signflip_s44.yaml",
+      "sha256": "3683c7939c21481ec4935114f4ba1355b50a5c83b5b8f5e4fcfbdce49814f48f",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m2_signflip_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_labelflip_s44.yaml",
+      "sha256": "d86c63b2c66ffa1d6c36e4cf3f5d7080c8ed6c627a6e5fbc0a746809366a34ec",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m2_labelflip_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_clean_s44.yaml",
+      "sha256": "95e1052c85088ee109eed402cf09dd14fbcb7ad9dd8b2071bca5b84c6626d8e6",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m4_clean_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_scale_s44.yaml",
+      "sha256": "e720021f70b007f71dc4d162bd29cc10d0bbf001c421e29cedda611432feff41",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m4_scale_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_signflip_s44.yaml",
+      "sha256": "a427ae3221ef9012a98236915d2e511dfc471cb5360a3c81a3bc4b13097e054a",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m4_signflip_s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_labelflip_s44.yaml",
+      "sha256": "477fbfd8bfde08d03d409a8bd30aee42212b0d7950bf3389553fe69470a3f465",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m4_labelflip_s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_scale_s44_c1.yaml",
+      "sha256": "51c0ca4c1aaa7cb3e43ca957490093db6c4cce262b1b198a1948f92d0d718647",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-scale-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_scale_s44_c2.yaml",
+      "sha256": "85582608fa97fcf0f004577764ed226041cec26f4118ea4c5033dc8c962a35a1",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-scale-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_signflip_s44_c1.yaml",
+      "sha256": "d3dc407ac520577ef3a43f7a4bfe215dc307b0956db40d245e2b11990552c322",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-signflip-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_signflip_s44_c2.yaml",
+      "sha256": "e86af48c620a8e7caca72e7a529354deb89253d3e909f555b9dfb4b9bd066540",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-signflip-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_labelflip_s44_c1.yaml",
+      "sha256": "c1cad01cbd42a880f6d26d2cb62550772f1513741eae504465affadedf6cbe9e",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-labelflip-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_labelflip_s44_c2.yaml",
+      "sha256": "a5c0e4a12353c2a90509c330e300f3b51cf56c2ecbd90c9856203170aa8cd987",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-labelflip-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_scale_s44_c1.yaml",
+      "sha256": "d019e005aebc61f18570bab2b684a940ff12a9cf8580231ae7576dd00387a229",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-scale-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_scale_s44_c2.yaml",
+      "sha256": "75d31a95b61a03469f6884eae5f4351d9b518e700d12ed93da941d55eb223236",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-scale-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_signflip_s44_c1.yaml",
+      "sha256": "d792e53e1ee94d3e116a392d4cce4febed46c03362d44072f32d2e49de76c95c",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-signflip-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_signflip_s44_c2.yaml",
+      "sha256": "e6e56978e03c52ea44d99f49a2ebecf34a7272b9d94842dd8ba538d9106f7660",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-signflip-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_labelflip_s44_c1.yaml",
+      "sha256": "09efecb0546ea3a5b5746bb81eb8f01fd94f16d5b30f8ae6e3c695b9016c8630",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-labelflip-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_labelflip_s44_c2.yaml",
+      "sha256": "e4477adc1c7c71fbc641d075a0220cbdfc94b8ea2dd46e610634d6a4e68530e1",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-labelflip-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_scale_s44_c1.yaml",
+      "sha256": "5bc6878fed59660c60c67536526882fee770b0e599d02f16d1ccd8dfbebce5ef",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-scale-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_scale_s44_c2.yaml",
+      "sha256": "3638d81a07ef04ad50a7b4c8fa50a7dfa0d4f995bce8c3810e4bb3b36903bcfb",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-scale-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_signflip_s44_c1.yaml",
+      "sha256": "8008e516a463ceea2f3695155aa434c3210a4989ceec1bf1f48391ff988ba335",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-signflip-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_signflip_s44_c2.yaml",
+      "sha256": "e62dd324a66486da49defcdc15b0f0e0a6836ca608595444739ce0adde63d386",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-signflip-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_labelflip_s44_c1.yaml",
+      "sha256": "295a6d54ea4dd066166d103dc8c6ee6adc1330a2017791d903da0524df091d68",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-labelflip-s44"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_labelflip_s44_c2.yaml",
+      "sha256": "fe0d4dce060505584f9b61a6e696198b52d62d215418fad3fea5a6dbfc3f8bd3",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-labelflip-s44"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_scale_mf10_s45.yaml",
+      "sha256": "6eae6e4dc9d70d989a9dcdb61218713022d0b72825f1ee0df81cf05984bddab8",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_scale_mf10_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_scale_mf30_s45.yaml",
+      "sha256": "fe3f2a9de460cf18f0599a4efdb52f5dc5b6b8011fcfd2e82f1f780578ed1c07",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_scale_mf30_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_signflip_mf10_s45.yaml",
+      "sha256": "6bfa620c637437333f190ccddb163b3b8b05803ace5a1535fd51b9168ee12758",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_signflip_mf10_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_signflip_mf30_s45.yaml",
+      "sha256": "6667079b8e68e9321d8232e31f07f75fc3d236957688d191a5c1f25d46759161",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_signflip_mf30_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_labelflip_mf10_s45.yaml",
+      "sha256": "9f007617c00a291e8bef438a9f228e02a4c91bdc6071998483c4c5209e73ce47",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_mf10_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_labelflip_mf30_s45.yaml",
+      "sha256": "97361a75753b56b62af5950fac416952297b51bae65a516978721e56a625493b",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_mf30_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_scale_mf10_s45.yaml",
+      "sha256": "2c78bf09b991b003da84a669ae47914a842013821f29d7dca14d14b9531d6d2e",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_scale_mf10_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_scale_mf30_s45.yaml",
+      "sha256": "5631cf2c8b2d1d3c9f02eba8704308266717cb7257eaf3dc2fed391ba1b39831",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_scale_mf30_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_signflip_mf10_s45.yaml",
+      "sha256": "40b73cea1bbebc19d766e3267fcb1ddaa4e2cf0e09b73454ae8e0dd351626992",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_signflip_mf10_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_signflip_mf30_s45.yaml",
+      "sha256": "1b7318e4dd3512ab5ef735e03c57d7d85b5142e8bf203ad0fd1da5173d7205ce",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_signflip_mf30_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_labelflip_mf10_s45.yaml",
+      "sha256": "c2a7eb918d3695141b9eb28ca470721f98e8217b332e5d32bf130f04f6e1e719",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_labelflip_mf10_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_labelflip_mf30_s45.yaml",
+      "sha256": "d8c95437fe656e890d4afa2a40fad1eb23b87973b2df67a50e604dd28eafa7b4",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_krum_labelflip_mf30_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_scale_mf10_s45.yaml",
+      "sha256": "9f3fa68bfb0645d045b7832b17017d8b0ddcf697f094f5409ea2d2b707a7f5ad",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_mf10_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_scale_mf30_s45.yaml",
+      "sha256": "1fa5e04077b41eecdf395530b95c33e03505158438fac044897c6fb16ded8fdb",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_mf30_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_signflip_mf10_s45.yaml",
+      "sha256": "84406e77dee477bbe58bff12da6867dcc31a38ac71b1d959a5846ab341f4dd37",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_signflip_mf10_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_signflip_mf30_s45.yaml",
+      "sha256": "8413898700334b2b3853475c8f5f2dcf55a53b5f13614fd10b221b63ff91c4af",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_signflip_mf30_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_labelflip_mf10_s45.yaml",
+      "sha256": "b8f8262fcddf764ee6b4dbd688d1dc3da71595bc08b116c66bd2b35d10600e74",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_labelflip_mf10_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_labelflip_mf30_s45.yaml",
+      "sha256": "591eb53c95c4484e83781845b56cc6f42f62896a0737d9b05d2f7f66c7d4d2fe",
+      "group": "sens_fraction",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_labelflip_mf30_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_clean_s45.yaml",
+      "sha256": "50513f4800608ef1adf0811d7c8dfbfac21b57ce003d92a673b8bbc2ade97a8d",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m2_clean_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_scale_s45.yaml",
+      "sha256": "de046348bf6a0c970843cb6a672b46b7520d08ff1cd011f155ea96c48e54a7a8",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m2_scale_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_signflip_s45.yaml",
+      "sha256": "969ae0acd63c70611706a448fd7446d932ad6bfd2778b476ea6f1c53b72fecbd",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m2_signflip_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_labelflip_s45.yaml",
+      "sha256": "ea03398904ce30e0dcd2c39e4110aca6d8d880dc48e6ab8c6bef1021ba2953d0",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m2_labelflip_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_clean_s45.yaml",
+      "sha256": "d6078f790871b8d20b8c7c68e92230c48953a76d7bae48c5fd6fcead3dcb80b4",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m4_clean_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_scale_s45.yaml",
+      "sha256": "2a6936601aad9a8eb519a6794d24588cc83ed7226ae1da320341aaa07d833fe5",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m4_scale_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_signflip_s45.yaml",
+      "sha256": "c493f28b8695cb958358f8b93f9fdeddfa2de3b007b101fc91ee9ff8bdc37662",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m4_signflip_s45"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_labelflip_s45.yaml",
+      "sha256": "b486fc8180d5d40ef1ce99d7a5c8d13fdfd516165a589b15256256d4e2b4960e",
+      "group": "sens_m",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_m4_labelflip_s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_scale_s45_c1.yaml",
+      "sha256": "73bfb3736ddbe71d8ae9e975448a139ec457539fb0a00e02a3339f3c72b46b9e",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-scale-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_scale_s45_c2.yaml",
+      "sha256": "be59b9db5d0e6bd656461b1cb57a54de5b5d821c30dc7f205f83e3bfcc2bf478",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-scale-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_signflip_s45_c1.yaml",
+      "sha256": "e4e242d295b311a3413de2d246117bed70f0ba074dae6bae1a504aa4042f351a",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-signflip-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_signflip_s45_c2.yaml",
+      "sha256": "c497d1c668203859de60b744bb6eee0b8391e74fd3a24f88453a9b35f7613597",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-signflip-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_labelflip_s45_c1.yaml",
+      "sha256": "95930bbdb075a4b664244c2d96d7444063f88c5ab2698a7907895d3f4bb6252a",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-labelflip-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_labelflip_s45_c2.yaml",
+      "sha256": "abfd3d26689a753e4161c78a7747193ea6e39ca60af5999bc21804b3913fbd20",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-fedavg-labelflip-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_scale_s45_c1.yaml",
+      "sha256": "b6587efad88dbe4b0accb4dd91a978fbdd2bf9f4ebc470b2254f7385f41c8021",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-scale-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_scale_s45_c2.yaml",
+      "sha256": "8d7798b11eeb54da97562df90654e717c5208f3283e392f712be91280f3f30dd",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-scale-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_signflip_s45_c1.yaml",
+      "sha256": "fa559c82207e6ff2f41cfe12a6a206988ae7d24cec6b7b160dbf02a83955eeab",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-signflip-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_signflip_s45_c2.yaml",
+      "sha256": "fb36e26f344ef9cd5e2d895e225a68c7a69c8fc53e936712c5d740bf8adf694e",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-signflip-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_labelflip_s45_c1.yaml",
+      "sha256": "ca78285f429c92f30c95d295f15669cc7f23e83a2cae776e3e2c19e9e4fa1e8b",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-labelflip-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_labelflip_s45_c2.yaml",
+      "sha256": "f131e28ab08c2fc49a23a65ecbe114454eaffe04b5b514a8ab49c994c16ce08c",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-krum-labelflip-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_scale_s45_c1.yaml",
+      "sha256": "b10260352a6199a25d0ee0ef39f1e0d14690e17c4b0f5839e6f391a0ba77bc9e",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-scale-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_scale_s45_c2.yaml",
+      "sha256": "02a018038e306d9d15ba551b8c7801d6fbd07715229e991d37a216b72f8cc279",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-scale-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_signflip_s45_c1.yaml",
+      "sha256": "3befd42c4829d7624b299df452609943a9b880d7d8d022a0add6d8630532b888",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-signflip-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_signflip_s45_c2.yaml",
+      "sha256": "f06940b94627cdd1d82e2547953b9d9719c49d5baf77281abfedaa1738e4adc8",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-signflip-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_labelflip_s45_c1.yaml",
+      "sha256": "dba7085e12e1ce9a4acc4228c51841094c1f1e49999ab49f6ac9ec3d6a825c5d",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-labelflip-s45"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_labelflip_s45_c2.yaml",
+      "sha256": "35ad37c79602491e3724573c80cc46d272a98da2dc4bfe15499ba43e22fbd64f",
+      "group": "pairs",
+      "kind": "pair",
+      "item": "v2-iid-multi_krum-labelflip-s45"
+    },
+    {
+      "path": "configs/protocol_v2/repro/v2_iid_multi_krum_scale_s43.yaml",
+      "sha256": "3bee21d7019eb444497ebea3a2a2732ac52f2fee7e8ca9a5437e5082ca384aa1",
+      "group": "repro",
+      "kind": "run",
+      "item": "v2_iid_multi_krum_scale_s43"
+    },
+    {
+      "path": "configs/protocol_v2/repro/v2_iid_fedavg_labelflip_s44.yaml",
+      "sha256": "56aea2716f8f4db11e1b3625453da6cc6b438b5d0c06e97dbc934e1f7bed9cc2",
+      "group": "repro",
+      "kind": "run",
+      "item": "v2_iid_fedavg_labelflip_s44"
+    }
+  ]
+}

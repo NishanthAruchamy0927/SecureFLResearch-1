@@ -8,6 +8,27 @@ from torch.utils.data import DataLoader
 NUM_CLASSES = 10
 
 
+def _sequential_batches(dataset, batch_size: int):
+    """Yield the same batches as ``DataLoader(shuffle=False)``.
+
+    In-memory datasets are sliced directly (identical sample order and values);
+    anything else uses the standard ``DataLoader``.
+    """
+    from securefl.clients.train import _resolve_tensor_view
+
+    resolved = _resolve_tensor_view(dataset)
+    if resolved is None:
+        yield from DataLoader(dataset, batch_size=batch_size, shuffle=False)
+        return
+    inputs, targets, index, flip = resolved
+    for start in range(0, len(index), batch_size):
+        rows = index[start:start + batch_size]
+        y = targets[rows].clone()
+        if flip is not None:
+            y[y == flip[0]] = flip[1]
+        yield inputs[rows], y
+
+
 @torch.no_grad()
 def evaluate(model, dataset, device, batch_size: int = 256) -> dict:
     """Evaluate a classifier.
@@ -18,7 +39,7 @@ def evaluate(model, dataset, device, batch_size: int = 256) -> dict:
     model.eval()
     ys, preds = [], []
     total_loss, seen = 0.0, 0
-    for x, y in DataLoader(dataset, batch_size=batch_size, shuffle=False):
+    for x, y in _sequential_batches(dataset, batch_size):
         y = torch.as_tensor(y)
         logits = model(x.to(device))
         total_loss += float(F.cross_entropy(logits, y.to(device), reduction="sum"))
