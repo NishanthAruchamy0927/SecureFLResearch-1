@@ -25,7 +25,7 @@ A reproducible simulation study of **Byzantine-robust aggregation in federated l
 | Model | Small CNN (two convolutional layers, two fully connected layers); SGD with learning rate 0.01, batch 64, 1 local epoch, **10 rounds** |
 | Aggregators | FedAvg (weighted by sample count), Krum, Multi-Krum (m = 6). **f_assumed = 2 in every arm**, clean or attacked |
 | Attacks | 2 of 10 clients are malicious. Attacks: scaling (update ×10), sign flip (update reversed, ×−1), label flip (class 1 → 7) |
-| Seeds | 10 paired seeds per cell. Every aggregator sees the same partition, the same attackers and the same client randomness |
+| Seeds | 10 paired seeds per cell in the main IID experiments (E1–E4), 5 in non-IID (E5), 3 in E6–E7. Every aggregator sees the same partition, the same attackers and the same client randomness |
 | Statistics | Exact paired sign-flip permutation tests, Holm-corrected over 12 confirmatory comparisons, bootstrap 95% CIs, Cohen's d_z |
 | Further experiments | non-IID (E5), C1/C2 counterfactual pairs that measure each attacker's influence (E6), sensitivity to the malicious fraction and to m (E7), bitwise reproducibility re-runs |
 

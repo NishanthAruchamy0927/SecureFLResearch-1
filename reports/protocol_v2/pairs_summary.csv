@@ -1,0 +1,5 @@
+pair_id,pair_status,artifact_validation_valid,aggregator,attack,seed,rounds,rounds_attack_changed_aggregate,share_rounds_attack_changed_aggregate,rounds_selection_differs_from_shadow,c1_c2_trajectories_identical
+v2-iid-fedavg-labelflip-s43,completed,True,fedavg,label_flip,43.0,10.0,10.0,1.0,,True
+v2-iid-fedavg-labelflip-s44,running,,,,,,,,,
+v2-iid-fedavg-labelflip-s45,running,,,,,,,,,
+v2-iid-fedavg-scale-s43,running,,,,,,,,,

@@ -1,0 +1,3 @@
+run,original_available,all_round_hashes_identical,metrics_identical_excluding_timing,accuracy_original,accuracy_repeat,abs_accuracy_difference
+v2_iid_fedavg_labelflip_s44,True,True,True,0.9428,0.9428,0.0
+v2_iid_multi_krum_scale_s43,True,True,True,0.9465,0.9465,0.0

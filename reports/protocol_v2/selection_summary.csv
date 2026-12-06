@@ -1,0 +1,9 @@
+experiment,partition,aggregator,attack,malicious_fraction,m,runs,rounds,selections,malicious_selections,rounds_with_malicious_selected,mean_malicious_submitted_l2,mean_honest_submitted_l2,malicious_selection_share
+E1-4_iid,iid,krum,label_flip,0.2,,5,50,50,0,0,0.4685584319985703,0.3317420040405841,0.0
+E1-4_iid,iid,krum,none,0.0,,5,50,50,0,0,,0.3314062702518485,0.0
+E1-4_iid,iid,krum,scale,0.2,,5,50,50,0,0,3.3342694427231767,0.3317420040405841,0.0
+E1-4_iid,iid,krum,sign_flip,0.2,,5,50,50,0,0,0.33342694450621835,0.3317420040405841,0.0
+E1-4_iid,iid,multi_krum,label_flip,0.2,6.0,5,50,300,0,0,0.46566908028509574,0.3260878430177563,0.0
+E1-4_iid,iid,multi_krum,none,0.0,6.0,5,50,300,0,0,,0.3264692408722436,0.0
+E1-4_iid,iid,multi_krum,scale,0.2,6.0,5,50,300,0,0,3.280322697034224,0.3260878430177563,0.0
+E1-4_iid,iid,multi_krum,sign_flip,0.2,6.0,5,50,300,0,0,0.32803226895918314,0.3260878430177563,0.0

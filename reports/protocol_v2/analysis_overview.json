@@ -1,0 +1,42 @@
+{
+  "completed_runs": 65,
+  "not_completed_runs": 3,
+  "runs_by_experiment": {
+    "E1-4_iid": 60,
+    "E6_pairs": 3,
+    "repro": 2
+  },
+  "seeds_by_experiment": {
+    "E1-4_iid": [
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "E6_pairs": [
+      43,
+      44
+    ],
+    "repro": [
+      43,
+      44
+    ]
+  },
+  "distinct_source_revisions": [
+    "6b0ab0da9e2b1e9ac1dd842605b6e6948c49373863220ad4ba18fd202a6d9eba"
+  ],
+  "distinct_dataset_manifests": [
+    "57f2b0517acdacf89ab3d34f1acaa00be2e505ed995904773248cf152e8829fc"
+  ],
+  "distinct_validation_splits": [
+    "a39debcbe1df9bc2867cf4a37cb16dfdc0903e42103b650060998300d5d38a09"
+  ],
+  "devices": [
+    "NVIDIA GeForce RTX 5050 Laptop GPU"
+  ],
+  "pairs": {
+    "running": 3,
+    "completed": 1
+  }
+}

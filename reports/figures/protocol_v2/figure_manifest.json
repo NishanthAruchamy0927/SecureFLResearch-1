@@ -1,0 +1,66 @@
+[
+  {
+    "figure": "reports/figures/protocol_v2/fig1_accuracy.png",
+    "sha256": "ea86458af25543195012055e915b381615ae60bb10cea9cab5ffa9e0b078836f"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig1_accuracy.pdf",
+    "sha256": "30e394d7b3221f736bcceae257406c4348f8b6ddba57c7334bdd4de159863cc4"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig2_macro_f1.png",
+    "sha256": "9c42b8be01b0130fc725a1352bad41577b500194317531e1f932d1443210482f"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig2_macro_f1.pdf",
+    "sha256": "aef05f1d85c881047ce24baea69aa5bf589274843025f3100bfe19c890a9454f"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig3_training_loss.png",
+    "sha256": "3db6586c60a9e0038f72df03a96eeeaf09d7c20f791daff3642e228e66e37092"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig3_training_loss.pdf",
+    "sha256": "46e3a6d40e250275c15115409aa0ec55b07ae9ac5c35a98f3b6507bc68cd02c3"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig4_attack_impact.png",
+    "sha256": "338faac169d0d628c549da3dd84c64e354e912208ecc21bf1902b1143b2afc55"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig4_attack_impact.pdf",
+    "sha256": "3dbec175ae59701964e0409db27a06dd03c68441250220ee81d4bc3fca9084b2"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig6_accuracy_curves.png",
+    "sha256": "95c58db2e4d6022f46cfb5d4eb7b2b55d7de7be06c03baf48479da12da27e491"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig6_accuracy_curves.pdf",
+    "sha256": "df59e02021ed09a95aa5b80bc0182e8acb2081368f0d00b6e4aedb8d1c00549f"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig6b_validation_loss.png",
+    "sha256": "350d09d047a58bf06443dd532c52598c61d93570077156c74fb4b75c4a20c4f3"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig6b_validation_loss.pdf",
+    "sha256": "36e16ec7c2bcc4495069d6527c59439fd91e12c014ec7af9e819a853379b55e9"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig7_client_selection.png",
+    "sha256": "43e3163ce7d480a96a1f2106f11e3aa055091243794e461b4009ed6304ff56a3"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig7_client_selection.pdf",
+    "sha256": "a2691773de7155d127b87d3bfffc4bb5a4f1245a97a4587d2dbde126c4d245f9"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig8_malicious_influence.png",
+    "sha256": "b04067bcc1b15d96c5865652e6c095e290f6838fd6cbd325e6cb10b76be66a85"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig8_malicious_influence.pdf",
+    "sha256": "65d40d830bd60d1927eb5e4add5892a4d6e4ac6d83a1bee4abf6dfee40dd2bce"
+  }
+]
