@@ -956,6 +956,10 @@ def _git_head() -> str | None:
         return None
 
 
+def _paths(entries: list[Any]) -> list[str]:
+    return [str(entry.get("path")) if isinstance(entry, dict) else str(entry) for entry in entries]
+
+
 def _build_provenance() -> dict[str, Any]:
     from securefl.data.datasets import verify_dataset_identity
     from securefl.provenance import verify_source_manifest
@@ -966,9 +970,10 @@ def _build_provenance() -> dict[str, Any]:
     try:
         raw = json.loads(manifest_path.read_text(encoding="utf-8"))
         manifest_meta = {key: raw.get(key) for key in (
-            "schema_version", "created_at_utc", "source_revision", "source_revision_sha256",
-            "line_ending_normalization", "vcs_revision")}
+            "schema_version", "created_at_utc", "source_revision", "line_ending_normalization",
+            "aggregate_sha256")}
         manifest_meta["file_count"] = len(raw.get("files", []))
+        manifest_meta["source_revision_sha256"] = source.get("source_revision_sha256")
     except (OSError, json.JSONDecodeError):
         pass
     dataset = verify_dataset_identity(ROOT / "data" / "mnist_dataset_identity.json",
@@ -990,9 +995,9 @@ def _build_provenance() -> dict[str, Any]:
             **manifest_meta,
             "valid": source.get("valid"),
             "errors": source.get("errors", [])[:20],
-            "changed_files": source.get("changed_files", [])[:50],
-            "missing_files": source.get("missing_files", [])[:50],
-            "unexpected_files": source.get("unexpected_files", [])[:50],
+            "changed_files": _paths(source.get("changed_files", []))[:50],
+            "missing_files": _paths(source.get("missing_files", []))[:50],
+            "unexpected_files": _paths(source.get("unexpected_files", []))[:50],
             "note": ("Experiments refuse to start unless this manifest verifies. Editing any "
                      "tracked source/doc/config file invalidates it until it is regenerated."),
         },
@@ -1100,8 +1105,10 @@ def campaign() -> dict[str, Any]:
     entries = json.loads(manifest_path.read_text(encoding="utf-8")).get("configs", [])
     items: dict[str, dict[str, Any]] = {}
     for entry in entries:
-        item = items.setdefault(entry["item"], {"item": entry["item"], "group": entry["group"],
-                                                "kind": entry["kind"]})
+        # Repro items reuse a main-matrix run name, so the key includes the group.
+        key = f"{entry['group']}:{entry['item']}"
+        item = items.setdefault(key, {"item": entry["item"], "group": entry["group"],
+                                      "kind": entry["kind"]})
         item.setdefault("configs", []).append(entry["path"])
     log_path = ANALYSIS_DIR / "run_log.csv"
     attempts: list[dict[str, Any]] = []
@@ -1110,10 +1117,10 @@ def campaign() -> dict[str, Any]:
             attempts = list(csv.DictReader(handle))
     latest = {}
     for attempt in attempts:
-        latest[attempt["item"]] = attempt
+        latest[f"{attempt.get('group')}:{attempt.get('item')}"] = attempt
     groups: dict[str, dict[str, int]] = {}
-    for item in items.values():
-        status = latest.get(item["item"], {}).get("status", "pending")
+    for key, item in items.items():
+        status = latest.get(key, {}).get("status", "pending")
         counts = groups.setdefault(item["group"], {"total": 0})
         counts["total"] += 1
         counts[status] = counts.get(status, 0) + 1

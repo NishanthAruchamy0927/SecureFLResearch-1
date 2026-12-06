@@ -192,6 +192,8 @@ def test_provenance_reports_manifest_and_dataset_state():
     data = client.get("/api/provenance").json()
     assert set(data) >= {"source_manifest", "dataset_identity", "protocol_v2", "git_head"}
     assert isinstance(data["source_manifest"]["valid"], bool)
+    for key in ("changed_files", "missing_files", "unexpected_files"):
+        assert all(isinstance(path, str) for path in data["source_manifest"][key])
     assert data["protocol_v2"]["available"] is True
     assert data["protocol_v2"]["config_count"] == 314
 
@@ -202,6 +204,8 @@ def test_campaign_counts_items_by_group(tmp_path, monkeypatch):
     assert data["available"] and data["attempts"] == 0
     assert data["groups"]["pairs"]["total"] == 27
     assert data["groups"]["main_iid"]["total"] == 60
+    assert data["groups"]["repro"]["total"] == 2
+    assert data["items"] == 287  # 314 configs; each of the 27 pairs has two
     (tmp_path / "run_log.csv").write_text(
         "item,group,kind,status\nv2-iid-fedavg-scale-s43,pairs,pair,completed\n",
         encoding="utf-8")
