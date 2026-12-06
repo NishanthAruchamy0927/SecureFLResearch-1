@@ -63,7 +63,7 @@ def test_source_manifest_generation_is_sorted_and_deterministic(tmp_path):
 
     assert first == second
     assert first["aggregate_sha256"] == later["aggregate_sha256"]
-    assert first["schema_version"] == 1
+    assert first["schema_version"] == 2
     assert first["created_at_utc"] == timestamp
     assert "platform" not in first
     paths = [entry["path"] for entry in first["files"]]
@@ -110,7 +110,7 @@ def test_source_manifest_refuses_unarchived_overwrite(tmp_path):
 
     archive_path = tmp_path / "reports" / "SOURCE_REVISION_MANIFEST_PREVIOUS.json"
     write_source_manifest(tmp_path, preserve_existing_to=archive_path)
-    assert json.loads(archive_path.read_text(encoding="utf-8"))["schema_version"] == 1
+    assert json.loads(archive_path.read_text(encoding="utf-8"))["schema_version"] == 2
     assert verify_source_manifest(tmp_path, manifest_path)["valid"]
 
 

@@ -40,7 +40,59 @@ _DATASET_SOURCES = {
 }
 
 
-def load_dataset(name: str, root: str | Path, download: bool = True) -> tuple[Dataset, Dataset]:
+class MaterializedDataset(Dataset):
+    """In-memory tensors produced by applying a deterministic transform once.
+
+    ``ToTensor`` followed by ``Normalize`` is a deterministic, per-sample function, so
+    materializing it once yields exactly the tensors that per-item transformation
+    would produce; it only removes repeated PIL decoding from every training epoch.
+    ``targets`` is kept so that partitioners can read labels.
+    """
+
+    def __init__(self, inputs, targets):
+        import torch
+
+        if len(inputs) != len(targets):
+            raise ValueError("inputs and targets must have the same length")
+        self.inputs = inputs
+        self.targets = torch.as_tensor(targets, dtype=torch.int64)
+
+    def __len__(self) -> int:
+        return len(self.targets)
+
+    def __getitem__(self, index):
+        return self.inputs[index], int(self.targets[index])
+
+
+def materialize(dataset) -> MaterializedDataset:
+    """Apply the dataset's transform to every sample once and keep the tensors."""
+    import torch
+
+    inputs, targets = [], []
+    for index in range(len(dataset)):
+        x, y = dataset[index]
+        inputs.append(x)
+        targets.append(int(y))
+    return MaterializedDataset(torch.stack(inputs), targets)
+
+
+_MATERIALIZED_CACHE: dict[tuple[str, str], tuple[Dataset, Dataset]] = {}
+
+
+def load_dataset(
+    name: str, root: str | Path, download: bool = True, *, in_memory: bool = False
+) -> tuple[Dataset, Dataset]:
+    """Load the official train/test sets.
+
+    With ``in_memory=True`` the transformed tensors are materialized once per process and
+    cached; values are identical to on-the-fly transformation.
+    """
+    if in_memory:
+        key = (name.lower(), str(Path(root).resolve(strict=False)))
+        if key not in _MATERIALIZED_CACHE:
+            train, test = load_dataset(name, root, download, in_memory=False)
+            _MATERIALIZED_CACHE[key] = (materialize(train), materialize(test))
+        return _MATERIALIZED_CACHE[key]
     root = Path(root)
     root.mkdir(parents=True, exist_ok=True)
     name = name.lower()

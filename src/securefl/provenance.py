@@ -10,7 +10,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-SOURCE_MANIFEST_SCHEMA_VERSION = 1
+SOURCE_MANIFEST_SCHEMA_VERSION = 2
+# Schema 1 hashed raw bytes, so the same Git content checked out with CRLF (Windows
+# core.autocrlf=true) and LF produced different digests. Schema 2 hashes text with
+# CRLF normalized to LF. Schema-1 manifests remain verifiable with raw-byte hashing.
+SUPPORTED_SOURCE_MANIFEST_SCHEMAS = {1, 2}
 SOURCE_MANIFEST_NAME = "SOURCE_REVISION_MANIFEST.json"
 _SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 _SOURCE_EXTENSIONS = {
@@ -61,6 +65,13 @@ _EXCLUDED_NAMES = {
     "secrets",
     "secrets.json",
 }
+
+
+def _file_sha256(path: Path, schema_version: int = SOURCE_MANIFEST_SCHEMA_VERSION) -> str:
+    data = path.read_bytes()
+    if schema_version >= 2:
+        data = data.replace(b"\r\n", b"\n")
+    return hashlib.sha256(data).hexdigest()
 
 
 def _excluded_source_path(relative: Path) -> bool:
@@ -127,6 +138,24 @@ def _aggregate_digest(files: list[dict[str, str]]) -> str:
     return digest.hexdigest()
 
 
+def _vcs_revision(root: Path) -> str:
+    """Return a description of the Git commit when available (informational only)."""
+    import subprocess
+
+    try:
+        commit = subprocess.run(
+            ["git", "rev-parse", "HEAD"], cwd=root, capture_output=True, text=True, timeout=10
+        )
+    except (OSError, subprocess.SubprocessError):
+        return "content-addressed snapshot; no VCS revision available"
+    if commit.returncode != 0 or not commit.stdout.strip():
+        return "content-addressed snapshot; no VCS revision available"
+    return (
+        f"content-addressed snapshot; working tree based on git commit {commit.stdout.strip()} "
+        "(uncommitted changes, if any, are captured by the per-file hashes)"
+    )
+
+
 def build_source_manifest(root: str | Path, *, created_at_utc: str | None = None) -> dict[str, Any]:
     root_path = Path(root).resolve()
     files = []
@@ -135,14 +164,15 @@ def build_source_manifest(root: str | Path, *, created_at_utc: str | None = None
         files.append(
             {
                 "path": relative,
-                "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+                "sha256": _file_sha256(path),
             }
         )
     return {
         "manifest_type": "SecureFLResearch source-content revision",
         "schema_version": SOURCE_MANIFEST_SCHEMA_VERSION,
         "created_at_utc": created_at_utc or datetime.now(timezone.utc).isoformat(),
-        "source_revision": "content-addressed snapshot; no VCS revision available",
+        "source_revision": _vcs_revision(root_path),
+        "line_ending_normalization": "CRLF->LF before hashing (schema 2)",
         "scope": {
             "included_extensions": sorted(_SOURCE_EXTENSIONS),
             "excluded_categories": [
@@ -193,7 +223,8 @@ def verify_source_manifest(
             "missing_files": [],
             "unexpected_files": [],
         }
-    if manifest.get("schema_version") != SOURCE_MANIFEST_SCHEMA_VERSION:
+    schema_version = manifest.get("schema_version")
+    if schema_version not in SUPPORTED_SOURCE_MANIFEST_SCHEMAS:
         errors.append(
             f"Unsupported source manifest schema_version: {manifest.get('schema_version')!r}"
         )
@@ -228,7 +259,9 @@ def verify_source_manifest(
     current: dict[str, str] = {}
     for path in _source_files(root_path):
         relative = path.relative_to(root_path).as_posix()
-        current[relative] = hashlib.sha256(path.read_bytes()).hexdigest()
+        current[relative] = _file_sha256(
+            path, schema_version if schema_version in SUPPORTED_SOURCE_MANIFEST_SCHEMAS else 2
+        )
 
     manifest_paths = set(expected)
     current_paths = set(current)

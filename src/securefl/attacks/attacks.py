@@ -4,12 +4,27 @@ import math
 import torch
 from torch.utils.data import Dataset
 
+"""Attack transformations.
+
+Notation: ``w_t`` is the round-start global state, ``w_i`` the honestly trained local
+state of client ``i`` and ``delta_i = w_i - w_t`` its update. Model-update attacks
+replace the submitted state; data-poisoning attacks change what the client trains on.
+
+* scale (model replacement / boosting):  submitted = w_t + lambda * delta_i
+* sign_flip:                              submitted = w_t - delta_i
+* scaled_sign_flip:                       submitted = w_t - lambda * delta_i
+* label_flip (targeted data poisoning):   train on labels with y == source -> target
+* identity (bookkeeping control):         submitted = w_i
+"""
+
+
 def label_flip(labels: torch.Tensor, source: int = 1, target: int = 7) -> torch.Tensor:
     out = labels.clone()
     out[out == source] = target
     return out
 
 def scale_update(global_state: dict, client_state: dict, factor: float) -> dict:
+    """Return ``w_t + factor * (w_i - w_t)`` for floating tensors; others are copied."""
     out = copy.deepcopy(client_state)
     for key in global_state:
         if torch.is_floating_point(global_state[key]):
@@ -23,11 +38,10 @@ def sign_flip_update(global_state: dict, client_state: dict) -> dict:
 
 def scaled_sign_flip_update(global_state: dict, client_state: dict,
                             factor: float) -> dict:
-    """Reverse and scale a local update by a documented positive factor.
+    """Reverse and scale a local update: ``w_t - factor * (w_i - w_t)``.
 
-    This is mathematically ``global + factor * (global - local?)`` only in the
-    historical naming?  It is implemented as ``global + factor * (local-global)``
-    before reversal, where ``factor`` reverses sign by using ``-factor``.
+    ``factor`` must be finite and strictly positive; it is the magnitude of the
+    reversed update relative to the honest update (``factor=1`` equals ``sign_flip``).
     """
     if isinstance(factor, bool) or not isinstance(factor, (int, float)):
         raise ValueError("scale factor must be a real number")

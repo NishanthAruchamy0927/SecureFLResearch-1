@@ -16,6 +16,7 @@ SUPPORTED_ATTACKS = {
 SUPPORTED_DATASETS = {"mnist", "cifar10"}
 SUPPORTED_PARTITIONS = {"iid", "dirichlet"}
 COUNTERFACTUAL_CONDITIONS = {"C0", "C1", "C2", "C3"}
+RNG_SCHEMES = {"legacy_global", "per_client_stream"}
 
 
 def require(condition: bool, message: str) -> None:
@@ -51,6 +52,35 @@ def validate_config(cfg: dict) -> dict:
         "data.num_clients must be positive",
     )
     require(str(data.get("partition", "")).lower() in SUPPORTED_PARTITIONS, "Unsupported partition")
+    if str(data.get("partition", "")).lower() == "dirichlet":
+        alpha = data.get("dirichlet_alpha", 0.5)
+        require(
+            isinstance(alpha, Real) and not isinstance(alpha, bool) and float(alpha) > 0,
+            "data.dirichlet_alpha must be positive",
+        )
+    validation_size = data.get("validation_size", 0)
+    require(
+        validation_size is None
+        or (
+            isinstance(validation_size, int)
+            and not isinstance(validation_size, bool)
+            and validation_size >= 0
+        ),
+        "data.validation_size must be a non-negative integer",
+    )
+    validation_seed = data.get("validation_seed", 0)
+    require(
+        validation_seed is None
+        or (isinstance(validation_seed, int) and not isinstance(validation_seed, bool)),
+        "data.validation_seed must be an integer",
+    )
+    require(
+        isinstance(data.get("in_memory", False), bool), "data.in_memory must be a boolean"
+    )
+    require(
+        run.get("rng_scheme", "legacy_global") in RNG_SCHEMES,
+        f"run.rng_scheme must be one of {sorted(RNG_SCHEMES)}",
+    )
 
     rounds = training.get("rounds")
     local_epochs = training.get("local_epochs")
@@ -90,6 +120,12 @@ def validate_config(cfg: dict) -> dict:
         require(
             isinstance(f_assumed, int) and not isinstance(f_assumed, bool) and f_assumed >= 0,
             "federation.f_assumed must be non-negative",
+        )
+    m = federation.get("m")
+    if m is not None:
+        require(
+            isinstance(m, int) and not isinstance(m, bool),
+            "federation.m must be an integer or null (bounds are checked by Krum feasibility)",
         )
 
     attack = str(attack.get("type", "none")).lower()

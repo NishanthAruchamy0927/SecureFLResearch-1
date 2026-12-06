@@ -163,6 +163,17 @@ def pipeline(monkeypatch):
 
     monkeypatch.setattr("securefl.data.partition.partition_dataset", fake_partition)
     monkeypatch.setattr(sim, "build_model", _zero_linear)
+    # The source-manifest gate is exercised by its own tests; integration tests must not
+    # depend on whether the live project manifest happens to be current.
+    monkeypatch.setattr(
+        "securefl.provenance.verify_source_manifest",
+        lambda root, manifest_path=None: {
+            "valid": True,
+            "errors": [],
+            "manifest_sha256": "a" * 64,
+            "source_revision_sha256": "b" * 64,
+        },
+    )
 
     eval_spy = EvalSpy()
     monkeypatch.setattr(sim, "evaluate", eval_spy)
@@ -954,3 +965,318 @@ def test_non_krum_aggregators_are_never_subject_to_krum_feasibility(pipeline, tm
     cfg = make_cfg(tmp_path, num_clients=4, clients_per_round=3, aggregator="fedavg", rounds=2)
     run_dir = sim.run_experiment(cfg)
     assert len(read_metrics(run_dir)["num_malicious"].dropna()) == 2
+
+
+# --------------------------------------------------------------------------
+# Remediation of the independent C1/C2 runtime audit (M-1 .. M-5, L-1) and the
+# protocol-v2 extensions (validation hold-out, per-client streams, round diagnostics)
+# --------------------------------------------------------------------------
+from securefl.counterfactual_pair import (  # noqa: E402
+    _update_pair_manifest,
+    reconcile_pair_manifest,
+)
+
+
+def test_m1_artifacts_from_another_execution_are_rejected(pipeline, tmp_path):
+    install_train(pipeline)
+    c1_path, c2_path = _write_runtime_pair_configs(tmp_path)
+    report, c1_dir, c2_dir = run_validated_pair(
+        c1_path, c2_path, tmp_path / "pair-manifest.json", sim.run_experiment
+    )
+    for run_dir in (c1_dir, c2_dir):
+        assert json.loads((run_dir / "summary.json").read_text())["execution_id"] == (
+            report["execution_id"]
+        )
+        assert all(r["execution_id"] == report["execution_id"] for r in read_diagnostics(run_dir))
+    stale_expectation = {**report, "execution_id": "0" * 32}
+    stale_expectation.pop("artifact_validation")
+    result = validate_pair_artifacts(c1_dir, c2_dir, stale_expectation)
+    assert result["validation"]["valid"] is False
+    assert any("not bound to this pair execution" in e for e in result["validation"]["errors"])
+
+
+def _rewrite_records(run_dir, mutate):
+    path = run_dir / "counterfactual.jsonl"
+    records = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
+    mutate(records)
+    path.write_text("".join(json.dumps(r, sort_keys=True) + "\n" for r in records), "utf-8")
+
+
+def _fresh_pair(pipeline, tmp_path):
+    install_train(pipeline)
+    c1_path, c2_path = _write_runtime_pair_configs(tmp_path)
+    report, c1_dir, c2_dir = run_validated_pair(
+        c1_path, c2_path, tmp_path / "pair-manifest.json", sim.run_experiment
+    )
+    expectation = {k: v for k, v in report.items() if k != "artifact_validation"}
+    return expectation, c1_dir, c2_dir
+
+
+def test_m2_global_state_chain_break_is_detected(pipeline, tmp_path):
+    expectation, c1_dir, c2_dir = _fresh_pair(pipeline, tmp_path)
+
+    def break_chain(records):
+        for record in records:
+            if record["record_type"] == "round_state" and record["round_index"] == 1:
+                record["global_state_after_sha256"] = "c" * 64
+
+    _rewrite_records(c1_dir, break_chain)
+    errors = validate_pair_artifacts(c1_dir, c2_dir, expectation)["validation"]["errors"]
+    assert any("global-state chain broken" in e for e in errors)
+
+
+def test_m2_summary_semantics_are_cross_checked(pipeline, tmp_path):
+    expectation, c1_dir, c2_dir = _fresh_pair(pipeline, tmp_path)
+    summary_path = c2_dir / "summary.json"
+    summary = json.loads(summary_path.read_text())
+    summary["malicious_clients"] = []
+    summary["attack_type"] = "scale"
+    summary["attack_execution"] = "legacy"
+    summary_path.write_text(json.dumps(summary), encoding="utf-8")
+    errors = validate_pair_artifacts(c1_dir, c2_dir, expectation)["validation"]["errors"]
+    assert any("malicious_clients" in e for e in errors)
+    assert any("attack_type" in e for e in errors)
+    assert any("attack_execution" in e for e in errors)
+
+
+@pytest.mark.parametrize(
+    "field",
+    ["client_update_sha256", "submitted_update_sha256", "local_model_state_sha256"],
+)
+def test_m4_corrupted_client_hash_is_detected(pipeline, tmp_path, field):
+    expectation, c1_dir, c2_dir = _fresh_pair(pipeline, tmp_path)
+
+    def corrupt(records):
+        for record in records:
+            if record["record_type"] == "client_update":
+                record[field] = "d" * 64
+                break
+
+    _rewrite_records(c2_dir, corrupt)
+    errors = validate_pair_artifacts(c1_dir, c2_dir, expectation)["validation"]["errors"]
+    assert any(field in e for e in errors)
+
+
+def test_m4_altered_rng_metadata_is_detected(pipeline, tmp_path):
+    expectation, c1_dir, c2_dir = _fresh_pair(pipeline, tmp_path)
+
+    def alter(records):
+        for record in records:
+            if record["record_type"] == "client_update":
+                record["random_stream_seed"] = 12345
+                break
+
+    _rewrite_records(c1_dir, alter)
+    errors = validate_pair_artifacts(c1_dir, c2_dir, expectation)["validation"]["errors"]
+    assert any("RNG provenance" in e for e in errors)
+
+
+def test_m4_missing_round_is_detected(pipeline, tmp_path):
+    expectation, c1_dir, c2_dir = _fresh_pair(pipeline, tmp_path)
+    _rewrite_records(
+        c1_dir,
+        lambda records: records.__setitem__(
+            slice(None),
+            [r for r in records if not (r.get("round_index") == 2)],
+        ),
+    )
+    errors = validate_pair_artifacts(c1_dir, c2_dir, expectation)["validation"]["errors"]
+    assert any("incomplete or unexpected" in e or "missing" in e for e in errors)
+
+
+@pytest.mark.parametrize(
+    "artifact", ["config.json", "run_status.json", "summary.json", "counterfactual.jsonl"]
+)
+def test_m4_each_missing_required_artifact_is_detected(pipeline, tmp_path, artifact):
+    expectation, c1_dir, c2_dir = _fresh_pair(pipeline, tmp_path)
+    (c1_dir / artifact).unlink()
+    errors = validate_pair_artifacts(c1_dir, c2_dir, expectation)["validation"]["errors"]
+    assert any(artifact in e for e in errors)
+
+
+def test_m3_interruption_marks_pair_interrupted_and_reconcile_reports_it(pipeline, tmp_path):
+    install_train(pipeline)
+    c1_path, c2_path = _write_runtime_pair_configs(tmp_path)
+    manifest_path = tmp_path / "pair-manifest.json"
+
+    def interrupt_c2(config, execution_id=None):
+        if config["counterfactual"]["condition"] == "C2":
+            raise KeyboardInterrupt
+        return sim.run_experiment(config, execution_id=execution_id)
+
+    with pytest.raises(KeyboardInterrupt):
+        run_validated_pair(c1_path, c2_path, manifest_path, interrupt_c2)
+    stored = json.loads(manifest_path.read_text(encoding="utf-8"))
+    assert stored["pair_status"] == "interrupted"
+    assert stored["execution"]["C2"]["status"] == "interrupted"
+    assert reconcile_pair_manifest(manifest_path)["classification"] == "not_completed"
+
+
+def test_m3_run_interrupted_mid_round_records_interrupted_status(pipeline, tmp_path):
+    def interrupting_train(*_args, **_kwargs):
+        raise KeyboardInterrupt
+
+    pipeline["monkeypatch"].setattr(sim, "train_local", interrupting_train)
+    cfg = make_cfg(tmp_path, rounds=1, name="interrupted")
+    with pytest.raises(KeyboardInterrupt):
+        sim.run_experiment(cfg)
+    status = json.loads((tmp_path / "interrupted" / "run_status.json").read_text())
+    assert status["status"] == "interrupted"
+
+
+def test_reconcile_classifies_running_manifest_as_incomplete(tmp_path):
+    manifest = tmp_path / "m.json"
+    manifest.write_text(json.dumps({"pair_status": "running"}), encoding="utf-8")
+    assert reconcile_pair_manifest(manifest)["classification"] == "incomplete"
+
+
+def test_reconcile_completed_pair_and_detects_later_edits(pipeline, tmp_path):
+    install_train(pipeline)
+    c1_path, c2_path = _write_runtime_pair_configs(tmp_path)
+    manifest_path = tmp_path / "pair-manifest.json"
+    _, _, c2_dir = run_validated_pair(c1_path, c2_path, manifest_path, sim.run_experiment)
+    assert reconcile_pair_manifest(manifest_path)["classification"] == "completed"
+    (c2_dir / "metrics.csv").write_text("round,accuracy,macro_f1\n1,1,1\n", encoding="utf-8")
+    assert (
+        reconcile_pair_manifest(manifest_path)["classification"]
+        == "completed_but_artifacts_changed"
+    )
+
+
+def test_l1_manifest_replacement_by_another_writer_is_detected(tmp_path):
+    manifest = tmp_path / "m.json"
+    report = {
+        "schema_version": "securefl-c1-c2-pair-validation/v1",
+        "validator_sha256": "v",
+        "pair_id": "p",
+        "configurations": {},
+        "execution_id": "e",
+    }
+    from securefl.counterfactual_pair import write_pair_manifest
+
+    write_pair_manifest(report, manifest)
+    import hashlib as _hashlib
+
+    sha = _hashlib.sha256(manifest.read_bytes()).hexdigest()
+    sha = _update_pair_manifest(manifest, {**report, "pair_status": "running"}, sha)
+    # Another process rewrites the manifest with identical ownership fields.
+    manifest.write_text(json.dumps({**report, "pair_status": "foreign"}), encoding="utf-8")
+    with pytest.raises(PairExecutionError, match="bytes changed"):
+        _update_pair_manifest(manifest, {**report, "pair_status": "completed"}, sha)
+    assert json.loads(manifest.read_text())["pair_status"] == "foreign"
+
+
+def test_m5_client_training_order_does_not_change_streams_or_results(pipeline, tmp_path):
+    """Per-client streams make results independent of client iteration order."""
+    set_malicious(pipeline, {1, 8})
+    results = []
+    for order_name, order in (("sorted", list(range(10))), ("permuted", [7, 2, 9, 0, 5, 1, 8, 3, 6, 4])):
+        install_train(pipeline, delegate_to_real=True)
+        fix_participants(pipeline, order)
+        cfg = make_cfg(
+            tmp_path / order_name, attack="sign_flip", rounds=2, seed=11, name="run",
+            counterfactual="C1",
+        )
+        cfg["federation"]["f_assumed"] = 2
+        run_dir = sim.run_experiment(cfg)
+        updates = {
+            (r["round_index"], r["client_id"]): r["submitted_update_sha256"]
+            for r in read_diagnostics(run_dir)
+            if r["record_type"] == "client_update"
+        }
+        finals = [
+            r["global_state_after_sha256"]
+            for r in read_diagnostics(run_dir)
+            if r["record_type"] == "round_state"
+        ]
+        results.append((updates, finals))
+    assert results[0][0] == results[1][0]
+    assert results[0][1] == results[1][1]
+
+
+def test_m4_pair_with_real_local_trainer_validates(pipeline, tmp_path):
+    install_train(pipeline, delegate_to_real=True)
+    c1_path, c2_path = _write_runtime_pair_configs(tmp_path)
+    report, _, _ = run_validated_pair(
+        c1_path, c2_path, tmp_path / "pair-manifest.json", sim.run_experiment
+    )
+    assert report["pair_status"] == "completed"
+    assert report["artifact_validation"]["validation"]["valid"] is True
+
+
+def test_source_manifest_gate_refuses_to_run(pipeline, tmp_path):
+    install_train(pipeline)
+    pipeline["monkeypatch"].setattr(
+        "securefl.provenance.verify_source_manifest",
+        lambda root, manifest_path=None: {"valid": False, "errors": ["synthetic stale"]},
+    )
+    with pytest.raises(RuntimeError, match="Source revision manifest"):
+        sim.run_experiment(make_cfg(tmp_path, rounds=1, name="gated"))
+    assert not (tmp_path / "gated").exists()
+
+
+def test_per_client_stream_scheme_without_counterfactual_condition(pipeline, tmp_path):
+    spy = install_train(pipeline)
+    cfg = make_cfg(tmp_path, rounds=2, name="streams", aggregator="krum")
+    cfg["run"]["rng_scheme"] = "per_client_stream"
+    cfg["federation"]["f_assumed"] = 2
+    run_dir = sim.run_experiment(cfg)
+    assert all(call["rng_seed"] is not None for call in spy.calls)
+    summary = json.loads((run_dir / "summary.json").read_text())
+    assert summary["random_stream_scheme"].startswith("sha256(")
+    rounds = [
+        json.loads(line)
+        for line in (run_dir / "round_diagnostics.jsonl").read_text().splitlines()
+    ]
+    assert [r["round"] for r in rounds] == [1, 2]
+    assert all(len(r["krum_scores"]) == 10 for r in rounds)
+    assert all(len(r["selected_clients"]) == 1 for r in rounds)
+    metrics = read_metrics(run_dir)
+    assert list(metrics["round"]) == [1, 2]  # one consolidated row per round
+    assert metrics["num_selected"].tolist() == [1, 1]
+
+
+def test_validation_holdout_is_disjoint_and_recorded(pipeline, tmp_path):
+    install_train(pipeline)
+
+    class LabelledDataset(TaggedDataset):
+        def __init__(self, size):
+            super().__init__(-1, size=size)
+            self.targets = np.arange(size) % NUM_CLASSES
+
+    def fake_load(name, root, download=True):
+        raw = Path(root) / "MNIST" / "raw"
+        raw.mkdir(parents=True, exist_ok=True)
+        (raw / "train-images-idx3-ubyte").write_bytes(b"synthetic")
+        return LabelledDataset(50), TaggedDataset(-1, size=6)
+
+    sys.modules["securefl.data.datasets"].load_dataset = fake_load
+
+    def pool_partition(dataset, num_clients, mode, alpha=0.5, seed=42, min_samples=1):
+        from securefl.data.partition import iid_partition
+
+        parts = iid_partition(dataset, num_clients, seed)
+        for cid, part in parts.items():
+            part.cid = cid
+        return parts
+
+    pipeline["monkeypatch"].setattr("securefl.data.partition.partition_dataset", pool_partition)
+
+    def tagged_spy(model, dataset, config, device, method="fedavg", *, rng_seed=None):
+        state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
+        return state, 0.5, len(dataset)
+
+    pipeline["monkeypatch"].setattr(sim, "train_local", tagged_spy)
+    cfg = make_cfg(tmp_path, rounds=1, name="holdout")
+    cfg["data"]["validation_size"] = 10
+    cfg["data"]["validation_seed"] = 3
+    run_dir = sim.run_experiment(cfg)
+    summary = json.loads((run_dir / "summary.json").read_text())
+    boundary = summary["dataset_split"]["train_test_boundary"]
+    assert boundary["training_samples"] == 40
+    assert boundary["validation_samples"] == 10
+    assert summary["dataset_split"]["source_training_file_samples"] == 50
+    assert summary["dataset_split"]["validation_holdout"]["validation_samples"] == 10
+    assert len(pipeline["eval"].weights) == 2  # test + validation evaluation in one round
+    metrics = read_metrics(run_dir)
+    assert metrics["train_loss"].tolist() == [0.5]

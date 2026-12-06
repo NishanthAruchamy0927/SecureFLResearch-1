@@ -51,11 +51,17 @@ _DERIVED_FIELDS = {
 _PAIR_CONFIG_FIELDS = {
     "run": {
         "required": {"name", "seed", "device", "output_dir"},
-        "optional": set(),
+        "optional": {"rng_scheme"},
     },
     "data": {
         "required": {"name", "root", "download", "num_clients", "partition"},
-        "optional": {"dirichlet_alpha", "min_samples_per_client"},
+        "optional": {
+            "dirichlet_alpha",
+            "min_samples_per_client",
+            "validation_size",
+            "validation_seed",
+            "in_memory",
+        },
     },
     "model": {"required": {"name"}, "optional": set()},
     "training": {
@@ -410,14 +416,44 @@ def write_pair_manifest(report: dict[str, Any], manifest_path: str | Path) -> Pa
     """Write a validation report without ever replacing an existing file."""
     path = Path(manifest_path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("x", encoding="utf-8", newline="\n") as stream:
-        json.dump(report, stream, indent=2, sort_keys=True, ensure_ascii=False)
-        stream.write("\n")
+    with path.open("xb") as stream:
+        stream.write(_manifest_bytes(report))
     return path
 
 
-def _update_pair_manifest(manifest_path: str | Path, report: dict[str, Any]) -> None:
+def _manifest_bytes(report: dict[str, Any]) -> bytes:
+    return (json.dumps(report, indent=2, sort_keys=True, ensure_ascii=False) + "\n").encode(
+        "utf-8"
+    )
+
+
+def _update_pair_manifest(
+    manifest_path: str | Path,
+    report: dict[str, Any],
+    expected_sha256: str | None = None,
+) -> str:
+    """Replace the pair manifest after verifying ownership; return the new bytes' SHA-256.
+
+    When ``expected_sha256`` is given, the on-disk bytes must still equal the bytes this
+    execution last wrote (checked before writing the temporary file and again
+    immediately before ``os.replace``). This narrows, but cannot eliminate on all
+    platforms, the window in which a concurrent writer could be overwritten.
+    """
     path = Path(manifest_path)
+
+    def _ownership_failure(message: str) -> PairExecutionError:
+        return PairExecutionError(
+            {**report, "execution": {"status": "failed", "errors": [message]}}
+        )
+
+    def _current_sha256() -> str | None:
+        try:
+            return hashlib.sha256(path.read_bytes()).hexdigest()
+        except OSError:
+            return None
+
+    if expected_sha256 is not None and _current_sha256() != expected_sha256:
+        raise _ownership_failure("Pair manifest bytes changed since this execution last wrote them")
     try:
         existing = _strict_json_loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError, ValueError) as exc:
@@ -452,12 +488,16 @@ def _update_pair_manifest(manifest_path: str | Path, report: dict[str, Any]) -> 
             }
         )
     temporary = path.with_name(f".{path.name}.{report['execution_id']}.tmp")
-    with temporary.open("x", encoding="utf-8", newline="\n") as stream:
-        json.dump(report, stream, indent=2, sort_keys=True, ensure_ascii=False)
-        stream.write("\n")
+    content = _manifest_bytes(report)
+    with temporary.open("xb") as stream:
+        stream.write(content)
         stream.flush()
         os.fsync(stream.fileno())
+    if expected_sha256 is not None and _current_sha256() != expected_sha256:
+        temporary.unlink(missing_ok=True)
+        raise _ownership_failure("Pair manifest bytes changed while this execution was updating them")
     os.replace(temporary, path)
+    return hashlib.sha256(content).hexdigest()
 
 
 def _read_json_artifact(path: Path, label: str, errors: list[str]) -> dict[str, Any] | None:
@@ -494,6 +534,7 @@ def _validate_run_artifacts(
     expected_config_identity: dict[str, Any],
     expected_pair_id: str,
     errors: list[str],
+    expected_execution_id: str | None = None,
 ) -> dict[str, Any] | None:
     from securefl.attacks.attacks import choose_malicious_clients
     from securefl.counterfactual import derive_stream_seed, stream_identifier
@@ -564,6 +605,21 @@ def _validate_run_artifacts(
         errors.append(f"{label}: run identity does not match persisted configuration")
     if status.get("seed") != run.get("seed") or summary.get("seed") != run.get("seed"):
         errors.append(f"{label}: seed does not match persisted configuration")
+    if expected_execution_id is not None and (
+        status.get("execution_id") != expected_execution_id
+        or summary.get("execution_id") != expected_execution_id
+    ):
+        errors.append(
+            f"{label}: run artifacts are not bound to this pair execution "
+            "(execution_id missing or different; stale or replaced output?)"
+        )
+    attack_section = config.get("attack") if isinstance(config.get("attack"), dict) else {}
+    if summary.get("attack_type") != attack_section.get("type"):
+        errors.append(f"{label}: summary attack_type does not match persisted configuration")
+    if summary.get("attack_execution") != "applied_to_designated_clients":
+        errors.append(f"{label}: summary attack_execution is not 'applied_to_designated_clients'")
+    if not isinstance(summary.get("device"), str) or not summary.get("device"):
+        errors.append(f"{label}: summary device is missing")
     if summary.get("dataset") != data.get("name") or summary.get("partition") != data.get(
         "partition"
     ):
@@ -673,6 +729,8 @@ def _validate_run_artifacts(
             errors.append(f"{label}: diagnostic record has missing or incorrect condition")
         if record.get("seed") != run.get("seed"):
             errors.append(f"{label}: diagnostic record seed does not match config")
+        if expected_execution_id is not None and record.get("execution_id") != expected_execution_id:
+            errors.append(f"{label}: diagnostic record is not bound to this pair execution")
         if record.get("record_type") == "execution_failure":
             errors.append(f"{label}: diagnostics contain an execution_failure record")
         elif record.get("record_type") not in {"client_update", "round_state", "shadow_replay"}:
@@ -833,6 +891,20 @@ def _validate_run_artifacts(
                     f"{label}: client role does not match round designation for {(round_index, client_id)}"
                 )
 
+    if sorted(summary.get("malicious_clients") or []) != sorted(designated_ids) or not isinstance(
+        summary.get("malicious_clients"), list
+    ):
+        errors.append(f"{label}: summary malicious_clients does not match designated identities")
+    for round_index in sorted(round_states):
+        following = round_states.get(round_index + 1)
+        if following is not None and following.get("global_state_before_sha256") != round_states[
+            round_index
+        ].get("global_state_after_sha256"):
+            errors.append(
+                f"{label}: global-state chain broken between rounds {round_index} and "
+                f"{round_index + 1}"
+            )
+
     if label == "C2":
         if any(record.get("trajectory_preserved") is not True for record in round_states.values()):
             errors.append("C2: a round does not assert trajectory preservation")
@@ -976,7 +1048,14 @@ def validate_pair_artifacts(
         if not isinstance(identity, dict):
             errors.append(f"{label}: expected config identity missing from pair report")
             continue
-        run_details[label] = _validate_run_artifacts(label, run_dir, identity, pair_id, errors)
+        run_details[label] = _validate_run_artifacts(
+            label,
+            run_dir,
+            identity,
+            pair_id,
+            errors,
+            expected_execution_id=expected_report.get("execution_id"),
+        )
 
     c1, c2 = run_details.get("C1"), run_details.get("C2")
     if c1 is not None and c2 is not None:
@@ -1103,13 +1182,35 @@ def _load_diagnostics_for_pair(
     return [value for value in values if isinstance(value, dict)]
 
 
+def _call_runner(runner: Callable[..., Any], config: dict[str, Any], execution_id: str) -> Any:
+    """Call ``runner`` with ``execution_id`` when it accepts that keyword argument."""
+    import inspect
+
+    try:
+        parameters = inspect.signature(runner).parameters
+    except (TypeError, ValueError):
+        parameters = {}
+    accepts = "execution_id" in parameters or any(
+        parameter.kind is inspect.Parameter.VAR_KEYWORD for parameter in parameters.values()
+    )
+    return runner(config, execution_id=execution_id) if accepts else runner(config)
+
+
 def run_validated_pair(
     c1_path: str | Path,
     c2_path: str | Path,
     manifest_path: str | Path,
-    runner: Callable[[dict[str, Any]], Any],
+    runner: Callable[..., Any],
 ) -> tuple[dict[str, Any], Any, Any]:
-    """Validate, persist provenance, execute both runs, then validate their artifacts."""
+    """Validate, persist provenance, execute both runs, then validate their artifacts.
+
+    The pair's ``execution_id`` is passed to runners that accept it, and artifact
+    validation then requires every run artifact to carry that same token. Ordinary
+    exceptions mark the pair ``failed``/``partial``; ``KeyboardInterrupt`` and other
+    ``BaseException`` interruptions mark it ``interrupted`` before re-raising. A hard
+    process kill cannot be recorded; such a manifest remains ``running`` and must be
+    treated as incomplete (see ``reconcile_pair_manifest``).
+    """
     try:
         report, c1_config, c2_config = _validate_pair_files(c1_path, c2_path)
     except PairValidationError as exc:
@@ -1124,15 +1225,16 @@ def run_validated_pair(
         "errors": [],
     }
     write_pair_manifest(report, manifest_path)
+    manifest_sha = hashlib.sha256(Path(manifest_path).read_bytes()).hexdigest()
     assert c1_config is not None and c2_config is not None
     report["pair_status"] = "running"
     report["execution"]["status"] = "running"
-    _update_pair_manifest(manifest_path, report)
+    manifest_sha = _update_pair_manifest(manifest_path, report, manifest_sha)
 
     results: dict[str, Any] = {}
     for label, config in (("C1", c1_config), ("C2", c2_config)):
         try:
-            result = runner(config)
+            result = _call_runner(runner, config, report["execution_id"])
         except Exception as exc:
             report["execution"][label] = {
                 "status": "failed",
@@ -1145,11 +1247,28 @@ def run_validated_pair(
             )
             report["execution"]["status"] = "partial" if label == "C2" else "failed"
             report["pair_status"] = "partial" if label == "C2" else "failed"
-            _update_pair_manifest(manifest_path, report)
+            _update_pair_manifest(manifest_path, report, manifest_sha)
             raise PairExecutionError(report) from exc
+        except BaseException as exc:
+            report["execution"][label] = {
+                "status": "interrupted",
+                "run_dir": str(_destination(config)),
+                "error_type": type(exc).__name__,
+                "error": str(exc),
+            }
+            report["execution"]["errors"].append(
+                f"{label} execution interrupted: {type(exc).__name__}"
+            )
+            report["execution"]["status"] = "interrupted"
+            report["pair_status"] = "interrupted"
+            try:
+                _update_pair_manifest(manifest_path, report, manifest_sha)
+            except Exception:  # noqa: BLE001 - never mask the interruption itself
+                pass
+            raise exc
         results[label] = result
         report["execution"][label] = {"status": "completed", "run_dir": str(result)}
-        _update_pair_manifest(manifest_path, report)
+        manifest_sha = _update_pair_manifest(manifest_path, report, manifest_sha)
 
     try:
         artifact_report = validate_pair_artifacts(results["C1"], results["C2"], report)
@@ -1159,17 +1278,51 @@ def run_validated_pair(
         report["execution"]["errors"].append(
             f"Artifact validation failed unexpectedly: {type(exc).__name__}: {exc}"
         )
-        _update_pair_manifest(manifest_path, report)
+        _update_pair_manifest(manifest_path, report, manifest_sha)
         raise PairExecutionError(report) from exc
     report["artifact_validation"] = artifact_report
     if not artifact_report["validation"]["valid"]:
         report["pair_status"] = "invalid"
         report["execution"]["status"] = "invalid"
         report["execution"]["errors"].extend(artifact_report["validation"]["errors"])
-        _update_pair_manifest(manifest_path, report)
+        _update_pair_manifest(manifest_path, report, manifest_sha)
         raise PairExecutionError(report)
 
     report["pair_status"] = "completed"
     report["execution"]["status"] = "completed"
-    _update_pair_manifest(manifest_path, report)
+    _update_pair_manifest(manifest_path, report, manifest_sha)
     return report, results["C1"], results["C2"]
+
+
+def reconcile_pair_manifest(manifest_path: str | Path) -> dict[str, Any]:
+    """Classify a pair manifest left behind by an earlier invocation (read-only).
+
+    Returns ``{"pair_status": ..., "classification": ..., "reasons": [...]}`` where the
+    classification is ``completed`` only when the manifest says ``completed`` and a
+    fresh artifact validation of both run directories against the manifest succeeds.
+    A manifest still marked ``running``/``validated`` is ``incomplete`` (the process
+    was killed or is still running); nothing is modified or deleted.
+    """
+    path = Path(manifest_path)
+    report = _strict_json_loads(path.read_text(encoding="utf-8"))
+    status = report.get("pair_status")
+    reasons: list[str] = []
+    if status in {"running", "validated"}:
+        reasons.append(
+            "Manifest was never finalized; the execution was killed or is still running"
+        )
+        return {"pair_status": status, "classification": "incomplete", "reasons": reasons}
+    if status != "completed":
+        reasons.extend(report.get("execution", {}).get("errors", []))
+        return {"pair_status": status, "classification": "not_completed", "reasons": reasons}
+    execution = report.get("execution", {})
+    c1_dir = execution.get("C1", {}).get("run_dir")
+    c2_dir = execution.get("C2", {}).get("run_dir")
+    revalidation = validate_pair_artifacts(c1_dir, c2_dir, report)
+    if not revalidation["validation"]["valid"]:
+        return {
+            "pair_status": status,
+            "classification": "completed_but_artifacts_changed",
+            "reasons": revalidation["validation"]["errors"],
+        }
+    return {"pair_status": status, "classification": "completed", "reasons": []}

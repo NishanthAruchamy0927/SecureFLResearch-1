@@ -1,0 +1,5 @@
+# Store and check out text with LF so source hashes are platform independent.
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.zip binary

@@ -9,6 +9,7 @@ import yaml
 from securefl.counterfactual_pair import (
     PairExecutionError,
     PairValidationError,
+    reconcile_pair_manifest,
     run_validated_pair,
     validate_pair_configs,
     write_pair_manifest,
@@ -29,7 +30,15 @@ def main():
         p.add_argument("--c1-config", required=True)
         p.add_argument("--c2-config", required=True)
         p.add_argument("--manifest-output", required=True)
+    reconcile = sub.add_parser("reconcile-pair")
+    reconcile.add_argument("--manifest", required=True)
     args = parser.parse_args()
+    if args.command == "reconcile-pair":
+        result = reconcile_pair_manifest(args.manifest)
+        print(json.dumps(result, indent=2, sort_keys=True))
+        if result["classification"] != "completed":
+            raise SystemExit(4)
+        return
     if args.command == "validate-pair":
         try:
             report = validate_pair_configs(args.c1_config, args.c2_config)

@@ -135,26 +135,43 @@ def check_krum_feasibility(n: int, f: int, multi: bool = False, m: int | None = 
     return selected_count
 
 
+def krum_scores(global_state: dict, client_states: list[dict], f: int) -> torch.Tensor:
+    """Return the Krum score of every update (lower is more central).
+
+    ``score(i) = sum of squared L2 distances from update i to its n - f - 2 nearest
+    other updates`` (Blanchard et al., 2017). The computation is unchanged from the
+    historical implementation (float32 ``torch.cdist``) so that historical and new
+    selections remain comparable.
+    """
+    n = len(client_states)
+    updates = torch.stack([_flatten_update(global_state, s) for s in client_states])
+    distances = torch.cdist(updates, updates, p=2).pow(2)
+    neighbours = n - f - 2
+    scores = []
+    for i in range(n):
+        vals = torch.cat([distances[i, :i], distances[i, i + 1:]])
+        scores.append(torch.topk(vals, k=neighbours, largest=False).values.sum())
+    return torch.stack(scores)
+
+
 def krum(global_state: dict, client_states: list[dict], f: int = 0,
-         multi: bool = False, m: int | None = None):
+         multi: bool = False, m: int | None = None, *, return_scores: bool = False):
     """Krum / Multi-Krum selection followed by uniform averaging of the selected updates.
 
     Returns ``(aggregated_state, chosen)`` where ``chosen`` holds POSITIONS in
     ``client_states`` (0-based), best score first -- not client IDs. Callers that
     pass a subset of clients must translate positions to IDs themselves.
-    Feasibility is enforced up front by :func:`check_krum_feasibility`.
+    With ``return_scores=True`` a third element, the list of per-position Krum scores,
+    is returned. Ties are broken by position (stable sort), so selection is
+    deterministic. Feasibility is enforced up front by :func:`check_krum_feasibility`.
     """
     n = len(client_states)
     selected_count = check_krum_feasibility(n, f, multi=multi, m=m)
 
-    updates = torch.stack([_flatten_update(global_state, s) for s in client_states])
-    distances = torch.cdist(updates, updates, p=2).pow(2)
-    scores = []
-    neighbours = n - f - 2
-    for i in range(n):
-        vals = torch.cat([distances[i, :i], distances[i, i+1:]])
-        scores.append(torch.topk(vals, k=neighbours, largest=False).values.sum())
-
-    chosen = torch.argsort(torch.stack(scores))[:selected_count].tolist()
+    scores = krum_scores(global_state, client_states, f)
+    chosen = torch.argsort(scores, stable=True)[:selected_count].tolist()
     selected = [client_states[i] for i in chosen]
-    return fedavg(selected, [1] * len(selected)), chosen
+    aggregated = fedavg(selected, [1] * len(selected))
+    if return_scores:
+        return aggregated, chosen, [float(value) for value in scores]
+    return aggregated, chosen
