@@ -189,7 +189,7 @@ def paired(df: pd.DataFrame, a_filter: dict, b_filter: dict, metric: str) -> dic
     a, b = pick(a_filter), pick(b_filter)
     seeds = sorted(set(a.index) & set(b.index))
     diffs = (a.loc[seeds] - b.loc[seeds]).to_numpy(dtype=float) * 100.0  # percentage points
-    result = {"n": len(seeds), "seeds": " ".join(map(str, seeds))}
+    result = {"n": len(seeds), "seeds": " ".join(str(int(seed)) for seed in seeds)}
     if len(seeds) < 2:
         return result
     sd = diffs.std(ddof=1)
@@ -440,8 +440,8 @@ def fig_grouped_metric(plt, df, metric, ylabel, name, title, manifest, scale=100
     ax.set_ylabel(ylabel)
     lows = df[metric].dropna().to_numpy(float) * scale
     ax.set_ylim(max(0, np.floor(lows.min() / 5) * 5 - 5), min(100, lows.max() + 4))
-    ax.set_title(title, loc="left")
-    ax.legend(ncol=3, loc="lower left", bbox_to_anchor=(0, 1.08), fontsize=8)
+    ax.set_title(title, loc="left", pad=8)
+    ax.legend(ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.1), fontsize=8)
     _save(fig, name, manifest)
     plt.close(fig)
 
@@ -499,8 +499,8 @@ def fig_impact(plt, impact, name, manifest):
     ax.set_xticks(range(3), [ATTACK_LABEL[a] for a in attacks])
     ax.set_ylabel("Accuracy drop vs clean (pp)")
     ax.set_title("Attack impact: clean − attacked final test accuracy (IID, paired by seed)",
-                 loc="left")
-    ax.legend(ncol=3, loc="lower left", bbox_to_anchor=(0, 1.08), fontsize=8)
+                 loc="left", pad=8)
+    ax.legend(ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.1), fontsize=8)
     _save(fig, name, manifest)
     plt.close(fig)
 
@@ -553,8 +553,10 @@ def fig_selection(plt, per_round, name, manifest):
             share = data.groupby("round").apply(
                 lambda g: g["n_malicious_selected"].sum() / g["n_selected"].sum(),
                 include_groups=False)
+            kept, total = int(data["n_malicious_selected"].sum()), int(data["n_selected"].sum())
             ax.plot(share.index, share.values * 100, linestyle=style, color=COLORS[agg],
-                    marker=MARKERS[agg], markersize=4, label=ATTACK_LABEL[attack])
+                    marker=MARKERS[agg], markersize=4,
+                    label=f"{ATTACK_LABEL[attack]}: {kept}/{total} malicious")
         ax.axhline(20, color=TEXT2, linewidth=0.8, linestyle="-.")
         ax.text(1, 21, "malicious share of clients (20%)", fontsize=6.5, color=TEXT2)
         ax.set_title(f"{AGG_LABEL[agg]}: selections that were malicious", loc="left")
@@ -587,7 +589,7 @@ def fig_influence(plt, finals, per_round, name, manifest):
     ax.set_xticks([0, 1], ["Clean", "Label-flip (1→7)"])
     ax.set_ylabel("True-1 test images predicted 7 (%)")
     ax.set_title("Targeted effect of label flipping", loc="left")
-    ax.legend(fontsize=7)
+    ax.legend(fontsize=7, loc="upper left")
     ax = axes[1]
     sub = per_round[(per_round["experiment"] == "E1-4_iid")
                     & (per_round["attack"].isin(["scale", "sign_flip", "label_flip"]))]
@@ -653,6 +655,7 @@ def main() -> None:
     if finals.empty:
         raise SystemExit("No protocol-v2 runs found")
     completed = finals[finals["status"] == "completed"].copy()
+    completed["seed"] = completed["seed"].astype(int)
     incomplete = finals[finals["status"] != "completed"]
     completed.to_csv(OUT / "runs_final.csv", index=False)
     incomplete.to_csv(OUT / "runs_not_completed.csv", index=False)
