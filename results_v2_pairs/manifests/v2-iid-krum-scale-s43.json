@@ -1,0 +1,152 @@
+{
+  "artifact_validation": {
+    "pair_id": "v2-iid-krum-scale-s43",
+    "runs": {
+      "C1": {
+        "client_update_count": 100,
+        "condition": "C1",
+        "config_file_sha256": "747f26a60aa1546b1456351a0b5c236d007490ec543bd5d8c710665dc66de377",
+        "config_sha256": "1b40ca2707cb7f9b917812b50ce5fd670ad31b5ba2f0fe5243a5007e15d0afbe",
+        "dataset": "mnist",
+        "dataset_manifest_sha256": "57f2b0517acdacf89ab3d34f1acaa00be2e505ed995904773248cf152e8829fc",
+        "dataset_root": "D:\\SecureFLResearch-exp\\data\\raw",
+        "dataset_split_sha256": "374d407d3c8197ec682143462e53e25e94212b885552d9646acc29ecc80ed1da",
+        "diagnostics_sha256": "bfec783af113f836d6f7e4b677c9cb2c6f1093f575197cd352951413916a8a55",
+        "metrics_sha256": "a71729e95434473b779227ef5c6e9c0c6865cf621ee75cb2899c072c89839073",
+        "pair_id": "v2-iid-krum-scale-s43",
+        "rounds": 10,
+        "run_dir": "D:\\SecureFLResearch-exp\\results_v2_pairs\\v2_pair_krum_scale_s43_c1",
+        "run_name": "v2_pair_krum_scale_s43_c1",
+        "seed": 43,
+        "shadow_replay_count": 0,
+        "source_manifest_sha256": "5354e2b4e9dadd82be3f3aecacd75c8e12f3bb568c1f39e452c06967ea0fc3f9",
+        "source_revision_sha256": "6b0ab0da9e2b1e9ac1dd842605b6e6948c49373863220ad4ba18fd202a6d9eba",
+        "source_sha256": "a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f",
+        "status": "completed",
+        "status_sha256": "9d8941a7e36d33bc98e12cfcdeb9a14964bda25137bce2ba2828adc964908137",
+        "summary_sha256": "1dda5e1df89dc33a760489507ee51235c86cf333f15901e5787f73a79873114a"
+      },
+      "C2": {
+        "client_update_count": 100,
+        "condition": "C2",
+        "config_file_sha256": "59247c633bbd5987d7ca6c0f7af8d9fc92f3f1f3bfb173603175ff26ce6e2c5c",
+        "config_sha256": "ede681bad867c2e3cb4de37563cdef66d90f2577ff28f7ff6e5d69f34dae37bd",
+        "dataset": "mnist",
+        "dataset_manifest_sha256": "57f2b0517acdacf89ab3d34f1acaa00be2e505ed995904773248cf152e8829fc",
+        "dataset_root": "D:\\SecureFLResearch-exp\\data\\raw",
+        "dataset_split_sha256": "374d407d3c8197ec682143462e53e25e94212b885552d9646acc29ecc80ed1da",
+        "diagnostics_sha256": "e50be41d491a1ada246e44a488202644924f2258e799d8735bdedc5686f30468",
+        "metrics_sha256": "dca72fc5fe8e39bf937729ce36b2a0bc0d5213f753ee0b483ba1c2408171b1ef",
+        "pair_id": "v2-iid-krum-scale-s43",
+        "rounds": 10,
+        "run_dir": "D:\\SecureFLResearch-exp\\results_v2_pairs\\v2_pair_krum_scale_s43_c2",
+        "run_name": "v2_pair_krum_scale_s43_c2",
+        "seed": 43,
+        "shadow_replay_count": 20,
+        "source_manifest_sha256": "5354e2b4e9dadd82be3f3aecacd75c8e12f3bb568c1f39e452c06967ea0fc3f9",
+        "source_revision_sha256": "6b0ab0da9e2b1e9ac1dd842605b6e6948c49373863220ad4ba18fd202a6d9eba",
+        "source_sha256": "a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f",
+        "status": "completed",
+        "status_sha256": "d76de842162cb5caf254673087f706587c8678f6d5522eb8ab803d7dbddc9db4",
+        "summary_sha256": "149cb70f3f95e533ee3566277beb9c949c1cee090be947a3c45440585c1d4ff5"
+      }
+    },
+    "schema_version": "securefl-c1-c2-artifact-validation/v1",
+    "validation": {
+      "errors": [],
+      "valid": true,
+      "warnings": []
+    }
+  },
+  "configurations": {
+    "C1": {
+      "canonical_config_sha256": "1b40ca2707cb7f9b917812b50ce5fd670ad31b5ba2f0fe5243a5007e15d0afbe",
+      "file_sha256": "bceecd6ec9f8ede5981d1854e28e9f5cbf9177762306ec9797e9d89aeacddd92",
+      "path": "D:\\SecureFLResearch-exp\\configs\\protocol_v2\\pairs\\v2_pair_krum_scale_s43_c1.yaml",
+      "run_name": "v2_pair_krum_scale_s43_c1"
+    },
+    "C2": {
+      "canonical_config_sha256": "ede681bad867c2e3cb4de37563cdef66d90f2577ff28f7ff6e5d69f34dae37bd",
+      "file_sha256": "77827256a54a3e0efc8a1884874bd6d5e57b79d864b1ec2925a6531c9e3a5118",
+      "path": "D:\\SecureFLResearch-exp\\configs\\protocol_v2\\pairs\\v2_pair_krum_scale_s43_c2.yaml",
+      "run_name": "v2_pair_krum_scale_s43_c2"
+    }
+  },
+  "derived_fields": {
+    "designated_malicious_clients": "Derived from client count, attack.malicious_fraction, and run.seed.",
+    "effective_f": "Derived from observed malicious participants when f_assumed is absent; C1/C2 validation requires an explicit f_assumed.",
+    "local_training_streams": "Derived from run.seed, round, and client ID; verified from run diagnostics after execution.",
+    "participant_schedule": "Derived from active client IDs, federation.clients_per_round, run.seed, and round."
+  },
+  "execution": {
+    "C1": {
+      "run_dir": "results_v2_pairs\\v2_pair_krum_scale_s43_c1",
+      "status": "completed"
+    },
+    "C2": {
+      "run_dir": "results_v2_pairs\\v2_pair_krum_scale_s43_c2",
+      "status": "completed"
+    },
+    "errors": [],
+    "status": "completed"
+  },
+  "execution_id": "edb49defb44840f2b612a86ebf68fc7e",
+  "intentionally_different_fields": {
+    "counterfactual.condition": {
+      "C1": "C1",
+      "C2": "C2",
+      "rationale": "C1 and C2 identify different counterfactual conditions by design."
+    },
+    "run.name": {
+      "C1": "v2_pair_krum_scale_s43_c1",
+      "C2": "v2_pair_krum_scale_s43_c2",
+      "rationale": "Each run needs a distinct run identity so outputs and provenance cannot collide."
+    },
+    "run.output_dir": {
+      "C1": "results_v2_pairs",
+      "C2": "results_v2_pairs",
+      "rationale": "Output roots are operational destinations and may differ; resolved run destinations must still be distinct."
+    }
+  },
+  "matching_fields": [
+    "attack.flip_source",
+    "attack.flip_target",
+    "attack.malicious_fraction",
+    "attack.scale_factor",
+    "attack.type",
+    "counterfactual.pair_id",
+    "data.dirichlet_alpha",
+    "data.download",
+    "data.in_memory",
+    "data.min_samples_per_client",
+    "data.name",
+    "data.num_clients",
+    "data.partition",
+    "data.root",
+    "data.validation_seed",
+    "data.validation_size",
+    "federation.aggregator",
+    "federation.clients_per_round",
+    "federation.f_assumed",
+    "federation.m",
+    "model.name",
+    "run.device",
+    "run.rng_scheme",
+    "run.seed",
+    "training.batch_size",
+    "training.learning_rate",
+    "training.local_epochs",
+    "training.momentum",
+    "training.mu",
+    "training.rounds"
+  ],
+  "mismatched_fields": [],
+  "pair_id": "v2-iid-krum-scale-s43",
+  "pair_status": "completed",
+  "schema_version": "securefl-c1-c2-pair-validation/v1",
+  "validation": {
+    "errors": [],
+    "valid": true
+  },
+  "validator_sha256": "0a481cd8ca7e296f24de6b91134dc95b12ae40da3eaff3779b884dca9074a545"
+}

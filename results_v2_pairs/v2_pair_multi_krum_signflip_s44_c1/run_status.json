@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run_name": "v2_pair_multi_krum_signflip_s44_c1",
+  "seed": 44,
+  "counterfactual_condition": "C1",
+  "pair_id": "v2-iid-multi_krum-signflip-s44",
+  "execution_id": "92db91d1251440988134a29ad3673619",
+  "config_file": "config.json",
+  "finished_at_utc": "2026-12-06T15:52:02.123346+00:00"
+}

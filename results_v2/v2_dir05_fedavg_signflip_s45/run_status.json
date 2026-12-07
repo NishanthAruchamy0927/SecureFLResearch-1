@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run_name": "v2_dir05_fedavg_signflip_s45",
+  "seed": 45,
+  "counterfactual_condition": null,
+  "pair_id": null,
+  "execution_id": null,
+  "config_file": "config.json",
+  "finished_at_utc": "2026-12-06T15:59:04.762110+00:00"
+}

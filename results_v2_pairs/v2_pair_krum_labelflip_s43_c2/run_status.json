@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run_name": "v2_pair_krum_labelflip_s43_c2",
+  "seed": 43,
+  "counterfactual_condition": "C2",
+  "pair_id": "v2-iid-krum-labelflip-s43",
+  "execution_id": "915fe4506a8b44bfbac8de44d765a3be",
+  "config_file": "config.json",
+  "finished_at_utc": "2026-12-06T15:39:56.784065+00:00"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run_name": "v2_iid_fedavg_scale_s52",
+  "seed": 52,
+  "counterfactual_condition": null,
+  "pair_id": null,
+  "execution_id": null,
+  "config_file": "config.json",
+  "finished_at_utc": "2026-12-06T16:17:44.264955+00:00"
+}

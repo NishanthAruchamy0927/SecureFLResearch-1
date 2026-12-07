@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run_name": "v2_pair_fedavg_scale_s43_c2",
+  "seed": 43,
+  "counterfactual_condition": "C2",
+  "pair_id": "v2-iid-fedavg-scale-s43",
+  "execution_id": "5148b726ba23484dbe30a5541955b164",
+  "config_file": "config.json",
+  "finished_at_utc": "2026-12-06T15:34:06.762641+00:00"
+}

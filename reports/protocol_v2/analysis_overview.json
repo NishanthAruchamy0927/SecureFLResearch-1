@@ -1,9 +1,12 @@
 {
-  "completed_runs": 65,
-  "not_completed_runs": 3,
+  "completed_runs": 314,
+  "not_completed_runs": 0,
   "runs_by_experiment": {
-    "E1-4_iid": 60,
-    "E6_pairs": 3,
+    "E1-4_iid": 120,
+    "E5_noniid": 60,
+    "E6_pairs": 54,
+    "E7a_fraction": 54,
+    "E7b_m": 24,
     "repro": 2
   },
   "seeds_by_experiment": {
@@ -12,11 +15,34 @@
       44,
       45,
       46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "E5_noniid": [
+      43,
+      44,
+      45,
+      46,
       47
     ],
     "E6_pairs": [
       43,
-      44
+      44,
+      45
+    ],
+    "E7a_fraction": [
+      43,
+      44,
+      45
+    ],
+    "E7b_m": [
+      43,
+      44,
+      45
     ],
     "repro": [
       43,
@@ -36,7 +62,6 @@
     "NVIDIA GeForce RTX 5050 Laptop GPU"
   ],
   "pairs": {
-    "running": 3,
-    "completed": 1
+    "completed": 27
   }
 }

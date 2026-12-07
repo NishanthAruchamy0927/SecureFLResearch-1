@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run_name": "v2_pair_fedavg_signflip_s43_c2",
+  "seed": 43,
+  "counterfactual_condition": "C2",
+  "pair_id": "v2-iid-fedavg-signflip-s43",
+  "execution_id": "7f5a31e9bc6d4f76b584b0837b27b6e6",
+  "config_file": "config.json",
+  "finished_at_utc": "2026-12-06T15:37:02.882719+00:00"
+}

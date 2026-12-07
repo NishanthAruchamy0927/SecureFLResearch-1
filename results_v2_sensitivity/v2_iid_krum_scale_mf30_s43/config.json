@@ -1,0 +1,45 @@
+{
+  "attack": {
+    "flip_source": 1,
+    "flip_target": 7,
+    "malicious_fraction": 0.3,
+    "scale_factor": 10.0,
+    "type": "scale"
+  },
+  "data": {
+    "dirichlet_alpha": 0.5,
+    "download": false,
+    "in_memory": true,
+    "min_samples_per_client": 10,
+    "name": "mnist",
+    "num_clients": 10,
+    "partition": "iid",
+    "root": "data/raw",
+    "validation_seed": 0,
+    "validation_size": 5000
+  },
+  "federation": {
+    "aggregator": "krum",
+    "clients_per_round": 10,
+    "f_assumed": 3,
+    "m": null
+  },
+  "model": {
+    "name": "mnist_cnn"
+  },
+  "run": {
+    "device": "cuda",
+    "name": "v2_iid_krum_scale_mf30_s43",
+    "output_dir": "results_v2_sensitivity",
+    "rng_scheme": "per_client_stream",
+    "seed": 43
+  },
+  "training": {
+    "batch_size": 64,
+    "learning_rate": 0.01,
+    "local_epochs": 1,
+    "momentum": 0.0,
+    "mu": 0.01,
+    "rounds": 10
+  }
+}

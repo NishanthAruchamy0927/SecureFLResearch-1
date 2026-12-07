@@ -1,0 +1,152 @@
+{
+  "artifact_validation": {
+    "pair_id": "v2-iid-fedavg-scale-s45",
+    "runs": {
+      "C1": {
+        "client_update_count": 100,
+        "condition": "C1",
+        "config_file_sha256": "d90295365df9c7535ca6e86978cc84a33c8164dd236d797f417c0cc4e497dffa",
+        "config_sha256": "b13b0a2de7b0ff6fbaf8de8dffdf508ee24bfafcb6ef4f4f3ed997b4a3df5215",
+        "dataset": "mnist",
+        "dataset_manifest_sha256": "57f2b0517acdacf89ab3d34f1acaa00be2e505ed995904773248cf152e8829fc",
+        "dataset_root": "D:\\SecureFLResearch-exp\\data\\raw",
+        "dataset_split_sha256": "f4d20e4644ed78a5e402aaa957b5443bc546ec839f5f849af51d0f6699e58f17",
+        "diagnostics_sha256": "3109e3d8bd1bc535afd778cdf81385aa21346c4426abcfd5d1f46cf7ec9452a6",
+        "metrics_sha256": "c444e7857711937f7c61253848776bf052fd9e346fc8827675a58cab4b7aa002",
+        "pair_id": "v2-iid-fedavg-scale-s45",
+        "rounds": 10,
+        "run_dir": "D:\\SecureFLResearch-exp\\results_v2_pairs\\v2_pair_fedavg_scale_s45_c1",
+        "run_name": "v2_pair_fedavg_scale_s45_c1",
+        "seed": 45,
+        "shadow_replay_count": 0,
+        "source_manifest_sha256": "5354e2b4e9dadd82be3f3aecacd75c8e12f3bb568c1f39e452c06967ea0fc3f9",
+        "source_revision_sha256": "6b0ab0da9e2b1e9ac1dd842605b6e6948c49373863220ad4ba18fd202a6d9eba",
+        "source_sha256": "a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f",
+        "status": "completed",
+        "status_sha256": "dc1d9b04a65736ae6d5a1a917231ec1b780753b45ec10c17e95483b15a571572",
+        "summary_sha256": "9e5d5f6c08783f9a265d0bd42238b3a9cd19a5dfbe294b46921420470c42f630"
+      },
+      "C2": {
+        "client_update_count": 100,
+        "condition": "C2",
+        "config_file_sha256": "75755bdab2bbbbb0c72436ee5455365b41c832dc46d7c1ee1847b0c3e5a6cee6",
+        "config_sha256": "e7b4d6c017ddd512a6e1fa85ce8efa84d5c6c0f71b3c2ee12d545df56324962c",
+        "dataset": "mnist",
+        "dataset_manifest_sha256": "57f2b0517acdacf89ab3d34f1acaa00be2e505ed995904773248cf152e8829fc",
+        "dataset_root": "D:\\SecureFLResearch-exp\\data\\raw",
+        "dataset_split_sha256": "f4d20e4644ed78a5e402aaa957b5443bc546ec839f5f849af51d0f6699e58f17",
+        "diagnostics_sha256": "6604035b6a3053a46a80f0f6b2d9d44a003c8f64cf6cf9195d5b7012140c2a2d",
+        "metrics_sha256": "01f4afabba8e7a1572635f487da81eeb069063d0c093e1eb545a85ff1a951efe",
+        "pair_id": "v2-iid-fedavg-scale-s45",
+        "rounds": 10,
+        "run_dir": "D:\\SecureFLResearch-exp\\results_v2_pairs\\v2_pair_fedavg_scale_s45_c2",
+        "run_name": "v2_pair_fedavg_scale_s45_c2",
+        "seed": 45,
+        "shadow_replay_count": 20,
+        "source_manifest_sha256": "5354e2b4e9dadd82be3f3aecacd75c8e12f3bb568c1f39e452c06967ea0fc3f9",
+        "source_revision_sha256": "6b0ab0da9e2b1e9ac1dd842605b6e6948c49373863220ad4ba18fd202a6d9eba",
+        "source_sha256": "a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f",
+        "status": "completed",
+        "status_sha256": "875d54f632dda6aa8ed5293bbfa2ed485f422890e05035d5099a3fe0b4bf8a2b",
+        "summary_sha256": "aa17f58a3ad66e445f1976bebae3ccccb1016ade4fcaf9f70df5eec35a9fc0f8"
+      }
+    },
+    "schema_version": "securefl-c1-c2-artifact-validation/v1",
+    "validation": {
+      "errors": [],
+      "valid": true,
+      "warnings": []
+    }
+  },
+  "configurations": {
+    "C1": {
+      "canonical_config_sha256": "b13b0a2de7b0ff6fbaf8de8dffdf508ee24bfafcb6ef4f4f3ed997b4a3df5215",
+      "file_sha256": "73bfb3736ddbe71d8ae9e975448a139ec457539fb0a00e02a3339f3c72b46b9e",
+      "path": "D:\\SecureFLResearch-exp\\configs\\protocol_v2\\pairs\\v2_pair_fedavg_scale_s45_c1.yaml",
+      "run_name": "v2_pair_fedavg_scale_s45_c1"
+    },
+    "C2": {
+      "canonical_config_sha256": "e7b4d6c017ddd512a6e1fa85ce8efa84d5c6c0f71b3c2ee12d545df56324962c",
+      "file_sha256": "be59b9db5d0e6bd656461b1cb57a54de5b5d821c30dc7f205f83e3bfcc2bf478",
+      "path": "D:\\SecureFLResearch-exp\\configs\\protocol_v2\\pairs\\v2_pair_fedavg_scale_s45_c2.yaml",
+      "run_name": "v2_pair_fedavg_scale_s45_c2"
+    }
+  },
+  "derived_fields": {
+    "designated_malicious_clients": "Derived from client count, attack.malicious_fraction, and run.seed.",
+    "effective_f": "Derived from observed malicious participants when f_assumed is absent; C1/C2 validation requires an explicit f_assumed.",
+    "local_training_streams": "Derived from run.seed, round, and client ID; verified from run diagnostics after execution.",
+    "participant_schedule": "Derived from active client IDs, federation.clients_per_round, run.seed, and round."
+  },
+  "execution": {
+    "C1": {
+      "run_dir": "results_v2_pairs\\v2_pair_fedavg_scale_s45_c1",
+      "status": "completed"
+    },
+    "C2": {
+      "run_dir": "results_v2_pairs\\v2_pair_fedavg_scale_s45_c2",
+      "status": "completed"
+    },
+    "errors": [],
+    "status": "completed"
+  },
+  "execution_id": "c600c3a7ad124d0a86189140baa00b44",
+  "intentionally_different_fields": {
+    "counterfactual.condition": {
+      "C1": "C1",
+      "C2": "C2",
+      "rationale": "C1 and C2 identify different counterfactual conditions by design."
+    },
+    "run.name": {
+      "C1": "v2_pair_fedavg_scale_s45_c1",
+      "C2": "v2_pair_fedavg_scale_s45_c2",
+      "rationale": "Each run needs a distinct run identity so outputs and provenance cannot collide."
+    },
+    "run.output_dir": {
+      "C1": "results_v2_pairs",
+      "C2": "results_v2_pairs",
+      "rationale": "Output roots are operational destinations and may differ; resolved run destinations must still be distinct."
+    }
+  },
+  "matching_fields": [
+    "attack.flip_source",
+    "attack.flip_target",
+    "attack.malicious_fraction",
+    "attack.scale_factor",
+    "attack.type",
+    "counterfactual.pair_id",
+    "data.dirichlet_alpha",
+    "data.download",
+    "data.in_memory",
+    "data.min_samples_per_client",
+    "data.name",
+    "data.num_clients",
+    "data.partition",
+    "data.root",
+    "data.validation_seed",
+    "data.validation_size",
+    "federation.aggregator",
+    "federation.clients_per_round",
+    "federation.f_assumed",
+    "federation.m",
+    "model.name",
+    "run.device",
+    "run.rng_scheme",
+    "run.seed",
+    "training.batch_size",
+    "training.learning_rate",
+    "training.local_epochs",
+    "training.momentum",
+    "training.mu",
+    "training.rounds"
+  ],
+  "mismatched_fields": [],
+  "pair_id": "v2-iid-fedavg-scale-s45",
+  "pair_status": "completed",
+  "schema_version": "securefl-c1-c2-pair-validation/v1",
+  "validation": {
+    "errors": [],
+    "valid": true
+  },
+  "validator_sha256": "0a481cd8ca7e296f24de6b91134dc95b12ae40da3eaff3779b884dca9074a545"
+}

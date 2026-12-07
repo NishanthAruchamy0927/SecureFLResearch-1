@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run_name": "v2_dir05_fedavg_clean_s44",
+  "seed": 44,
+  "counterfactual_condition": null,
+  "pair_id": null,
+  "execution_id": null,
+  "config_file": "config.json",
+  "finished_at_utc": "2026-12-06T15:53:58.310858+00:00"
+}

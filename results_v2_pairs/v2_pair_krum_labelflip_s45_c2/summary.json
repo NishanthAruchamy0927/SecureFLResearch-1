@@ -1,0 +1,201 @@
+{
+  "run_name": "v2_pair_krum_labelflip_s45_c2",
+  "seed": 45,
+  "dataset": "mnist",
+  "dataset_root": "D:\\SecureFLResearch-exp\\data\\raw",
+  "dataset_manifest_sha256": "57f2b0517acdacf89ab3d34f1acaa00be2e505ed995904773248cf152e8829fc",
+  "dataset_identity": {
+    "acquisition_note": "The local artifact bytes were hashed; the URL used for this local copy was not recorded.",
+    "acquisition_url": null,
+    "artifact_directory": "MNIST",
+    "artifacts": [
+      {
+        "bytes": 7840016,
+        "relative_path": "raw/t10k-images-idx3-ubyte",
+        "sha256": "0fa7898d509279e482958e8ce81c8e77db3f2f8254e26661ceb7762c4d494ce7"
+      },
+      {
+        "bytes": 1648877,
+        "relative_path": "raw/t10k-images-idx3-ubyte.gz",
+        "sha256": "8d422c7b0a1c1c79245a5bcf07fe86e33eeafee792b84584aec276f5a2dbc4e6"
+      },
+      {
+        "bytes": 10008,
+        "relative_path": "raw/t10k-labels-idx1-ubyte",
+        "sha256": "ff7bcfd416de33731a308c3f266cc351222c34898ecbeaf847f06e48f7ec33f2"
+      },
+      {
+        "bytes": 4542,
+        "relative_path": "raw/t10k-labels-idx1-ubyte.gz",
+        "sha256": "f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6"
+      },
+      {
+        "bytes": 47040016,
+        "relative_path": "raw/train-images-idx3-ubyte",
+        "sha256": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db"
+      },
+      {
+        "bytes": 9912422,
+        "relative_path": "raw/train-images-idx3-ubyte.gz",
+        "sha256": "440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609"
+      },
+      {
+        "bytes": 60008,
+        "relative_path": "raw/train-labels-idx1-ubyte",
+        "sha256": "65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5"
+      },
+      {
+        "bytes": 28881,
+        "relative_path": "raw/train-labels-idx1-ubyte.gz",
+        "sha256": "3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c"
+      }
+    ],
+    "dataset": "mnist",
+    "dataset_version": null,
+    "loader": "torchvision.datasets.MNIST",
+    "manifest_type": "SecureFLResearch dataset-byte identity",
+    "official_source_urls": [
+      "https://ossci-datasets.s3.amazonaws.com/mnist/",
+      "http://yann.lecun.com/exdb/mnist/"
+    ],
+    "processing": {
+      "mode": "runtime transform",
+      "processed_artifact_note": "Any local legacy processed-cache files are included in the artifact inventory; no separate hash of transformed in-memory tensors is asserted.",
+      "transform": "torchvision.transforms.Compose(ToTensor, Normalize(mean=(0.1307,), std=(0.3081,)))"
+    },
+    "schema_version": 1,
+    "torchvision_version": "0.29.2",
+    "version_note": "The inspected upstream loader lists IDX resources but no release version."
+  },
+  "dataset_split_sha256": "f4d20e4644ed78a5e402aaa957b5443bc546ec839f5f849af51d0f6699e58f17",
+  "dataset_split": {
+    "schema_version": 1,
+    "algorithm": "securefl.data.partition.iid_partition/v1",
+    "numpy_version": "2.5.4",
+    "mode": "iid",
+    "seed": 45,
+    "num_clients": 10,
+    "training_samples": 55000,
+    "validation_samples": 5000,
+    "dirichlet_alpha": null,
+    "min_samples_per_client": null,
+    "client_sample_counts": {
+      "0": 5500,
+      "1": 5500,
+      "2": 5500,
+      "3": 5500,
+      "4": 5500,
+      "5": 5500,
+      "6": 5500,
+      "7": 5500,
+      "8": 5500,
+      "9": 5500
+    },
+    "assignments_sha256": "f4d20e4644ed78a5e402aaa957b5443bc546ec839f5f849af51d0f6699e58f17",
+    "test_samples": 10000,
+    "validation_holdout": {
+      "algorithm": "securefl.data.splits.holdout_split/v1",
+      "source_samples": 60000,
+      "training_pool_samples": 55000,
+      "validation_samples": 5000,
+      "validation_seed": 0,
+      "validation_indices_sha256": "a39debcbe1df9bc2867cf4a37cb16dfdc0903e42103b650060998300d5d38a09"
+    },
+    "train_test_boundary": {
+      "training_samples": 55000,
+      "validation_samples": 5000,
+      "test_samples": 10000
+    },
+    "source_training_file_samples": 60000,
+    "test_source": "official test file; never partitioned or used for selection"
+  },
+  "partition": "iid",
+  "model": "mnist_cnn",
+  "aggregator": "krum",
+  "malicious_clients": [
+    5,
+    8
+  ],
+  "device": "cuda",
+  "designated_malicious_clients": [
+    5,
+    8
+  ],
+  "removed_client_ids": [],
+  "active_client_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "actual_malicious_fraction": 0.2,
+  "configured_malicious_fraction": 0.2,
+  "designated_malicious_fraction": 0.2,
+  "assumed_byzantine_count": 2,
+  "attack_type": "label_flip",
+  "attack_execution": "applied_to_designated_clients",
+  "counterfactual_condition": "C2",
+  "pair_id": "v2-iid-krum-labelflip-s45",
+  "counterfactual_diagnostics": "counterfactual.jsonl",
+  "shadow_aggregate_hashes": [
+    "9b3346e9a9a8817a000788d3d072206c0c7201e7640d12fdcbb63bdb9a0d4842",
+    "5beaf3004ef70dbef7795ac6cddcbf3bfe8d9ff5d421edda23dc4525d8df8670",
+    "4fff6dd7e0691b312d3696a9e0cc504f6478927ac452be46140c46cff71bb035",
+    "7d734e804dcbd53f0880bb30d0dba8a92a72ee21bdb62219b483f2c75ab0bb5c",
+    "ca005e94f04237f65f0520692c9e24153cf7d6f259c8f209325e5c80fe276668",
+    "e9e29cfef3870a5130e3937f8bdba4b1ab669b5e45c2d8368a60f16adb128d13",
+    "297f87744529da4782450fb4aa9a94ec412e05a0ee8ed5f084056e30b81cf636",
+    "04c564085c036312efc9c0baf53a87a89c9b1852019fead7734c58ea0e27f378",
+    "7c31bce7bbf7c3c866c5e063f05f07523cd10deef3931f80dd053bb892b5ff67",
+    "c482fa5b5996f420a778b3379959a8e530c796f0c07d599073fc0d3926a080da"
+  ],
+  "random_stream_scheme": "sha256(seed:namespace:round:client_id)->64-bit seed; isolated Python/NumPy/Torch RNGs",
+  "execution_id": "76fe2a3c772942a68ef7454d09cdf55d",
+  "multi_krum_m": null,
+  "attack_parameters": {
+    "scale_factor": 10.0,
+    "flip_source": 1,
+    "flip_target": 7
+  },
+  "training": {
+    "local_epochs": 1,
+    "batch_size": 64,
+    "learning_rate": 0.01,
+    "momentum": 0.0,
+    "mu": 0.01
+  },
+  "final_metrics": {
+    "accuracy": 0.9379,
+    "macro_f1": 0.9369990156875352,
+    "test_loss": 0.20934041774272918,
+    "val_accuracy": 0.9284,
+    "val_macro_f1": 0.927539459087669,
+    "val_loss": 0.24254142532348633,
+    "train_loss": 0.23022841560732235,
+    "targeted_flip_rate": 0.0
+  },
+  "round_diagnostics": "round_diagnostics.jsonl",
+  "deterministic_algorithms": true,
+  "cuda_device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "clients_per_round": 10,
+  "num_clients": 10,
+  "rounds": 10,
+  "config_sha256": "6914cef5ef8df4d2533adfda02eabe77cb9eee4b2e368938183f1aac71c0b4d9",
+  "source_sha256": "a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f",
+  "source_manifest_sha256": "5354e2b4e9dadd82be3f3aecacd75c8e12f3bb568c1f39e452c06967ea0fc3f9",
+  "source_revision_sha256": "6b0ab0da9e2b1e9ac1dd842605b6e6948c49373863220ad4ba18fd202a6d9eba",
+  "source_manifest_schema_version": 1,
+  "source_manifest_verified": true,
+  "started_at_utc": "2026-12-06T15:40:45.211435+00:00",
+  "finished_at_utc": "2026-12-06T15:42:21.706659+00:00",
+  "runtime_seconds": 96.484,
+  "python": "3.12.13 (main, Mar 10 2026, 18:15:39) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch_version": "2.11.0+cu128"
+}

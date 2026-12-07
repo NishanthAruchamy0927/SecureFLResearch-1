@@ -439,7 +439,7 @@ def fig_grouped_metric(plt, df, metric, ylabel, name, title, manifest, scale=100
     ax.set_xticks(range(len(attacks)), [ATTACK_LABEL[a] for a in attacks])
     ax.set_ylabel(ylabel)
     lows = df[metric].dropna().to_numpy(float) * scale
-    ax.set_ylim(max(0, np.floor(lows.min() / 5) * 5 - 5), min(100, lows.max() + 4))
+    ax.set_ylim(0, min(100, lows.max() + 4))  # bars encode magnitude: baseline at zero
     ax.set_title(title, loc="left", pad=8)
     ax.legend(ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.1), fontsize=8)
     _save(fig, name, manifest)
@@ -526,8 +526,7 @@ def fig_iid_vs_noniid(plt, finals, name, manifest):
         ax.set_xticks(range(3), [AGG_LABEL[a] for a in AGGREGATORS], fontsize=7)
         ax.set_title(ATTACK_LABEL[attack], loc="left")
     axes[0].set_ylabel("Final test accuracy (%)")
-    vals = sub["accuracy"].to_numpy(float) * 100
-    axes[0].set_ylim(max(0, np.floor(vals.min() / 10) * 10 - 5), 100)
+    axes[0].set_ylim(0, 100)  # bars encode magnitude: baseline at zero
     from matplotlib.patches import Patch
 
     axes[-1].legend(handles=[Patch(color=TEXT2, label="IID (solid)"),

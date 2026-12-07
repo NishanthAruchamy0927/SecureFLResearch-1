@@ -1,4 +1,1 @@
 run,root,experiment,status,partition,aggregator,attack,seed,malicious_fraction,f_assumed,m,condition,pair_id,rounds,accuracy,macro_f1,test_loss,val_accuracy,val_macro_f1,val_loss,train_loss,train_loss_honest,targeted_flip_rate,source_class_recall,malicious_selection_share,rounds_with_malicious_selected,runtime_seconds,config_sha256,source_sha256,source_revision_sha256,dataset_manifest_sha256,dataset_split_sha256,validation_indices_sha256,device,cuda_device,final_global_sha256
-v2_pair_fedavg_labelflip_s44_c2,results_v2_pairs,,running,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-v2_pair_fedavg_labelflip_s45_c1,results_v2_pairs,,running,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-v2_pair_fedavg_scale_s43_c1,results_v2_pairs,,running,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

@@ -1,0 +1,152 @@
+{
+  "artifact_validation": {
+    "pair_id": "v2-iid-multi_krum-labelflip-s43",
+    "runs": {
+      "C1": {
+        "client_update_count": 100,
+        "condition": "C1",
+        "config_file_sha256": "69c608d539a273a6bbbd0e721a204a0f0d55b3ab7d7fccd17ece4316ba696116",
+        "config_sha256": "46767f85eb1c570e00150c0e1a4ca9e23a726343a011e7ccc1eff3b81492d774",
+        "dataset": "mnist",
+        "dataset_manifest_sha256": "57f2b0517acdacf89ab3d34f1acaa00be2e505ed995904773248cf152e8829fc",
+        "dataset_root": "D:\\SecureFLResearch-exp\\data\\raw",
+        "dataset_split_sha256": "374d407d3c8197ec682143462e53e25e94212b885552d9646acc29ecc80ed1da",
+        "diagnostics_sha256": "0dd2c710b0c7309413590a2518c5d48a7356cdc80a1518c38cac6effa253d4d1",
+        "metrics_sha256": "86c26eb951f8b7c8563a5d3c559edba83214e965fc1b9dc058c4c2ac5e9a011a",
+        "pair_id": "v2-iid-multi_krum-labelflip-s43",
+        "rounds": 10,
+        "run_dir": "D:\\SecureFLResearch-exp\\results_v2_pairs\\v2_pair_multi_krum_labelflip_s43_c1",
+        "run_name": "v2_pair_multi_krum_labelflip_s43_c1",
+        "seed": 43,
+        "shadow_replay_count": 0,
+        "source_manifest_sha256": "5354e2b4e9dadd82be3f3aecacd75c8e12f3bb568c1f39e452c06967ea0fc3f9",
+        "source_revision_sha256": "6b0ab0da9e2b1e9ac1dd842605b6e6948c49373863220ad4ba18fd202a6d9eba",
+        "source_sha256": "a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f",
+        "status": "completed",
+        "status_sha256": "119ebe906bd4a5e3f299b9a2bbf8d09a01d0be0ff213fd4536757ad47936ba16",
+        "summary_sha256": "639a365fe0c571f9aa6ef707c59d50404ec2bdef033e96a9d642ed9843c6b566"
+      },
+      "C2": {
+        "client_update_count": 100,
+        "condition": "C2",
+        "config_file_sha256": "4251c7244a754e299038a1837b1f1b59102ccc8a25925fbf9bd9374368516e07",
+        "config_sha256": "d9bd7e6e4ec5eb25c745f4f3b7588302889393671c772d660a328c99c325eda8",
+        "dataset": "mnist",
+        "dataset_manifest_sha256": "57f2b0517acdacf89ab3d34f1acaa00be2e505ed995904773248cf152e8829fc",
+        "dataset_root": "D:\\SecureFLResearch-exp\\data\\raw",
+        "dataset_split_sha256": "374d407d3c8197ec682143462e53e25e94212b885552d9646acc29ecc80ed1da",
+        "diagnostics_sha256": "5bad78d7cc047814543ad18a85b5e7f92c0cf13585e8f5fb32dc13584bad5aec",
+        "metrics_sha256": "7da5393ba6b99714d6381c2a18efc469c566793088ed1486127a5c9167845941",
+        "pair_id": "v2-iid-multi_krum-labelflip-s43",
+        "rounds": 10,
+        "run_dir": "D:\\SecureFLResearch-exp\\results_v2_pairs\\v2_pair_multi_krum_labelflip_s43_c2",
+        "run_name": "v2_pair_multi_krum_labelflip_s43_c2",
+        "seed": 43,
+        "shadow_replay_count": 20,
+        "source_manifest_sha256": "5354e2b4e9dadd82be3f3aecacd75c8e12f3bb568c1f39e452c06967ea0fc3f9",
+        "source_revision_sha256": "6b0ab0da9e2b1e9ac1dd842605b6e6948c49373863220ad4ba18fd202a6d9eba",
+        "source_sha256": "a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f",
+        "status": "completed",
+        "status_sha256": "31ffb3f2fb74db149f054b22859093697ca55a6f47412b4f0a67280a1324398e",
+        "summary_sha256": "d3a65e40a7980baeb7bf75faa4b2816abd753352048508ebe5f56a1c3f96b835"
+      }
+    },
+    "schema_version": "securefl-c1-c2-artifact-validation/v1",
+    "validation": {
+      "errors": [],
+      "valid": true,
+      "warnings": []
+    }
+  },
+  "configurations": {
+    "C1": {
+      "canonical_config_sha256": "46767f85eb1c570e00150c0e1a4ca9e23a726343a011e7ccc1eff3b81492d774",
+      "file_sha256": "a85337f471b62fdc8aff87328520872db8e2b8905872f5e2d73185fb29547f2f",
+      "path": "D:\\SecureFLResearch-exp\\configs\\protocol_v2\\pairs\\v2_pair_multi_krum_labelflip_s43_c1.yaml",
+      "run_name": "v2_pair_multi_krum_labelflip_s43_c1"
+    },
+    "C2": {
+      "canonical_config_sha256": "d9bd7e6e4ec5eb25c745f4f3b7588302889393671c772d660a328c99c325eda8",
+      "file_sha256": "ff078df99cf4c8b545d8af6256ef294f74fa3a2c995b95bd9af451d2dec810b2",
+      "path": "D:\\SecureFLResearch-exp\\configs\\protocol_v2\\pairs\\v2_pair_multi_krum_labelflip_s43_c2.yaml",
+      "run_name": "v2_pair_multi_krum_labelflip_s43_c2"
+    }
+  },
+  "derived_fields": {
+    "designated_malicious_clients": "Derived from client count, attack.malicious_fraction, and run.seed.",
+    "effective_f": "Derived from observed malicious participants when f_assumed is absent; C1/C2 validation requires an explicit f_assumed.",
+    "local_training_streams": "Derived from run.seed, round, and client ID; verified from run diagnostics after execution.",
+    "participant_schedule": "Derived from active client IDs, federation.clients_per_round, run.seed, and round."
+  },
+  "execution": {
+    "C1": {
+      "run_dir": "results_v2_pairs\\v2_pair_multi_krum_labelflip_s43_c1",
+      "status": "completed"
+    },
+    "C2": {
+      "run_dir": "results_v2_pairs\\v2_pair_multi_krum_labelflip_s43_c2",
+      "status": "completed"
+    },
+    "errors": [],
+    "status": "completed"
+  },
+  "execution_id": "06960574d7bd42b585c3f5bd105b9f7f",
+  "intentionally_different_fields": {
+    "counterfactual.condition": {
+      "C1": "C1",
+      "C2": "C2",
+      "rationale": "C1 and C2 identify different counterfactual conditions by design."
+    },
+    "run.name": {
+      "C1": "v2_pair_multi_krum_labelflip_s43_c1",
+      "C2": "v2_pair_multi_krum_labelflip_s43_c2",
+      "rationale": "Each run needs a distinct run identity so outputs and provenance cannot collide."
+    },
+    "run.output_dir": {
+      "C1": "results_v2_pairs",
+      "C2": "results_v2_pairs",
+      "rationale": "Output roots are operational destinations and may differ; resolved run destinations must still be distinct."
+    }
+  },
+  "matching_fields": [
+    "attack.flip_source",
+    "attack.flip_target",
+    "attack.malicious_fraction",
+    "attack.scale_factor",
+    "attack.type",
+    "counterfactual.pair_id",
+    "data.dirichlet_alpha",
+    "data.download",
+    "data.in_memory",
+    "data.min_samples_per_client",
+    "data.name",
+    "data.num_clients",
+    "data.partition",
+    "data.root",
+    "data.validation_seed",
+    "data.validation_size",
+    "federation.aggregator",
+    "federation.clients_per_round",
+    "federation.f_assumed",
+    "federation.m",
+    "model.name",
+    "run.device",
+    "run.rng_scheme",
+    "run.seed",
+    "training.batch_size",
+    "training.learning_rate",
+    "training.local_epochs",
+    "training.momentum",
+    "training.mu",
+    "training.rounds"
+  ],
+  "mismatched_fields": [],
+  "pair_id": "v2-iid-multi_krum-labelflip-s43",
+  "pair_status": "completed",
+  "schema_version": "securefl-c1-c2-pair-validation/v1",
+  "validation": {
+    "errors": [],
+    "valid": true
+  },
+  "validator_sha256": "0a481cd8ca7e296f24de6b91134dc95b12ae40da3eaff3779b884dca9074a545"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run_name": "v2_pair_fedavg_labelflip_s43_c2",
+  "seed": 43,
+  "counterfactual_condition": "C2",
+  "pair_id": "v2-iid-fedavg-labelflip-s43",
+  "execution_id": "b2532ea1461b4305812a08c3f1b0a96d",
+  "config_file": "config.json",
+  "finished_at_utc": "2026-12-06T14:54:57.583440+00:00"
+}

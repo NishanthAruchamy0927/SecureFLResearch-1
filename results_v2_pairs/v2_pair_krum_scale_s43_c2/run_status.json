@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run_name": "v2_pair_krum_scale_s43_c2",
+  "seed": 43,
+  "counterfactual_condition": "C2",
+  "pair_id": "v2-iid-krum-scale-s43",
+  "execution_id": "edb49defb44840f2b612a86ebf68fc7e",
+  "config_file": "config.json",
+  "finished_at_utc": "2026-12-06T15:42:52.702618+00:00"
+}

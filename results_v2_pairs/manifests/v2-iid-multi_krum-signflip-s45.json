@@ -1,0 +1,152 @@
+{
+  "artifact_validation": {
+    "pair_id": "v2-iid-multi_krum-signflip-s45",
+    "runs": {
+      "C1": {
+        "client_update_count": 100,
+        "condition": "C1",
+        "config_file_sha256": "313c7e4d8b5b92c034c50c43107c92d16933fbef9a652cbbc99c944f35ce9658",
+        "config_sha256": "bd2a6aec08eada7ac49cddbb161dc677fe20b1f5ea3579c1571f0d0461c182d1",
+        "dataset": "mnist",
+        "dataset_manifest_sha256": "57f2b0517acdacf89ab3d34f1acaa00be2e505ed995904773248cf152e8829fc",
+        "dataset_root": "D:\\SecureFLResearch-exp\\data\\raw",
+        "dataset_split_sha256": "f4d20e4644ed78a5e402aaa957b5443bc546ec839f5f849af51d0f6699e58f17",
+        "diagnostics_sha256": "58f66bb716a4570df304016cecd8db38bc529b659d7a6aeb57fc6f0b53486504",
+        "metrics_sha256": "b50fb60832c8ad977191f16f06ee93091adbf4af937958e2b14e29e35c1974f9",
+        "pair_id": "v2-iid-multi_krum-signflip-s45",
+        "rounds": 10,
+        "run_dir": "D:\\SecureFLResearch-exp\\results_v2_pairs\\v2_pair_multi_krum_signflip_s45_c1",
+        "run_name": "v2_pair_multi_krum_signflip_s45_c1",
+        "seed": 45,
+        "shadow_replay_count": 0,
+        "source_manifest_sha256": "5354e2b4e9dadd82be3f3aecacd75c8e12f3bb568c1f39e452c06967ea0fc3f9",
+        "source_revision_sha256": "6b0ab0da9e2b1e9ac1dd842605b6e6948c49373863220ad4ba18fd202a6d9eba",
+        "source_sha256": "a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f",
+        "status": "completed",
+        "status_sha256": "12ddfcd77cd0600357e2fe8291143ae419a57af6c11e632f1061da8bf9b8209f",
+        "summary_sha256": "9d294f2dae9f3670af87412dca2962b4491da1c8129821b0215064acb9ebc675"
+      },
+      "C2": {
+        "client_update_count": 100,
+        "condition": "C2",
+        "config_file_sha256": "4587534010417eed323bb9073a2f135d638a4745f74d32d61aa2a765b1d31e35",
+        "config_sha256": "290e997a8a00c724180d51a038cdb9d1cb1aedbfc08b09aac7359441dd2a1736",
+        "dataset": "mnist",
+        "dataset_manifest_sha256": "57f2b0517acdacf89ab3d34f1acaa00be2e505ed995904773248cf152e8829fc",
+        "dataset_root": "D:\\SecureFLResearch-exp\\data\\raw",
+        "dataset_split_sha256": "f4d20e4644ed78a5e402aaa957b5443bc546ec839f5f849af51d0f6699e58f17",
+        "diagnostics_sha256": "b89d44dcdf327e370c295bc9bd5d1c9147c366fb81261665bcc0e4a77497fc76",
+        "metrics_sha256": "79b38f4dca0dc837b092646eda87c8993ac4ad50bfd008d5b0814e2e730fbd60",
+        "pair_id": "v2-iid-multi_krum-signflip-s45",
+        "rounds": 10,
+        "run_dir": "D:\\SecureFLResearch-exp\\results_v2_pairs\\v2_pair_multi_krum_signflip_s45_c2",
+        "run_name": "v2_pair_multi_krum_signflip_s45_c2",
+        "seed": 45,
+        "shadow_replay_count": 20,
+        "source_manifest_sha256": "5354e2b4e9dadd82be3f3aecacd75c8e12f3bb568c1f39e452c06967ea0fc3f9",
+        "source_revision_sha256": "6b0ab0da9e2b1e9ac1dd842605b6e6948c49373863220ad4ba18fd202a6d9eba",
+        "source_sha256": "a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f",
+        "status": "completed",
+        "status_sha256": "11e61da4503795920f52a725972419d318155b866532b3e4dd5a9c294e45f9fa",
+        "summary_sha256": "f9b80cdeccf3133adf90b1c432f60a0464940fc2d7514d5843626a0f043717b7"
+      }
+    },
+    "schema_version": "securefl-c1-c2-artifact-validation/v1",
+    "validation": {
+      "errors": [],
+      "valid": true,
+      "warnings": []
+    }
+  },
+  "configurations": {
+    "C1": {
+      "canonical_config_sha256": "bd2a6aec08eada7ac49cddbb161dc677fe20b1f5ea3579c1571f0d0461c182d1",
+      "file_sha256": "3befd42c4829d7624b299df452609943a9b880d7d8d022a0add6d8630532b888",
+      "path": "D:\\SecureFLResearch-exp\\configs\\protocol_v2\\pairs\\v2_pair_multi_krum_signflip_s45_c1.yaml",
+      "run_name": "v2_pair_multi_krum_signflip_s45_c1"
+    },
+    "C2": {
+      "canonical_config_sha256": "290e997a8a00c724180d51a038cdb9d1cb1aedbfc08b09aac7359441dd2a1736",
+      "file_sha256": "f06940b94627cdd1d82e2547953b9d9719c49d5baf77281abfedaa1738e4adc8",
+      "path": "D:\\SecureFLResearch-exp\\configs\\protocol_v2\\pairs\\v2_pair_multi_krum_signflip_s45_c2.yaml",
+      "run_name": "v2_pair_multi_krum_signflip_s45_c2"
+    }
+  },
+  "derived_fields": {
+    "designated_malicious_clients": "Derived from client count, attack.malicious_fraction, and run.seed.",
+    "effective_f": "Derived from observed malicious participants when f_assumed is absent; C1/C2 validation requires an explicit f_assumed.",
+    "local_training_streams": "Derived from run.seed, round, and client ID; verified from run diagnostics after execution.",
+    "participant_schedule": "Derived from active client IDs, federation.clients_per_round, run.seed, and round."
+  },
+  "execution": {
+    "C1": {
+      "run_dir": "results_v2_pairs\\v2_pair_multi_krum_signflip_s45_c1",
+      "status": "completed"
+    },
+    "C2": {
+      "run_dir": "results_v2_pairs\\v2_pair_multi_krum_signflip_s45_c2",
+      "status": "completed"
+    },
+    "errors": [],
+    "status": "completed"
+  },
+  "execution_id": "f33f239fdf114c45a3d5136ccb324f9e",
+  "intentionally_different_fields": {
+    "counterfactual.condition": {
+      "C1": "C1",
+      "C2": "C2",
+      "rationale": "C1 and C2 identify different counterfactual conditions by design."
+    },
+    "run.name": {
+      "C1": "v2_pair_multi_krum_signflip_s45_c1",
+      "C2": "v2_pair_multi_krum_signflip_s45_c2",
+      "rationale": "Each run needs a distinct run identity so outputs and provenance cannot collide."
+    },
+    "run.output_dir": {
+      "C1": "results_v2_pairs",
+      "C2": "results_v2_pairs",
+      "rationale": "Output roots are operational destinations and may differ; resolved run destinations must still be distinct."
+    }
+  },
+  "matching_fields": [
+    "attack.flip_source",
+    "attack.flip_target",
+    "attack.malicious_fraction",
+    "attack.scale_factor",
+    "attack.type",
+    "counterfactual.pair_id",
+    "data.dirichlet_alpha",
+    "data.download",
+    "data.in_memory",
+    "data.min_samples_per_client",
+    "data.name",
+    "data.num_clients",
+    "data.partition",
+    "data.root",
+    "data.validation_seed",
+    "data.validation_size",
+    "federation.aggregator",
+    "federation.clients_per_round",
+    "federation.f_assumed",
+    "federation.m",
+    "model.name",
+    "run.device",
+    "run.rng_scheme",
+    "run.seed",
+    "training.batch_size",
+    "training.learning_rate",
+    "training.local_epochs",
+    "training.momentum",
+    "training.mu",
+    "training.rounds"
+  ],
+  "mismatched_fields": [],
+  "pair_id": "v2-iid-multi_krum-signflip-s45",
+  "pair_status": "completed",
+  "schema_version": "securefl-c1-c2-pair-validation/v1",
+  "validation": {
+    "errors": [],
+    "valid": true
+  },
+  "validator_sha256": "0a481cd8ca7e296f24de6b91134dc95b12ae40da3eaff3779b884dca9074a545"
+}

@@ -1,66 +1,82 @@
 [
   {
     "figure": "reports/figures/protocol_v2/fig1_accuracy.png",
-    "sha256": "ea86458af25543195012055e915b381615ae60bb10cea9cab5ffa9e0b078836f"
+    "sha256": "1ca9ac225005f88c63f653ea6219b0d81c363dcca7e226081077458f7534dc48"
   },
   {
     "figure": "reports/figures/protocol_v2/fig1_accuracy.pdf",
-    "sha256": "30e394d7b3221f736bcceae257406c4348f8b6ddba57c7334bdd4de159863cc4"
+    "sha256": "22a4c42f0b8d7f767d251218a3ef32de928b66a6b74026a49971d0c072af06ae"
   },
   {
     "figure": "reports/figures/protocol_v2/fig2_macro_f1.png",
-    "sha256": "9c42b8be01b0130fc725a1352bad41577b500194317531e1f932d1443210482f"
+    "sha256": "43a9ad4d848d8ec109fd9323b7807149301aed43c01b81c60ec4a27144354e94"
   },
   {
     "figure": "reports/figures/protocol_v2/fig2_macro_f1.pdf",
-    "sha256": "aef05f1d85c881047ce24baea69aa5bf589274843025f3100bfe19c890a9454f"
+    "sha256": "24f66a239d8381c68c1df9564a95687e0fda00cd46bb0a4a13e46fe02e725704"
   },
   {
     "figure": "reports/figures/protocol_v2/fig3_training_loss.png",
-    "sha256": "3db6586c60a9e0038f72df03a96eeeaf09d7c20f791daff3642e228e66e37092"
+    "sha256": "112ac437928982dbfa72ee8e03ff57f148a6d5903146d10ca08f10384cc63e4e"
   },
   {
     "figure": "reports/figures/protocol_v2/fig3_training_loss.pdf",
-    "sha256": "46e3a6d40e250275c15115409aa0ec55b07ae9ac5c35a98f3b6507bc68cd02c3"
+    "sha256": "c8378156fb2777c30517e9659b26818779e8d4ddccdf7d1539c9fbc11b0288fd"
   },
   {
     "figure": "reports/figures/protocol_v2/fig4_attack_impact.png",
-    "sha256": "338faac169d0d628c549da3dd84c64e354e912208ecc21bf1902b1143b2afc55"
+    "sha256": "d661ecdd5365b213850e8315703db63b981bd12062c5458e1307959d346c8fac"
   },
   {
     "figure": "reports/figures/protocol_v2/fig4_attack_impact.pdf",
-    "sha256": "3dbec175ae59701964e0409db27a06dd03c68441250220ee81d4bc3fca9084b2"
+    "sha256": "85e5b84af23c95fd6a1abd4a8e1fc3505c3f26f0609e4af24fba1b3a18590056"
   },
   {
     "figure": "reports/figures/protocol_v2/fig6_accuracy_curves.png",
-    "sha256": "95c58db2e4d6022f46cfb5d4eb7b2b55d7de7be06c03baf48479da12da27e491"
+    "sha256": "0b576fbc461dd6e27117753143d02e03d8bd29a79d6856ae217a90820ee98021"
   },
   {
     "figure": "reports/figures/protocol_v2/fig6_accuracy_curves.pdf",
-    "sha256": "df59e02021ed09a95aa5b80bc0182e8acb2081368f0d00b6e4aedb8d1c00549f"
+    "sha256": "527ba8e9cffc689f1517acc0e1712c6d4fb939831847984742462a519ba964bc"
   },
   {
     "figure": "reports/figures/protocol_v2/fig6b_validation_loss.png",
-    "sha256": "350d09d047a58bf06443dd532c52598c61d93570077156c74fb4b75c4a20c4f3"
+    "sha256": "f1360a13a191c54134af33deee9fdbe46de69436c1d4b9883fa1c90d8e4d30e4"
   },
   {
     "figure": "reports/figures/protocol_v2/fig6b_validation_loss.pdf",
-    "sha256": "36e16ec7c2bcc4495069d6527c59439fd91e12c014ec7af9e819a853379b55e9"
+    "sha256": "ff687918a0be6dbd4744557859b7cbcdec7d2349d7baa6b78cab17b987f633b7"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig5_iid_vs_noniid.png",
+    "sha256": "6f9ff5b4b6c47b49be2f3cce4485245407278a7721ba96932570de995dd7cd41"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig5_iid_vs_noniid.pdf",
+    "sha256": "f4bd1a397b392772cd0261db58beb6527a23f3472279cf3b7fbd6c67a0fd3189"
   },
   {
     "figure": "reports/figures/protocol_v2/fig7_client_selection.png",
-    "sha256": "43e3163ce7d480a96a1f2106f11e3aa055091243794e461b4009ed6304ff56a3"
+    "sha256": "a29b04d01b539f4f04a2e15ab1f7abf74cba8a5db1f5c2ed052b1a84d35edb0d"
   },
   {
     "figure": "reports/figures/protocol_v2/fig7_client_selection.pdf",
-    "sha256": "a2691773de7155d127b87d3bfffc4bb5a4f1245a97a4587d2dbde126c4d245f9"
+    "sha256": "d4b929c4b4e9d0d9391d6c0599f321cd565a914dc557b9dcfc2f3d54278f7354"
   },
   {
     "figure": "reports/figures/protocol_v2/fig8_malicious_influence.png",
-    "sha256": "b04067bcc1b15d96c5865652e6c095e290f6838fd6cbd325e6cb10b76be66a85"
+    "sha256": "052042e84caf873d2690c0159e207a5b09fc037e8cbc9fb9230a58b839a882df"
   },
   {
     "figure": "reports/figures/protocol_v2/fig8_malicious_influence.pdf",
-    "sha256": "65d40d830bd60d1927eb5e4add5892a4d6e4ac6d83a1bee4abf6dfee40dd2bce"
+    "sha256": "52392774f9bbb7fe82ea134eab41ab9f6f739453468f3b19db18530f4eb26b63"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig9_sensitivity_fraction.png",
+    "sha256": "ef586ff37197e7fcb42bf4ea39dd1027f4c8bff226bfa66f41be895e8d751892"
+  },
+  {
+    "figure": "reports/figures/protocol_v2/fig9_sensitivity_fraction.pdf",
+    "sha256": "989e1c15b015537eaced809d8d225103cd47fb9c255f29d37bb87ed27f1f3fe5"
   }
 ]

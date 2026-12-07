@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "run_name": "v2_iid_multi_krum_m2_scale_s44",
+  "seed": 44,
+  "counterfactual_condition": null,
+  "pair_id": null,
+  "execution_id": null,
+  "config_file": "config.json",
+  "finished_at_utc": "2026-12-06T16:53:29.348489+00:00"
+}
