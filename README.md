@@ -75,6 +75,7 @@ Finished results are never overwritten. See `REPRODUCIBILITY_GUIDE.md`.
 python -m uvicorn securefl.api:app --host 127.0.0.1 --port 8000      # terminal 1
 cd frontend; npm ci; npm run dev -- --host 127.0.0.1                 # terminal 2 → http://127.0.0.1:5173
 ```
+Copy `.env.example` to `.env` when a non-default frontend origin or API configuration is required. The example contains placeholders and no credentials.
 The dashboard has nine pages:
 
 | Page | Contents |

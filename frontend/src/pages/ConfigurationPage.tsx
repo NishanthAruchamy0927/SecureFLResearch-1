@@ -11,6 +11,9 @@ type CustomForm = {
   dirichlet_alpha: number
   seed: number
   rounds: number
+  local_epochs: number
+  batch_size: number
+  learning_rate: number
   num_clients: number
   malicious_fraction: number
   f_assumed: number
@@ -23,7 +26,7 @@ type CustomForm = {
 
 const DEFAULT_FORM: CustomForm = {
   aggregator: 'krum', attack: 'scale', partition: 'iid', dirichlet_alpha: 0.5, seed: 43, rounds: 3,
-  num_clients: 10, malicious_fraction: 0.2, f_assumed: 2, m: '', scale_factor: 10, flip_source: 1,
+  local_epochs: 1, batch_size: 64, learning_rate: 0.01, num_clients: 10, malicious_fraction: 0.2, f_assumed: 2, m: '', scale_factor: 10, flip_source: 1,
   flip_target: 7, device: 'auto',
 }
 
@@ -60,6 +63,14 @@ export function ConfigurationPage({ configs, algorithms, onLaunched }: {
   const attackers = form.attack === 'none' ? 0 : Math.floor(form.malicious_fraction * n)
   const krumFeasible = n > 2 * form.f_assumed + 2
   const localIssues = [
+    !Number.isInteger(form.num_clients) || form.num_clients < 4 || form.num_clients > 30 ? 'Clients must be an integer from 4 to 30.' : '',
+    !Number.isInteger(form.seed) || form.seed < 0 ? 'Seed must be a non-negative integer.' : '',
+    !Number.isInteger(form.rounds) || form.rounds < 1 || form.rounds > 30 ? 'Rounds must be an integer from 1 to 30.' : '',
+    !Number.isInteger(form.local_epochs) || form.local_epochs < 1 || form.local_epochs > 5 ? 'Local epochs must be an integer from 1 to 5.' : '',
+    !Number.isInteger(form.batch_size) || form.batch_size < 8 || form.batch_size > 1024 ? 'Batch size must be an integer from 8 to 1024.' : '',
+    !Number.isFinite(form.learning_rate) || form.learning_rate <= 0 || form.learning_rate > 1 ? 'Learning rate must be greater than 0 and at most 1.' : '',
+    !Number.isInteger(form.f_assumed) || form.f_assumed < 0 || form.f_assumed > 14 ? 'f assumed must be an integer from 0 to 14.' : '',
+    !Number.isFinite(form.malicious_fraction) || form.malicious_fraction < 0 || form.malicious_fraction >= 0.5 ? 'Malicious fraction must be from 0 to less than 0.5.' : '',
     form.aggregator !== 'fedavg' && !krumFeasible ? `Krum needs n > 2f + 2 (here ${n} ≤ ${2 * form.f_assumed + 2}).` : '',
     form.aggregator === 'multi_krum' && form.m !== '' && (Number(form.m) < 1 || Number(form.m) > maxM) ? `Multi-Krum m must be between 1 and n − f − 2 = ${maxM}.` : '',
     form.attack !== 'none' && attackers < 1 ? 'The malicious fraction selects no client.' : '',
@@ -101,6 +112,9 @@ export function ConfigurationPage({ configs, algorithms, onLaunched }: {
             <NumberField label="Dirichlet α" value={form.dirichlet_alpha} step={0.1} min={0.01} disabled={form.partition !== 'dirichlet'} onChange={value => update('dirichlet_alpha', value)} />
             <NumberField label="Seed" value={form.seed} min={0} onChange={value => update('seed', value)} />
             <NumberField label="Rounds (≤ 30)" value={form.rounds} min={1} max={30} onChange={value => update('rounds', value)} />
+            <NumberField label="Local epochs" value={form.local_epochs} min={1} max={5} onChange={value => update('local_epochs', value)} />
+            <NumberField label="Batch size" value={form.batch_size} min={8} max={1024} onChange={value => update('batch_size', value)} />
+            <NumberField label="Learning rate" value={form.learning_rate} step={0.001} min={0.0001} max={1} onChange={value => update('learning_rate', value)} />
             <NumberField label="Clients" value={form.num_clients} min={4} max={30} onChange={value => update('num_clients', value)} />
             <NumberField label="Malicious fraction" value={form.malicious_fraction} step={0.05} min={0} max={0.45} disabled={form.attack === 'none'} onChange={value => update('malicious_fraction', value)} />
             <NumberField label="f assumed" value={form.f_assumed} min={0} onChange={value => update('f_assumed', value)} />

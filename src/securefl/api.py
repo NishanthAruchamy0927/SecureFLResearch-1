@@ -5,6 +5,7 @@ import importlib.metadata
 import io
 import json
 import math
+import os
 import platform
 import re
 import subprocess
@@ -62,9 +63,17 @@ REPORT_FILES = {
 }
 
 app = FastAPI(title="SecureFLResearch API", version="0.2.0")
+cors_origins = [
+    origin.strip()
+    for origin in os.getenv(
+        "SECUREFL_CORS_ORIGINS",
+        "http://localhost:5173,http://127.0.0.1:5173",
+    ).split(",")
+    if origin.strip()
+]
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_origins=cors_origins,
     allow_methods=["*"],
     allow_headers=["*"],
 )
@@ -585,7 +594,12 @@ def system_info() -> dict[str, Any]:
 def export_csv() -> StreamingResponse:
     buffer = io.StringIO()
     rows = _experiment_summaries()
-    writer = csv.DictWriter(buffer, fieldnames=list(rows[0].keys()) if rows else ["name"])
+    fieldnames = list(dict.fromkeys(
+        key
+        for row in rows
+        for key in row.keys()
+    )) if rows else ["name"]
+    writer = csv.DictWriter(buffer, fieldnames=fieldnames, extrasaction="ignore")
     writer.writeheader()
     for row in rows:
         writer.writerow({key: json.dumps(value) if isinstance(value, (dict, list)) else value

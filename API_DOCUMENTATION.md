@@ -1,11 +1,18 @@
 # SecureFL Research API
 
-A local FastAPI service that serves experiment results, analysis outputs and provenance checks to the dashboard. It can also launch new simulation runs. It is meant for a single researcher's machine: there is no authentication, and CORS only allows the Vite dev server.
+A local FastAPI service that serves experiment results, analysis outputs and provenance checks to the dashboard. It can also launch new simulation runs. It is meant for a trusted research workstation: there is no authentication. CORS allows the Vite dev origins by default and can be overridden with `SECUREFL_CORS_ORIGINS`.
 
 - **Source:** `src/securefl/api.py`
 - **Start:** `uvicorn securefl.api:app --port 8000`. Run it from the repository root with the project virtual environment active.
 - **Interactive schema:** `http://127.0.0.1:8000/docs` (Swagger UI) and `/openapi.json`.
 - **Tests:** `tests/test_api.py` (baseline endpoints) and `tests/test_api_v2.py` (endpoints added in this release).
+
+Set allowed frontend origins as a comma-separated environment variable before starting Uvicorn:
+
+```powershell
+$env:SECUREFL_CORS_ORIGINS="http://localhost:5173,http://127.0.0.1:5173"
+python -m uvicorn securefl.api:app --host 127.0.0.1 --port 8000
+```
 
 All paths start with `/api`. Responses are JSON unless marked otherwise. Errors use FastAPI's `{"detail": "..."}` body with these status codes:
 
