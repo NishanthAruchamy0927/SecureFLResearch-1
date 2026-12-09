@@ -1,0 +1,82 @@
+{
+  "generated_by": "scripts/verify_final_results.py",
+  "runs_checked": 314,
+  "all_passed": true,
+  "checks": {
+    "V1": {
+      "passed": true,
+      "detail": "314 run directories in results_v2, results_v2_pairs, results_v2_sensitivity, results_v2_repro; 314 completed",
+      "failures": []
+    },
+    "V2": {
+      "passed": true,
+      "detail": "source revisions=1, dataset manifests=1, validation holdouts=1, source gate verified in every run=True",
+      "failures": []
+    },
+    "V3": {
+      "passed": true,
+      "detail": "8 MNIST files hashed from disk; 8 artefacts in run records",
+      "failures": []
+    },
+    "V4": {
+      "passed": true,
+      "detail": "55,000 train / 5,000 validation / 10,000 test in every run; client shards sum to 55,000",
+      "failures": []
+    },
+    "V5": {
+      "passed": true,
+      "detail": "config_sha256 recomputed from config.json for 314 runs",
+      "failures": []
+    },
+    "V6": {
+      "passed": true,
+      "detail": "314 protocol-v2 YAML files match the frozen manifest",
+      "failures": []
+    },
+    "V7": {
+      "passed": true,
+      "detail": "attack activation verified per round: label_flip=88 runs, scale=88 runs, sign_flip=87 runs",
+      "failures": []
+    },
+    "V8": {
+      "passed": true,
+      "detail": "2170 Krum/Multi-Krum rounds: selection = argmin recorded scores by client ID",
+      "failures": []
+    },
+    "V9": {
+      "passed": true,
+      "detail": "970 FedAvg rounds weighted by client sample counts",
+      "failures": []
+    },
+    "V10": {
+      "passed": true,
+      "detail": "round-to-round global model hash chain intact; round count = configured rounds",
+      "failures": []
+    },
+    "V11": {
+      "passed": true,
+      "detail": "all recorded accuracies, losses and update norms are finite",
+      "failures": []
+    },
+    "V12": {
+      "passed": true,
+      "detail": "12 E1\u2013E4 cells \u00d7 10 seeds recomputed from summary.json",
+      "failures": []
+    },
+    "V13": {
+      "passed": true,
+      "detail": "12 confirmatory contrasts: mean differences, exact p and Holm p recomputed",
+      "failures": []
+    },
+    "V14": {
+      "passed": true,
+      "detail": "selection counts recomputed for 16 cells; IID malicious selections = 0",
+      "failures": []
+    },
+    "V15": {
+      "passed": true,
+      "detail": "27 C1/C2 pair manifests re-validated against their artefacts (reconcile-pair)",
+      "failures": []
+    }
+  }
+}

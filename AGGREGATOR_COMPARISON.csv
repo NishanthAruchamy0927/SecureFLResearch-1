@@ -1,0 +1,13 @@
+experiment,attack,contrast,n_seeds,mean_diff_pp,sd_diff_pp,cohens_dz,seeds_positive,p_exact_signflip,p_holm,significant_holm_0_05
+E1-4_iid,scale,Krum − FedAvg,10,63.903,11.3872,5.612,10,0.001953,0.023438,True
+E1-4_iid,scale,Multi-Krum − FedAvg,10,64.594,11.4674,5.633,10,0.001953,0.023438,True
+E1-4_iid,scale,Multi-Krum − Krum,10,0.691,0.419,1.649,10,0.001953,0.023438,True
+E1-4_iid,sign_flip,Krum − FedAvg,10,0.924,0.4345,2.127,9,0.003906,0.023438,True
+E1-4_iid,sign_flip,Multi-Krum − FedAvg,10,1.615,0.1986,8.131,10,0.001953,0.023438,True
+E1-4_iid,sign_flip,Multi-Krum − Krum,10,0.691,0.419,1.649,10,0.001953,0.023438,True
+E1-4_iid,label_flip,Krum − FedAvg,10,-0.64,0.4583,-1.397,0,0.001953,0.023438,True
+E1-4_iid,label_flip,Multi-Krum − FedAvg,10,0.051,0.1384,0.368,7,0.269531,0.269531,False
+E1-4_iid,label_flip,Multi-Krum − Krum,10,0.691,0.419,1.649,10,0.001953,0.023438,True
+E1-4_iid,none,Krum − FedAvg,10,-0.904,0.4372,-2.067,0,0.001953,0.023438,True
+E1-4_iid,none,Multi-Krum − FedAvg,10,-0.105,0.1048,-1.002,2,0.017578,0.035156,True
+E1-4_iid,none,Multi-Krum − Krum,10,0.799,0.4147,1.927,10,0.001953,0.023438,True
