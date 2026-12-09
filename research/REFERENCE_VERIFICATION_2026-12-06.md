@@ -22,3 +22,7 @@ Each reference cited in `FINAL_RESEARCH_PAPER.md` was checked against the publis
 | holm1979 | Holm. A Simple Sequentially Rejective Multiple Test Procedure. Scandinavian Journal of Statistics 6(2):65–70, 1979 (JSTOR 4615733) | Wikipedia reference list only (JSTOR blocked automated access; Crossref has no record) | **Partly verified**: one secondary source | new |
 
 Pages that were tried and did not load: ieeexplore.ieee.org/document/726791 (empty response), jstor.org/stable/4615733 (bot-check challenge page).
+
+## Correction (2026-12-09)
+
+`yin2018`: the author list above reads "Yin, Chen, Kannan, Bartlett". The third author is **Kannan Ramchandran**, so the correct list is D. Yin, Y. Chen, K. Ramchandran and P. Bartlett. `FINAL_RESEARCH_PAPER.md` uses the corrected form. The row above is left unchanged as the record of what was originally written (audit finding R-9).
