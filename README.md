@@ -7,13 +7,23 @@ A reproducible simulation study of **Byzantine-robust aggregation in federated l
 | Document | Purpose |
 |---|---|
 | [`EXPERIMENTAL_PROTOCOL.md`](EXPERIMENTAL_PROTOCOL.md) | Protocol v2.0: hypotheses, design, metrics and statistics, all fixed before any run |
+| [`FINAL_RESEARCH_PAPER.md`](FINAL_RESEARCH_PAPER.md) | The paper (DOCX/PDF builds: `python scripts/build_paper.py`, output in `paper/`) |
+| [`RESEARCH_FINDINGS.md`](RESEARCH_FINDINGS.md) | What the study found, finding by finding, with the evidence for each |
 | [`RESULTS_ANALYSIS.md`](RESULTS_ANALYSIS.md) | Results of the protocol-v2 campaign, with tables, figures and tests |
-| [`FINAL_RESEARCH_PAPER.md`](FINAL_RESEARCH_PAPER.md) | The paper |
-| [`PROJECT_COMPLETION_AUDIT.md`](PROJECT_COMPLETION_AUDIT.md) | What was wrong in the published baseline and how each problem was handled |
-| [`REPRODUCIBILITY_GUIDE.md`](REPRODUCIBILITY_GUIDE.md) | How to verify or reproduce every number |
+| [`FINAL_STATISTICAL_ANALYSIS.md`](FINAL_STATISTICAL_ANALYSIS.md) | Confirmatory tests, effect sizes, the identical-selection investigation and the m = 6 pilot |
+| [`METHODOLOGY.md`](METHODOLOGY.md) | Algorithms, attacks, data, metrics and statistics as implemented |
+| [`SYSTEM_ARCHITECTURE.md`](SYSTEM_ARCHITECTURE.md) | Code structure, data flow, provenance gate, API and dashboard |
+| [`LIMITATIONS.md`](LIMITATIONS.md) | Scope limits and known open items |
+| [`PROJECT_COMPLETION_AUDIT.md`](PROJECT_COMPLETION_AUDIT.md) | What was wrong in the published baseline and how each problem was handled (§8: release audit) |
+| [`FINAL_VERIFICATION_REPORT.md`](FINAL_VERIFICATION_REPORT.md) | Tests, builds and checks run for this release, with exact commands and counts |
+| [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) / [`REPRODUCIBILITY_GUIDE.md`](REPRODUCIBILITY_GUIDE.md) | How to verify or reproduce every number |
+| [`INSTALLATION.md`](INSTALLATION.md) | Environment set-up |
 | [`API_DOCUMENTATION.md`](API_DOCUMENTATION.md) | Backend endpoints |
-| [`FINAL_TEST_REPORT.md`](FINAL_TEST_REPORT.md) | Test results for this release |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Rules for changes that keep the evidence valid |
+| [`PROJECT_EXECUTION_LOG.md`](PROJECT_EXECUTION_LOG.md) | Task-by-task log of the release work |
 | [`CHANGELOG.md`](CHANGELOG.md) | Changes since the baseline |
+
+Release tables, written from the raw run records by `scripts/verify_final_results.py`: `FINAL_RESULTS.csv`, `AGGREGATOR_COMPARISON.csv`, `ATTACK_ANALYSIS.csv`, `CLIENT_SELECTION_ANALYSIS.csv`.
 
 ---
 
@@ -32,6 +42,24 @@ A reproducible simulation study of **Byzantine-robust aggregation in federated l
 There are 314 frozen configurations in `configs/protocol_v2/`, each listed with its SHA-256 hash. Results are in `results_v2/`, `results_v2_pairs/`, `results_v2_sensitivity/` and `results_v2_repro/`.
 
 The runs in `results/` are the **historical** baseline experiments. They used 3 rounds and set f from the true number of attackers, so they are kept as evidence only and no claim rests on them. See `PROJECT_COMPLETION_AUDIT.md`, C-3.
+
+## Main results (IID, 10 paired seeds, final test accuracy)
+
+| Attack | FedAvg | Krum | Multi-Krum (m = 6) |
+|---|---|---|---|
+| None | 94.58 ± 0.26 | 93.68 ± 0.51 | 94.48 ± 0.28 |
+| Scaling ×10 | 29.91 ± 11.47 | 93.82 ± 0.37 | 94.51 ± 0.29 |
+| Sign flip | 92.89 ± 0.34 | 93.82 ± 0.37 | 94.51 ± 0.29 |
+| Label flip 1→7 | 94.46 ± 0.32 | 93.82 ± 0.37 | 94.51 ± 0.29 |
+
+Mean ± SD in %, 2 of 10 clients malicious. Per-run values: `FINAL_RESULTS.csv`; CIs and tests: `AGGREGATOR_COMPARISON.csv`.
+
+- H1, H2 and H3 are supported; 11 of 12 Holm-corrected confirmatory contrasts are significant.
+- Under IID data Krum and Multi-Krum selected **0 of 2,100** malicious slots. That is why their attacked runs are identical across attacks (see `FINAL_STATISTICAL_ANALYSIS.md` §6).
+- Under non-IID data (exploratory, n = 5) Krum loses 17.3 pp without attack; Multi-Krum admits label-flipped updates in 47 of 300 slots.
+- An independent re-derivation of every number from raw records passes 15/15 checks (`reports/FINAL_INDEPENDENT_VERIFICATION.json`).
+
+See `RESEARCH_FINDINGS.md` for the evidence behind each statement.
 
 ---
 
@@ -76,21 +104,24 @@ python -m uvicorn securefl.api:app --host 127.0.0.1 --port 8000      # terminal 
 cd frontend; npm ci; npm run dev -- --host 127.0.0.1                 # terminal 2 → http://127.0.0.1:5173
 ```
 Copy `.env.example` to `.env` when a non-default frontend origin or API configuration is required. The example contains placeholders and no credentials.
-The dashboard has nine pages:
+The dashboard has twelve pages:
 
 | Page | Contents |
 |---|---|
-| Overview | Headline results |
-| Architecture | Simulation pipeline and threat model |
-| Configuration | Parameterised run builder |
-| Simulation | Live log, plus round-by-round replay of client selection and update norms |
-| Attacks | Attacked run compared with the matching clean run |
-| Comparison | Statistical tables and small multiples |
-| Results | Run explorer, file downloads, figure gallery |
-| Provenance | Manifest and dataset checks, campaign log, reproducibility checks |
-| Documentation | The project documents |
+| Research overview | Headline results and evidence labels |
+| Research objectives | Hypotheses H1–H3 with verdicts recomputed from the confirmatory tests |
+| System architecture | Simulation pipeline and threat model |
+| Experiment configuration | Parameterised run builder |
+| Federated simulation | Live log, plus round-by-round replay of client selection and update norms |
+| Attack simulation | Attacked run compared with the matching clean run |
+| Aggregation comparison | Statistical tables and small multiples |
+| Client analysis | Per-client selection matrix, Krum scores and update norms for any run |
+| Performance dashboard | Accuracy heat table over all cells, best and worst cells, runtime, reproducibility checks |
+| Results & statistics | Run explorer, file downloads, figure gallery |
+| Provenance & reproducibility | Manifest and dataset checks, campaign log, reproducibility checks |
+| Research documentation | The project documents |
 
-Every value on these pages comes from the API, which reads the saved results. Screenshots are in `reports/ui_screenshots/` (`bash scripts/capture_ui_screenshots.sh` regenerates them).
+Every value on these pages comes from the API, which reads the saved results. Screenshots of all twelve pages (dark theme) are in `reports/ui_screenshots/01_overview_dark.png` … `12_documentation_dark.png`; `bash scripts/capture_ui_screenshots.sh reports/ui_screenshots dark` regenerates them.
 
 ---
 
@@ -113,10 +144,16 @@ scripts/
   run_protocol_v2.py      Campaign generator and runner (resumable)
   analyze_protocol_v2.py  Statistics, tables and figures
   create_source_manifest.py
+  verify_final_results.py Independent re-derivation of every reported number (V1–V15)
+  run_pilot_mk_m6.py      Multi-Krum m = 6 pilot runner (manifest-checked)
+  analyze_pilot_mk_m6.py  Pilot result table
+  build_paper.py          Paper Markdown → DOCX/PDF
   capture_ui_screenshots.sh
 frontend/                 React 19 + Vite dashboard
 results/                  Historical baseline runs (kept unchanged)
 results_v2*/              Protocol-v2 runs
+results_pilot_mk_m6/      Multi-Krum m = 6 pilot runs (8)
+paper/                    Built paper (DOCX, PDF)
 reports/                  Analysis outputs, figures, audits and earlier reports
 research/                 Literature review, references, protocol v1.1 (superseded)
 tests/                    pytest suite
@@ -132,7 +169,16 @@ tests/                    pytest suite
 
 ## Limitations
 
-The study uses one dataset, one small model, 10 clients and 10 rounds. Attackers are not adaptive and do not collude beyond using the same attack. Results may not carry over to larger models, cross-device settings or adaptive attacks. See `FINAL_RESEARCH_PAPER.md`, Limitations.
+The study uses one dataset, one small model, 10 clients and 10 rounds. Attackers are not adaptive and do not collude beyond using the same attack. Results may not carry over to larger models, cross-device settings or adaptive attacks. See `LIMITATIONS.md` and `FINAL_RESEARCH_PAPER.md`, Limitations.
+
+## Citation
+
+If you use this code or its results, cite the repository and the release:
+
+```text
+SecureFLResearch: a reproducible study of Byzantine-robust aggregation in federated learning.
+Release 1.0, 2026-12-09. See FINAL_RESEARCH_PAPER.md for the paper and its references.
+```
 
 ## License
 

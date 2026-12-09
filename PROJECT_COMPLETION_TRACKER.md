@@ -1,5 +1,7 @@
 # SecureFLResearch Project Completion Tracker
 
+> **Superseded (2026-12-09).** This tracker records the state on 2026-12-05, before the protocol v2 campaign was executed. Its completion figure and its "no full MNIST experiment" statement are out of date. The current status is in `PROJECT_COMPLETION_AUDIT.md` §8 and `FINAL_VERIFICATION_REPORT.md`. The original text below is kept unchanged as a historical record.
+
 **Audit date:** 2026-12-05  
 **Working copy:** `D:\SecureFLResearch_v2`  
 **Preserved original:** `D:\SecureFLResearch_recovered_20261128` (not modified)  

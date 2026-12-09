@@ -2,6 +2,35 @@
 
 All notable changes since the published baseline. Dates are in UTC. The branch is `completion/research-release`.
 
+## [1.0.0] — 2026-12-09 — release audit and completion (not yet pushed)
+
+### Fixed
+- **C1/C2 pair reconcile depended on the working directory.** The dataset-root check in `counterfactual_pair._validate_run_artifacts` resolved a relative configured root against the current directory, so pairs produced in the frozen worktree reported `completed_but_artifacts_changed`. `dataset_root_matches` now compares a relative root against the tail of the recorded absolute root. All 27 pair manifests reconcile. (audit R-1)
+- **Multi-Krum m = 6 pilot manifest hashes were CRLF bytes** and failed against the LF checkout. The pilot runner accepts the raw, CRLF or LF encoding of each config and records which one matched; the YAML content is unchanged. (R-2)
+- **Dangling document references.** `FINAL_TEST_REPORT.md` never existed; references now point to `FINAL_VERIFICATION_REPORT.md`. The API document registry was updated to match. (R-4, R-5)
+- **Citation:** Yin et al. (ICML 2018) third author is K. Ramchandran, not "Kannan". Correction note appended to `research/REFERENCE_VERIFICATION_2026-12-06.md`. (R-9)
+- **Dashboard:** boolean reproducibility flags from the API were compared with the string `'True'` and showed as mismatches; values such as 94.475 were rounded down by binary floating point. Both fixed (`isTrue`, `roundHalfUp` in `frontend/src/lib.ts`).
+
+- **Two API tests assumed the m = 6 pilot had never run** and failed once its output existed. They now assert the exact post-execution state (run names, overwrite refusal) and keep the original checks when the output is absent. (R-14)
+
+### Added
+- Multi-Krum m = 6 pilot executed: 8/8 runs in `results_pilot_mk_m6/`, run log and result table in `reports/PILOT_MK_M6_*.csv`. In the four attacked runs Multi-Krum selected no malicious update (0 of 72 selection slots: 4 runs × 3 rounds × m = 6). (R-3)
+- `scripts/verify_final_results.py`: independent re-derivation of every reported number from raw run records (checks V1–V15, all pass), writing `FINAL_RESULTS.csv`, `AGGREGATOR_COMPARISON.csv`, `ATTACK_ANALYSIS.csv`, `CLIENT_SELECTION_ANALYSIS.csv` and `reports/FINAL_INDEPENDENT_VERIFICATION.json`. (R-6, R-11)
+- Investigation of the identical Krum/Multi-Krum results across attacks: attackers are never selected and honest clients use matched random streams; output reuse ruled out (`FINAL_STATISTICAL_ANALYSIS.md` §6).
+- Dashboard pages Research objectives, Client analysis and Performance dashboard (twelve pages in total); `npm run typecheck`; screenshots of all twelve pages. (R-7)
+- `tests/test_release_regressions.py` (15 tests): dataset-root matching, manifest encoding, label-flip view, Krum exclusion of non-finite updates, FedAvg NaN characterisation.
+- `FINAL_RESEARCH_PAPER.md` and `scripts/build_paper.py` (DOCX/PDF in `paper/`).
+- Documents: `FINAL_STATISTICAL_ANALYSIS.md`, `RESEARCH_FINDINGS.md`, `METHODOLOGY.md`, `SYSTEM_ARCHITECTURE.md`, `LIMITATIONS.md`, `REPRODUCIBILITY.md`, `INSTALLATION.md`, `CONTRIBUTING.md`, `PROJECT_EXECUTION_LOG.md`, `FINAL_VERIFICATION_REPORT.md`; release audit in `PROJECT_COMPLETION_AUDIT.md` §8.
+
+### Changed
+- Source manifest regenerated for the new code; previous manifests archived, not deleted.
+- `PROJECT_COMPLETION_TRACKER.md` marked as superseded (content kept). (R-10)
+
+### Known open items
+- No external provenance anchor (signed tag) — needs the repository owner (L-6).
+- No frontend linter or component tests (R-12).
+- FedAvg has no guard against non-finite tensors; left unchanged so the hashed campaign source stays byte-identical (R-8, `LIMITATIONS.md`).
+
 ## [0.3.0] — 2026-12-06 — research-completion release (not yet pushed)
 
 ### Fixed
@@ -46,7 +75,7 @@ All notable changes since the published baseline. Dates are in UTC. The branch i
   - `API_DOCUMENTATION.md`
   - `REPRODUCIBILITY_GUIDE.md`
   - `RESULTS_ANALYSIS.md`
-  - `FINAL_TEST_REPORT.md`
+  - `FINAL_TEST_REPORT.md` (referenced but never written; replaced in 1.0 by `FINAL_VERIFICATION_REPORT.md`)
   - `FINAL_RESEARCH_PAPER.md`
   - this changelog
 

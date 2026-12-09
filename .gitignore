@@ -1,6 +1,7 @@
 
 # Python environments
 .venv/
+.venv*/
 venv/
 env/
 
@@ -39,3 +40,7 @@ Thumbs.db
 
 # TypeScript build cache
 *.tsbuildinfo
+
+# Paper build intermediates (DOCX and PDF are kept)
+paper/equations/
+paper/*.html

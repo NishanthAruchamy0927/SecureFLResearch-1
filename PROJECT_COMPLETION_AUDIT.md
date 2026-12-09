@@ -35,7 +35,7 @@ The historical results are kept unchanged as evidence. The completed project's f
 ### C-1. The claimed "299 passed" test result is not reproducible — **Resolved**
 - **Evidence:** `reports/SOURCE_DATASET_REPRODUCIBILITY_REPORT.md:143` states `299 passed, 0 failed`. In a fresh clone of `6f74a1c`, `pytest -q` gave **263 passed, 36 failed** (299 collected).
 - **Cause:** the failures come from the provenance gate (C-2). Every test that runs an experiment first checks the source manifest, and that check fails on a checkout whose line endings differ from the machine that created the manifest.
-- **Resolution:** commit `f322b4b` adds `.gitattributes` and source-manifest schema 2, which hashes text files with CRLF normalised to LF. The current suite result is in `FINAL_TEST_REPORT.md`. The historical report is **not** edited. This audit is the correction record.
+- **Resolution:** commit `f322b4b` adds `.gitattributes` and source-manifest schema 2, which hashes text files with CRLF normalised to LF. The current suite result is in `FINAL_VERIFICATION_REPORT.md` (see R-5 in §8). The historical report is **not** edited. This audit is the correction record.
 
 ### C-2. The source-provenance gate fails on every checkout (H-1 regression) — **Resolved**
 - **Evidence:** the verifier found **171 changed hashes** and **1 unmanifested file** (`GITHUB_FINAL_STAGING_AUDIT.md`). Of the 171 hashes:
@@ -129,8 +129,40 @@ M-1 to M-5 are the findings of `reports/COUNTERFACTUAL_INDEPENDENT_AUDIT.md`. A 
 
 | Area | Verification |
 |---|---|
-| Tests | `FINAL_TEST_REPORT.md` |
+| Tests | `FINAL_VERIFICATION_REPORT.md` |
 | Provenance and dataset identity | `GET /api/provenance`; the Provenance page; `scripts/create_source_manifest.py --verify` |
 | Statistics code | `tests/test_analysis_v2.py` |
 | API | `tests/test_api_v2.py` |
 | Experiments | `reports/protocol_v2/run_log.csv`; `RESULTS_ANALYSIS.md` |
+| Campaign numbers (independent re-derivation) | `scripts/verify_final_results.py` |
+
+---
+
+## 8. Release-completion audit — 2026-12-09
+
+A second, independent pass over the repository at `9331fac`. Every earlier finding above was re-checked against artefacts rather than taken from this document: the campaign claims by `scripts/verify_final_results.py` (15/15 checks, `reports/FINAL_INDEPENDENT_VERIFICATION.json`), the code findings by the test suite. All earlier statuses hold; L-6 remains open.
+
+### 8.1 New findings
+
+| ID | Severity | Location | Problem | Why it matters | Correction | Verification | Status |
+|---|---|---|---|---|---|---|---|
+| R-1 | High | `src/securefl/counterfactual_pair.py` (`_validate_run_artifacts`) | Dataset-root check resolved the configured relative root (`data/raw`) against the **current** working directory. Pairs produced in the frozen worktree `D:\SecureFLResearch-exp` therefore reconciled as `completed_but_artifacts_changed` from any other checkout. | All 27 E6 pairs looked tampered with when re-validated from the main repository; the C1/C2 evidence could not be re-verified independently. | `dataset_root_matches()`: absolute roots must match exactly; relative roots must match the tail of the recorded absolute root. Byte identity is still enforced by `dataset_manifest_sha256`. Artefact reports now record the root the run actually used. | `tests/test_release_regressions.py` (5 tests incl. a real pair); `reconcile-pair` on all 27 manifests → 27/27 `completed`; verifier V15 | Resolved |
+| R-2 | Medium | `configs/pilot_mk_m6/manifest.json` | Manifest hashes were computed from CRLF bytes (generator used `Path.write_text` on Windows); `.gitattributes eol=lf` checks the YAML out as LF, so a byte-hash check fails for all 8 configs and the generator. | A careful runner would refuse to run the pilot; a careless one would skip the check. | Verified the configs are the generator's output (regenerated in a scratch directory: hashes match the manifest, YAML semantically identical). `scripts/run_pilot_mk_m6.py` accepts exactly the raw, CRLF or LF encoding of the same text and logs which matched. The manifest is left unchanged. | `tests/test_release_regressions.py::test_manifest_match_*`; run log column `manifest_match_encoding` | Resolved |
+| R-3 | High | `configs/pilot_mk_m6/`, `results_pilot_mk_m6/` | The 8-run Multi-Krum *m* = 6 pilot was configured (`status: configured_not_executed`) but never run; its output root did not exist. | An unexecuted pilot had been carried in reports as pending evidence. | Executed all 8 runs through the provenance-gated CLI. | `reports/PILOT_MK_M6_RUN_LOG.csv`, `reports/PILOT_MK_M6_RESULTS.csv`, `FINAL_STATISTICAL_ANALYSIS.md` §8 | Resolved: 8/8 runs completed |
+| R-4 | High | `README.md`, `CHANGELOG.md`, `src/securefl/api.py`, `research/REFERENCE_VERIFICATION_2026-12-06.md` | `FINAL_RESEARCH_PAPER.md` was referenced as the paper but did not exist; `research/MANUSCRIPT.md` is a 43-line outline of the superseded 3-round baseline. | The project's main research deliverable was missing while documents pointed to it. | Wrote the paper from verified results only; built DOCX and PDF with `scripts/build_paper.py`. `research/MANUSCRIPT.md` kept as a historical draft. | Every table value checked against `reports/protocol_v2/*.csv` and the release CSVs | Resolved |
+| R-5 | Medium | `README.md`, `PROJECT_COMPLETION_AUDIT.md` §2/§7, `REPRODUCIBILITY_GUIDE.md`, `src/securefl/api.py` | `FINAL_TEST_REPORT.md` was referenced as the test record but did not exist. | Test claims could not be traced. | Created `FINAL_VERIFICATION_REPORT.md` (commands, counts, warnings, build results); references updated; the API document list points to it. | Link check; `/api/reports` lists it | Resolved |
+| R-6 | Medium | `scripts/` | The analysis tables were the only source of every reported number; no independent re-derivation existed. | A bug in the analysis script would propagate unnoticed into every document. | `scripts/verify_final_results.py`: 15 checks from raw run records (provenance, dataset bytes, split, config hashes, attack activation, selection correctness, FedAvg weights, hash chains, finiteness, cell statistics, exact tests, Holm, selection counts, pair re-validation). | 15/15 pass | Resolved |
+| R-7 | Medium | `frontend/src/` | The dashboard had 9 pages; Research Objectives, Client Analysis and Performance Dashboard were missing. | Required views of the research were absent. | Added three API-backed pages (verdicts recomputed from the confirmatory table; per-client selections, scores and norms from round diagnostics; performance heat table from `cell_summary`). | `npm run typecheck`, `npm run build`, browser check (`FINAL_VERIFICATION_REPORT.md`) | Resolved |
+| R-8 | Low | `src/securefl/aggregators/aggregation.py` (`fedavg`) | No guard against NaN/inf **tensor values** (weights are validated). A non-finite client model propagates into the FedAvg average. | Robustness of the baseline aggregator to corrupted numerics. | Not changed: the hashed experiment source is kept byte-identical to the campaign revision. Behaviour pinned by characterisation tests; Krum/Multi-Krum shown to exclude a single non-finite update; every v2 run verified finite (V11). | `tests/test_release_regressions.py` | Documented (`LIMITATIONS.md` §13) |
+| R-9 | Low | `research/REFERENCE_VERIFICATION_2026-12-06.md` | Yin et al. (ICML 2018) authors listed as "Yin, Chen, **Kannan**, Bartlett"; Kannan is the given name of Kannan Ramchandran. | Citation accuracy. | Paper cites D. Yin, Y. Chen, K. Ramchandran, P. Bartlett; a dated correction note is appended to the verification record. | — | Resolved |
+| R-10 | Low | `PROJECT_COMPLETION_TRACKER.md` | Dated 2026-12-05; still reports 75.4% and "no full MNIST experiment", contradicted by the executed campaign. | Misleading status record. | Superseded banner added; content kept. | — | Resolved |
+| R-11 | Low | repository root | The release tables `FINAL_RESULTS.csv`, `AGGREGATOR_COMPARISON.csv`, `ATTACK_ANALYSIS.csv`, `CLIENT_SELECTION_ANALYSIS.csv` did not exist. | Deliverables. | Written by the verifier from raw records. | V12–V14 | Resolved |
+| R-12 | Low | `frontend/package.json` | No type-check script, no linter, no component or browser tests configured. | Frontend quality gates. | `typecheck` script added (TypeScript strict). A linter and component tests were **not** added (would need new dependencies); recorded as an open item. | `npm run typecheck` | Partly resolved |
+| R-13 | Low | `.gitignore` | Separate tool environments (`.venv-docs/`) and generated paper intermediates were not ignored. | Accidental commits of environments. | Patterns added. | `git status` | Resolved |
+| R-14 | Low | `tests/test_api.py` | Two API tests encoded the state "*m* = 6 pilot not executed" (only *m* = 8 pilot runs; *m* = 6 config runnable). After the pilot ran, both failed (first full run: 383 passed, 2 failed). | State-dependent tests would block the suite once the pilot evidence exists. | Tests assert the exact *m* = 6 run names and the exact overwrite-refusal message when the pilot output exists, and the original expectations when it does not. No assertion removed. | `python -m pytest -q` (`FINAL_VERIFICATION_REPORT.md` §2) | Resolved |
+
+### 8.2 Open items after this pass
+
+- **L-6** (external provenance anchor): needs the repository owner to sign and push a tag.
+- **R-12** (frontend linter and component tests): not configured.
+- **Adaptive attacks**: outside the frozen protocol; listed as future work, not a defect.

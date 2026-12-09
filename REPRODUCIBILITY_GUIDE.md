@@ -173,9 +173,11 @@ The Provenance page shows the result of the gate, the dataset identity and the c
 
 ```powershell
 python -m pytest -q
+python scripts/verify_final_results.py
+npm --prefix frontend run typecheck
 npm --prefix frontend run build
 ```
-The result recorded for this release is in `FINAL_TEST_REPORT.md`. Some integration tests run short real simulations; they need the MNIST files from §2 and a valid provenance gate.
+The result recorded for this release is in `FINAL_VERIFICATION_REPORT.md`. Some integration tests run short real simulations; they need the MNIST files from §2 and a valid provenance gate.
 
 ---
 
