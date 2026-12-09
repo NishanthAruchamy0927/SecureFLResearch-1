@@ -504,3 +504,52 @@ code { padding: 1px 4px; border-radius: 4px; background: var(--surface-soft); bo
 }
 .brand-symbol { white-space: nowrap; letter-spacing: -.02em; font-size: 15px; }
 .brand-symbol { display: flex; align-items: center; justify-content: center; }
+
+/* ---- Research objectives ------------------------------------------------ */
+.lead-text { margin: 0; max-width: 980px; color: var(--text); font: 500 14px/1.6 'Manrope', sans-serif; letter-spacing: -.005em; }
+.hypothesis-list { display: grid; gap: 12px; }
+.hypothesis-card { border: 1px solid var(--border); border-left-width: 3px; border-radius: 8px; background: var(--surface-soft); overflow: hidden; }
+.hypothesis-card.supported { border-left-color: var(--green); }
+.hypothesis-card.not-supported { border-left-color: var(--red); }
+.hypothesis-card.interim, .hypothesis-card.pending { border-left-color: var(--orange); }
+.hypothesis-card header { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: start; padding: 12px 14px; }
+.hypothesis-card header b { color: var(--text-strong); font: 600 12px 'Manrope', sans-serif; }
+.hypothesis-card header p { margin: 3px 0 0; color: var(--muted); font-size: 11px; line-height: 1.5; }
+.hypothesis-card .table-scroll { border-top: 1px solid var(--border-soft); background: var(--surface); }
+.hypothesis-id { display: inline-grid; place-items: center; min-width: 30px; height: 24px; padding: 0 6px; border: 1px solid var(--border); border-radius: 6px; color: var(--blue); background: var(--surface); font: 600 10px 'DM Mono', monospace; }
+.hypothesis-verdict { display: inline-flex; align-items: center; gap: 5px; padding: 4px 9px; border-radius: 999px; font-size: 10px; font-weight: 600; text-transform: capitalize; white-space: nowrap; }
+.supported .hypothesis-verdict { color: var(--green); background: color-mix(in srgb, var(--green) 14%, transparent); }
+.not-supported .hypothesis-verdict { color: var(--red); background: color-mix(in srgb, var(--red) 14%, transparent); }
+.interim .hypothesis-verdict, .pending .hypothesis-verdict { color: var(--orange); background: color-mix(in srgb, var(--orange) 14%, transparent); }
+.data-table.compact td, .data-table.compact th { padding-top: 7px; padding-bottom: 7px; }
+.objective-list { display: grid; gap: 8px; }
+.objective-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center; width: 100%; padding: 11px 13px; border: 1px solid var(--border-soft); border-radius: 8px; background: var(--surface-soft); color: var(--text); font-size: 11px; line-height: 1.45; text-align: left; cursor: pointer; transition: border-color .15s ease, background .15s ease; }
+.objective-row:hover { border-color: var(--blue); background: var(--surface-raised); }
+.objective-row em { display: inline-flex; align-items: center; gap: 4px; color: var(--blue); font-size: 10px; font-style: normal; font-weight: 600; white-space: nowrap; }
+
+/* ---- Client analysis ---------------------------------------------------- */
+.selection-matrix { display: grid; gap: 3px; margin-top: 14px; overflow-x: auto; font: 10px 'DM Mono', monospace; }
+.selection-matrix-row { display: grid; grid-template-columns: 52px repeat(10, minmax(30px, 1fr)); gap: 3px; min-width: 380px; }
+.selection-matrix-row > span { display: grid; place-items: center; height: 22px; border-radius: 4px; color: var(--subtle); }
+.selection-matrix-row.header > span { height: 18px; font-size: 9px; }
+.selection-matrix-row.header > span.mal { color: #ef8290; font-weight: 700; }
+.selection-matrix-row .cell { background: var(--surface-soft); border: 1px solid var(--border-soft); }
+.selection-matrix-row .cell.picked { background: color-mix(in srgb, #51d6cb 30%, var(--surface)); border-color: #51d6cb; color: var(--text-strong); }
+.selection-matrix-row .cell.picked-mal { background: color-mix(in srgb, #ef8290 35%, var(--surface)); border-color: #ef8290; color: var(--text-strong); }
+
+/* ---- Performance dashboard ---------------------------------------------- */
+.heat-table { width: 100%; border-collapse: separate; border-spacing: 4px; font-size: 11px; }
+.heat-table th { padding: 6px 8px; color: var(--subtle); font-size: 9px; font-weight: 600; letter-spacing: .04em; text-align: left; white-space: nowrap; }
+.heat-table th[scope="row"] { color: var(--text); font-size: 11px; letter-spacing: 0; }
+.heat-table td { min-width: 120px; padding: 10px 12px; border: 1px solid var(--border-soft); border-radius: 7px; background: var(--surface-soft); }
+.heat-table td b { display: block; color: var(--text-strong); font: 700 16px 'Manrope', sans-serif; letter-spacing: -.02em; }
+.heat-table td small { display: block; margin-top: 2px; color: var(--muted); font-size: 9px; }
+
+@media (max-width: 680px) {
+  .hypothesis-card header, .objective-row { grid-template-columns: minmax(0, 1fr); }
+  .lead-text { font-size: 13px; }
+  .heat-table td { min-width: 96px; padding: 8px; }
+  .heat-table td b { font-size: 14px; }
+  .selection-matrix-row { grid-template-columns: 34px repeat(10, minmax(22px, 1fr)); gap: 2px; min-width: 0; }
+  .selection-matrix { gap: 2px; }
+}

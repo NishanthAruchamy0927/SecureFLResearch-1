@@ -7,10 +7,13 @@ import type {
 import { getJson, isRecord } from './lib'
 import { ArchitecturePage } from './pages/ArchitecturePage'
 import { AttackPage } from './pages/AttackPage'
+import { ClientAnalysisPage } from './pages/ClientAnalysisPage'
 import { ComparisonPage } from './pages/ComparisonPage'
 import { ConfigurationPage } from './pages/ConfigurationPage'
 import { DocumentationPage } from './pages/DocumentationPage'
+import { ObjectivesPage } from './pages/ObjectivesPage'
 import { OverviewPage } from './pages/OverviewPage'
+import { PerformancePage } from './pages/PerformancePage'
 import { ProvenancePage } from './pages/ProvenancePage'
 import { ResultsPage } from './pages/ResultsPage'
 import { SimulationPage } from './pages/SimulationPage'
@@ -153,11 +156,14 @@ export default function App() {
         {data && (
           <PageErrorBoundary resetKey={route}>
             {route === 'overview' && <OverviewPage overview={data.overview} experiments={data.experiments} analysis={data.analysis} campaign={data.campaign} onNavigate={navigate} onInspect={inspect} />}
+            {route === 'objectives' && <ObjectivesPage analysis={data.analysis} onNavigate={navigate} />}
             {route === 'architecture' && <ArchitecturePage />}
             {route === 'configuration' && <ConfigurationPage configs={data.configs} algorithms={data.algorithms} onLaunched={run => { setRuns(current => [...current, run]); setActiveRunId(run.run_id); navigate('simulation') }} />}
             {route === 'simulation' && <SimulationPage experiments={data.experiments} runs={runs} activeRunId={activeRunId} setActiveRunId={setActiveRunId} onRunsChanged={refreshRuns} dark={dark} initialRun={focus} />}
             {route === 'attacks' && <AttackPage experiments={data.experiments} algorithms={data.algorithms} dark={dark} />}
             {route === 'comparison' && <ComparisonPage analysis={data.analysis} dark={dark} />}
+            {route === 'clients' && <ClientAnalysisPage experiments={data.experiments} analysis={data.analysis} dark={dark} />}
+            {route === 'performance' && <PerformancePage analysis={data.analysis} campaign={data.campaign} dark={dark} />}
             {route === 'results' && <ResultsPage experiments={data.experiments} analysis={data.analysis} focus={focus} onFocus={setFocus} />}
             {route === 'provenance' && <ProvenancePage system={data.system} analysis={data.analysis} campaign={data.campaign} />}
             {route === 'documentation' && <DocumentationPage reports={data.reports} />}

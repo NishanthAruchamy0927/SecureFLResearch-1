@@ -21,7 +21,7 @@ trap 'rm -rf "$PROFILE"' EXIT
 to_native() { if command -v cygpath >/dev/null; then cygpath -w "$1"; else echo "$1"; fi; }
 OUT_ABS="$(cd "$OUT" && pwd)"
 i=1
-for route in overview architecture configuration simulation attacks comparison results provenance documentation; do
+for route in overview objectives architecture configuration simulation attacks comparison clients performance results provenance documentation; do
   file="$OUT_ABS/$(printf '%02d' "$i")_${route}_${THEME}.png"
   # The theme is read from localStorage; the ?theme query is honoured by App on first load.
   "$BROWSER" --headless=new --disable-gpu --no-first-run --hide-scrollbars \

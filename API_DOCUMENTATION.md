@@ -207,8 +207,15 @@ Return the list of whitelisted Markdown documents, and the raw text of one of th
 | `protocol-v2` | Experimental protocol v2.0 |
 | `results-analysis` | Results analysis |
 | `completion-audit` | Project completion audit |
-| `final-test-report` | Final test report |
+| `final-verification-report` | Final verification report (release 1.0) |
 | `research-paper` | Research paper |
+| `final-statistical-analysis` | Final statistical analysis |
+| `research-findings` | Research findings |
+| `methodology` | Methodology |
+| `system-architecture` | System architecture |
+| `limitations` | Limitations |
+| `reproducibility`, `installation`, `contributing` | Release how-to documents |
+| `execution-log` | Project execution log |
 | `reproducibility-guide` | Reproducibility guide |
 | `api-documentation` | This document |
 | `changelog` | Changelog |

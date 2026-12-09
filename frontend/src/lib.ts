@@ -217,8 +217,20 @@ export function errorText(caught: unknown, fallback: string): string {
   return caught instanceof Error ? caught.message : fallback
 }
 
+// Round half away from zero on the decimal value. Plain toFixed rounds the binary float, so an
+// exact mean such as 0.94475 would print as 94.47% while the analysis reports 94.48%.
+export function roundHalfUp(value: number, digits: number): number {
+  const factor = 10 ** digits
+  const scaled = value * factor
+  return Math.sign(scaled) * Math.round(Math.abs(scaled) + 1e-9) / factor
+}
+
 export function formatMetric(value: number | null | undefined, digits = 2): string {
-  return value === null || value === undefined || !Number.isFinite(value) ? '—' : `${(value * 100).toFixed(digits)}%`
+  return value === null || value === undefined || !Number.isFinite(value) ? '—' : `${roundHalfUp(value * 100, digits).toFixed(digits)}%`
+}
+
+export function isTrue(value: unknown): boolean {
+  return value === true || String(value).toLowerCase() === 'true'
 }
 
 export function formatNumber(value: number | string | boolean | null | undefined, digits = 2): string {
@@ -228,7 +240,7 @@ export function formatNumber(value: number | string | boolean | null | undefined
   if (!Number.isFinite(number)) return String(value)
   if (Number.isInteger(number) && Math.abs(number) < 1e6) return number.toLocaleString()
   if (Math.abs(number) !== 0 && (Math.abs(number) < 1e-3 || Math.abs(number) >= 1e6)) return number.toExponential(2)
-  return number.toFixed(digits)
+  return roundHalfUp(number, digits).toFixed(digits)
 }
 
 export function formatP(value: number | string | boolean | null | undefined): string {
