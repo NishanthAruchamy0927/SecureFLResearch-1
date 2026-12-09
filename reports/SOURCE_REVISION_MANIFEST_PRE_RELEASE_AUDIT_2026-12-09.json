@@ -1,0 +1,2228 @@
+{
+  "manifest_type": "SecureFLResearch source-content revision",
+  "schema_version": 2,
+  "created_at_utc": "2026-12-07T16:58:40.849644+00:00",
+  "source_revision": "content-addressed snapshot; working tree based on git commit 4a8d45337f1b2d526e28363a05bbe171c08ab347 (uncommitted changes, if any, are captured by the per-file hashes)",
+  "line_ending_normalization": "CRLF->LF before hashing (schema 2)",
+  "scope": {
+    "included_extensions": [
+      ".cfg",
+      ".css",
+      ".html",
+      ".ini",
+      ".js",
+      ".json",
+      ".jsx",
+      ".lock",
+      ".md",
+      ".ps1",
+      ".py",
+      ".pyi",
+      ".sh",
+      ".toml",
+      ".ts",
+      ".tsx",
+      ".txt",
+      ".yaml",
+      ".yml"
+    ],
+    "excluded_categories": [
+      "version-control, editor, cache, build, and virtual-environment directories",
+      "root-level result and backup trees, generated output trees, and reports/generated",
+      "raw and processed dataset bytes",
+      "secret-named and machine-local files, including environment files and key material",
+      "dataset/source manifest snapshots and the self-referential reproducibility report"
+    ]
+  },
+  "aggregate_sha256": "fee9fd5c9cbaf317fde8db85347697d3129454c0ae619c02b05e0b72b2a6d5be",
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "7c44191211b2cf434e402e5b04f3b1f37f59ecec2e2b959e9c435f917fbe93c8"
+    },
+    {
+      "path": "API_DOCUMENTATION.md",
+      "sha256": "c13b6cc7866f78c93bf3ab869de6e0ce9934017f3d85ffe67bd44173517072eb"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "f336d5f450a2434fc919b3ddfb74cc8e0035dda83984b467d9e14fbf5b2bca65"
+    },
+    {
+      "path": "EXPERIMENTAL_PROTOCOL.md",
+      "sha256": "dc94858a142f2e42ec553fccccb28cfd77327bcfdebfb471c9564c3b1ab25b5e"
+    },
+    {
+      "path": "GITHUB_FINAL_STAGING_AUDIT.md",
+      "sha256": "61aad07d844ee36a1e2c9505c08866b384d12477519f024dd468154e1686aa26"
+    },
+    {
+      "path": "MULTI_KRUM_PARAMETER_DECISION.md",
+      "sha256": "9e24f589745bd1431832b021f223e14ac7072b4cab346c08a1999e016cbd7b08"
+    },
+    {
+      "path": "PROJECT_COMPLETION_AUDIT.md",
+      "sha256": "f05eecabd535f24c8056408fdc012574b2ae4accdff93d309605369a5218a722"
+    },
+    {
+      "path": "PROJECT_COMPLETION_TRACKER.md",
+      "sha256": "e249093811445703297b8924e070bc93249d52b1598594efa223cf2fe6a645bc"
+    },
+    {
+      "path": "README.md",
+      "sha256": "9cf18cfaf6850c2e69a381fd90f1e98dd2259f6824fdcd8b87c8c9f11e8a31df"
+    },
+    {
+      "path": "REPRODUCIBILITY_GUIDE.md",
+      "sha256": "135815277ab6af9ae1511d5a599ef420674744c24198283148f068358bc8c286"
+    },
+    {
+      "path": "WEB_COMPLETION_AUDIT.md",
+      "sha256": "4e3366b24069475923d9648d7a07c0d6d1d18184a44b74b0f1b546e20bd91624"
+    },
+    {
+      "path": "WEB_COMPLETION_REPORT.md",
+      "sha256": "ce5909c5cc4e90f4d3fbc5a45ccc2b502073600666fdc94b8e05c42f37976e4b"
+    },
+    {
+      "path": "configs/cifar10_dirichlet.yaml",
+      "sha256": "0e9fdd9680a9ea7c06b53edd621d71c3a6590cead3917002263d8832783301e2"
+    },
+    {
+      "path": "configs/mnist_fedavg_clean_seed43.yaml",
+      "sha256": "5931703da1f6b873f8f3b0e94deab451ef88d193ed063b5c44e071b0c04adde5"
+    },
+    {
+      "path": "configs/mnist_fedavg_clean_seed44.yaml",
+      "sha256": "7d0e4b274c120bc83818b5f1e9a6aed1d5274ec51f95e438dad8e984f8301746"
+    },
+    {
+      "path": "configs/mnist_fedavg_clean_seed45.yaml",
+      "sha256": "0573129c5a5028ea42f006a46dcf8a29bbf8c35e9d7d697bf17c23976d53fdf9"
+    },
+    {
+      "path": "configs/mnist_fedavg_clean_seed46.yaml",
+      "sha256": "ea3bbb05d9c34f8c9fabc8b825f1c5411fbede53a5ba310f21477e52bb5fc0c3"
+    },
+    {
+      "path": "configs/mnist_fedavg_labelflip_20.yaml",
+      "sha256": "e3c6874b0bef6ae3235543527c80aafc1ebc98254b409ba646cce7595ef5187c"
+    },
+    {
+      "path": "configs/mnist_fedavg_labelflip_20_seed43.yaml",
+      "sha256": "e629c041662ab4f4269089388a1494a1e9c5efa76abade1a467f5ef8d622026e"
+    },
+    {
+      "path": "configs/mnist_fedavg_labelflip_20_seed44.yaml",
+      "sha256": "8acb9bca91226f6b31d655660b0df6480cb54cd081b6ea0ff4398f9591cd9db0"
+    },
+    {
+      "path": "configs/mnist_fedavg_labelflip_20_seed45.yaml",
+      "sha256": "9446abbefdf7cedc9368d7ad17e14ec3e54d0938b57f65065e20848dbb8a46f3"
+    },
+    {
+      "path": "configs/mnist_fedavg_labelflip_20_seed46.yaml",
+      "sha256": "bac64193bd637f21d7f196e6de460e8fe0f83dcea988683fd1cd545b215bf91f"
+    },
+    {
+      "path": "configs/mnist_fedavg_scale_20.yaml",
+      "sha256": "6b3c90f55f619bce78f3ca438e9310a7ec68cb67d0110f2b1c249250637871bf"
+    },
+    {
+      "path": "configs/mnist_fedavg_scale_20_seed43.yaml",
+      "sha256": "d610546b072b387f5bdad3cabc11c148fc4aa67de0328863eccb19063108edf0"
+    },
+    {
+      "path": "configs/mnist_fedavg_scale_20_seed44.yaml",
+      "sha256": "a36c1d3a014693c08e923628e73021540e08719c21d58fb5fe58c2c7e3668785"
+    },
+    {
+      "path": "configs/mnist_fedavg_scale_20_seed45.yaml",
+      "sha256": "73db31c162968e529cfdd88d9ce8599b295bc2a6ca64afef184a29d6f2b831a6"
+    },
+    {
+      "path": "configs/mnist_fedavg_scale_20_seed46.yaml",
+      "sha256": "5b091ba3a133343a6067ec1924e3d6f6623bdcd344fdc7d581c1d0232f5c46ca"
+    },
+    {
+      "path": "configs/mnist_fedavg_signflip_20.yaml",
+      "sha256": "1344a9559fd54ae335eff4d041d0025920404d41e614ca1f2dbe51b02f0dbfbf"
+    },
+    {
+      "path": "configs/mnist_fedavg_signflip_20_seed43.yaml",
+      "sha256": "d42de01aa088732ced84d7f8fc0d55e396438268b1bd1b32273d430a2004f941"
+    },
+    {
+      "path": "configs/mnist_fedavg_signflip_20_seed44.yaml",
+      "sha256": "41438d67f6af58b554d76481d9bcb10d115d2d52a5e80cfcdb7841683e0e8ff2"
+    },
+    {
+      "path": "configs/mnist_fedavg_signflip_20_seed45.yaml",
+      "sha256": "5dc22bac32a20dd7e5d67cdd75beda1cad8a98e3a79543598bb8ce7290a75be0"
+    },
+    {
+      "path": "configs/mnist_fedavg_signflip_20_seed46.yaml",
+      "sha256": "934269f7d83c6585a8c207b0d1404ed86c8750cc327c1dd66c325f1dd9ccd592"
+    },
+    {
+      "path": "configs/mnist_fedprox_clean.yaml",
+      "sha256": "314ec239487e92a8f36aa1f66586cf0bf933d687cc040fabf2a8be97a585d5f1"
+    },
+    {
+      "path": "configs/mnist_iid.yaml",
+      "sha256": "47f65e2c2fe36408a919c3b03c0a797e755370beb63c3d2b8085c7030149490f"
+    },
+    {
+      "path": "configs/mnist_iid_corrected_smoke.yaml",
+      "sha256": "3ecc5777b1f30d6f591214a235e327c247e12324a79a67484c4a509d481b8ddb"
+    },
+    {
+      "path": "configs/mnist_krum_clean.yaml",
+      "sha256": "05e33d5e8c7ef4d59969f3992fa4547f7a869a088d78464f76c7560dd1e5e74e"
+    },
+    {
+      "path": "configs/mnist_krum_clean_seed43.yaml",
+      "sha256": "de281b636c6491372bedaa1f6b26cf920ee6a1f0fc8c9fcf456c2c1f6b41bf08"
+    },
+    {
+      "path": "configs/mnist_krum_clean_seed44.yaml",
+      "sha256": "6d64e3165266bcff79bec4a5a68785233567ac597a54734b597b06b125ee77ac"
+    },
+    {
+      "path": "configs/mnist_krum_clean_seed45.yaml",
+      "sha256": "2990db53e121b62cba3582e7cf52509610eee809d2627100465895a5ce3fc3c7"
+    },
+    {
+      "path": "configs/mnist_krum_clean_seed46.yaml",
+      "sha256": "3e3ef56f2aae9a2aa727280f0047cae9e213fccb80a4b95bb1423269056df578"
+    },
+    {
+      "path": "configs/mnist_krum_labelflip_20.yaml",
+      "sha256": "df8e4008012833ecd3cebd89a5f5585ed6433e38203589faa16841529ecaab87"
+    },
+    {
+      "path": "configs/mnist_krum_labelflip_20_seed43.yaml",
+      "sha256": "ed45bfaeb83503b55f1b2dc1a31727efcca15acddaf6829d85e243f0d4fed32c"
+    },
+    {
+      "path": "configs/mnist_krum_labelflip_20_seed44.yaml",
+      "sha256": "f65e7f7bbcb8e04c487fb8419dc8d891277687111df228f318378719541d3987"
+    },
+    {
+      "path": "configs/mnist_krum_labelflip_20_seed45.yaml",
+      "sha256": "8e593fb550c77984d2c36b33c960dbd9097746deb1c6446597b29812deb5a1ce"
+    },
+    {
+      "path": "configs/mnist_krum_labelflip_20_seed46.yaml",
+      "sha256": "4cc5e3085c647413986fd571e6035a1b1ef0f8c14d696303c93084f961e96d54"
+    },
+    {
+      "path": "configs/mnist_krum_scale_20.yaml",
+      "sha256": "0e094300b5282162f52416ad7a30d93c71f244b3de0831812d5a8f3dc61f4e47"
+    },
+    {
+      "path": "configs/mnist_krum_scale_20_seed43.yaml",
+      "sha256": "4818c7a733a21eb9ee6c8a19f8cb892a787bc4a17a9d95d9c5291f91562279a9"
+    },
+    {
+      "path": "configs/mnist_krum_scale_20_seed44.yaml",
+      "sha256": "7ca6005fecd5a82ee82d77784be4bbbeef1fe8d228dce8388866483e50b7be86"
+    },
+    {
+      "path": "configs/mnist_krum_scale_20_seed45.yaml",
+      "sha256": "8ea717f092f6bca9ff6164fcee803f99ac6fa4e654c9f6372c50664fde463b1c"
+    },
+    {
+      "path": "configs/mnist_krum_scale_20_seed46.yaml",
+      "sha256": "890b89fda67df01cfdda45ccce436ed96d32f67ad6f22b6c9fc17785b8d93aa0"
+    },
+    {
+      "path": "configs/mnist_krum_signflip_20.yaml",
+      "sha256": "2d6b39ae1f93b4af2eb5bb8a75ea010fdc806f6c934a935c4e62b0db6b198b1c"
+    },
+    {
+      "path": "configs/mnist_krum_signflip_20_seed43.yaml",
+      "sha256": "f621827265b7b29855652a56fe8e7f5535841da27e18a8d81be2db672b094add"
+    },
+    {
+      "path": "configs/mnist_krum_signflip_20_seed44.yaml",
+      "sha256": "474bbdd6416529f8422937233d05df9b6c2d4d423b30f06022c1b7de00efaed8"
+    },
+    {
+      "path": "configs/mnist_krum_signflip_20_seed45.yaml",
+      "sha256": "048da0073dc504096dbe3b78c7c691ee0223c0e919b34d728ce41fa3c759b7c4"
+    },
+    {
+      "path": "configs/mnist_krum_signflip_20_seed46.yaml",
+      "sha256": "776a9d527b4e460ba8bc5ed0df2c1edbead793037751c7a497cc182615087644"
+    },
+    {
+      "path": "configs/mnist_multi_krum_clean.yaml",
+      "sha256": "ef854d002b0f572e7dbc2c02e30217f953900f88e90dbe1c8ce757953e373e3f"
+    },
+    {
+      "path": "configs/mnist_multi_krum_clean_seed43.yaml",
+      "sha256": "239f0391e40408a1370f17ca144f787caa7d579ac47ed9e0b74e9ef7167894e2"
+    },
+    {
+      "path": "configs/mnist_multi_krum_clean_seed44.yaml",
+      "sha256": "22f5d0cb06038226c231c550e91f575ce1a145f7e685f76fb119b76d48fee960"
+    },
+    {
+      "path": "configs/mnist_multi_krum_clean_seed45.yaml",
+      "sha256": "eb46f137c936061e11efca34493ac465afdfdb53d7a1f255babd09944c8c7f41"
+    },
+    {
+      "path": "configs/mnist_multi_krum_clean_seed46.yaml",
+      "sha256": "d5798413e0b34be6cec7bba17ef3b37c25f11824023448764e0ad25df95653ab"
+    },
+    {
+      "path": "configs/mnist_multi_krum_labelflip_20.yaml",
+      "sha256": "536476af714ee18c04d3205042b4328bbad25af0355150eb0b04a1b271d063f2"
+    },
+    {
+      "path": "configs/mnist_multi_krum_labelflip_20_seed43.yaml",
+      "sha256": "e5380b1dbc46bf22f6eee9698611258de40a50ce62d04e7edd577681e2492a56"
+    },
+    {
+      "path": "configs/mnist_multi_krum_labelflip_20_seed44.yaml",
+      "sha256": "0ce936496a3cee622dbdf99cde7ee4543fe90dbaba74158d7cfba6c348ae5052"
+    },
+    {
+      "path": "configs/mnist_multi_krum_labelflip_20_seed45.yaml",
+      "sha256": "af197f511f196554294f1777aab6ff9bd6802e9ac42f3031c47b97f7c17c5109"
+    },
+    {
+      "path": "configs/mnist_multi_krum_labelflip_20_seed46.yaml",
+      "sha256": "e8db6bd249f656f792c5f93cab5898cd16e6ef3a5bfaedd7424bbbec62b59609"
+    },
+    {
+      "path": "configs/mnist_multi_krum_scale_20.yaml",
+      "sha256": "a6e84e7a4cd2385fabaaa4fca81417b9e88e0800cf7702a0f57c89a805cc5cbc"
+    },
+    {
+      "path": "configs/mnist_multi_krum_scale_20_seed43.yaml",
+      "sha256": "50b4ad074ce5d37b1f7ab743832ccba52dd403a254cab6958e51a2e18b5d1231"
+    },
+    {
+      "path": "configs/mnist_multi_krum_scale_20_seed44.yaml",
+      "sha256": "53dd9493adc3074b78fc2bf4d6ece77732c36fa335f2963110a46ec7ab67f3a4"
+    },
+    {
+      "path": "configs/mnist_multi_krum_scale_20_seed45.yaml",
+      "sha256": "9abf569a1ed6df01b3e5a1985065fff5f93f7ad2a9ff6d8e36e361128aef81a6"
+    },
+    {
+      "path": "configs/mnist_multi_krum_scale_20_seed46.yaml",
+      "sha256": "554b7b984d70b86d381792d61e8a1b1cde75763fcebfc315b8eeb57edf901fff"
+    },
+    {
+      "path": "configs/mnist_multi_krum_signflip_20.yaml",
+      "sha256": "6f7d53de2fa9ce83920766ffe233ee841398cff3e5e54cb6b5ad4e89c2208a4f"
+    },
+    {
+      "path": "configs/mnist_multi_krum_signflip_20_seed43.yaml",
+      "sha256": "025c7ac3cf18ab4753ceee94de8e257fbaf2b2284db2559a20cf1dd828ab41a9"
+    },
+    {
+      "path": "configs/mnist_multi_krum_signflip_20_seed44.yaml",
+      "sha256": "1ed4fca5e1eec4f06ceed9b643bdd00a5a6b44fa1e223ec4445dddac6b18786e"
+    },
+    {
+      "path": "configs/mnist_multi_krum_signflip_20_seed45.yaml",
+      "sha256": "a15b914cb42a7c6f82e515b6c54f359b0a015b2b91a24e542439faf99dd2787e"
+    },
+    {
+      "path": "configs/mnist_multi_krum_signflip_20_seed46.yaml",
+      "sha256": "b7f75f5567d4288de1f43b05666fb710ed0152a0de0d2ba14090dec9249fd073"
+    },
+    {
+      "path": "configs/mnist_non_iid_attack.yaml",
+      "sha256": "f2e77ae2e9598ceee746d710b5718b5c2d049e5fa93806b4a1e0019a3725e740"
+    },
+    {
+      "path": "configs/mnist_smoke_counterfactual.yaml",
+      "sha256": "2ba397841faecbbe702e1e30149221596ebe813ce24da9d2faed43443d9d3be2"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_identity_seed43.yaml",
+      "sha256": "6074785236a22e854341124ec1ef7100a22e41d41c6548d284677cdc8466323d"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_identity_seed44.yaml",
+      "sha256": "d3016fd3891172b8793497685c3402b23aa068a94a23667032fb588c7a294c81"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_none_seed43.yaml",
+      "sha256": "2eb119b076da45f82426d02991d53d10072cedd64819f15439bea0fde2f23e1f"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_none_seed44.yaml",
+      "sha256": "91cdc87f32aefa75adb2a451e3638c9f2b8f142a9b4a12615426f8c452eebda0"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_scaled_sign_flip_seed43.yaml",
+      "sha256": "6b956de1cf4e79d07a805d848ac76279e1529ad4ca6a482a3d19409fd77d4814"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_scaled_sign_flip_seed44.yaml",
+      "sha256": "f944ae72a149c50747d6f4e3efc3dfa1a060a0d9cfd8a55631e28ab100b03871"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_sign_flip_seed43.yaml",
+      "sha256": "2150b36f77e18a8733c4f5c39469ecec339ce6a1fb9ffcc2c828937dc96b046a"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedavg_sign_flip_seed44.yaml",
+      "sha256": "2dd575877668423fed2015a78764b135334a336dbaa54092a54707d86892b5f9"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_identity_seed43.yaml",
+      "sha256": "edf82807f780dbc20f2d689f941f953db6e18e85188ed7c51772ee9772034947"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_identity_seed44.yaml",
+      "sha256": "7efdb4480ff080f1f65f595b04ccad907af8fb14561c5442af57f6b5b6bc9fef"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_none_seed43.yaml",
+      "sha256": "d12b6ec0bf8ae986622128827fcef7e9be329c69d0e0da43557c0eb1359675c7"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_none_seed44.yaml",
+      "sha256": "e7c2465cd3460a547919642276a964a4fd261edf6121c19ee4bd10535080aa86"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_scaled_sign_flip_seed43.yaml",
+      "sha256": "16c30fb242bd2c82cc85d2ca0ac6c75624d15480bbe1a97b1d00cb3a7f4e9fcc"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_scaled_sign_flip_seed44.yaml",
+      "sha256": "3574e6de0d4960ff283a37535a2f3bd5fd1a62d30a2d7aacefe156b418f168a1"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_sign_flip_seed43.yaml",
+      "sha256": "8ed74b34fb87b33a33fcaeec15ae10d19fe2325762aa98b6870b0387499ce3f0"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_fedprox_sign_flip_seed44.yaml",
+      "sha256": "e0bdd0265ebf37575d740cff851c8d65d78eae98961688578f5478e85fdd8cbf"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_identity_seed43.yaml",
+      "sha256": "f85ff5cbe9f340f760a40b79eb754b1113df294e58696ad636c349f0cb61bd5f"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_identity_seed44.yaml",
+      "sha256": "c61a218604f522fd792d4ae273c52e484e7a230445f5069e94df5db2d3b2e5a2"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_none_seed43.yaml",
+      "sha256": "36ab37c20270446392dead184dca23e728f22b2c5a6cf3c9a205b9ca4a5ecaa4"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_none_seed44.yaml",
+      "sha256": "083fa7200bba8d6d831b4837860930312eedc3d032cb075f1b22eaec59149902"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_scaled_sign_flip_seed43.yaml",
+      "sha256": "2f3be35cfaab10edb27d8c5f48938949fefae7a4db47b6b6660ea03422dd2878"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_scaled_sign_flip_seed44.yaml",
+      "sha256": "1adc30776335a656661305389e1848ef886eaa6eaf5391858b8bd0c2db83ce4f"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_sign_flip_seed43.yaml",
+      "sha256": "453897cf968b65820e9f141dd404717be0d2d0ea8ecf8a4b99aa220af6cf09cb"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_krum_sign_flip_seed44.yaml",
+      "sha256": "baf2ac6b66ba4f77bda84acde13b21abfef8299f3bded70a78ae66409260e7da"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_identity_seed43.yaml",
+      "sha256": "df82cd9454399b2fb3d2edfa8ef89c56cfb47b05562f93ee67cbb0e51b81fbbc"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_identity_seed44.yaml",
+      "sha256": "c23109163ebbc7001df2c0711f327b7b59fb5e4e1d5212c14935e0213e47d536"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_none_seed43.yaml",
+      "sha256": "8199d05843e106d900073f52ca9967286aef6394ab4247bb6053bb0359779174"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_none_seed44.yaml",
+      "sha256": "aa8357a613834ac06d348f8838f7726b52ca0d453be3dbb0c048f2acf19d6e90"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_scaled_sign_flip_seed43.yaml",
+      "sha256": "c4ad78efcb2e633934c2d2bfa55d3b9a767716e6184fbe78fd5bc5f2171d5eb7"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_scaled_sign_flip_seed44.yaml",
+      "sha256": "985d7762e58dd8f7fc721e3babade34c0fb76e481f10a16017e9f1f22a92f411"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_sign_flip_seed43.yaml",
+      "sha256": "ee1d654877d17d7b6dc3f4fb5ec72e4e8da92057afbf9fba461d0fdb10d9e163"
+    },
+    {
+      "path": "configs/pilot/pilot_mnist_multi_krum_sign_flip_seed44.yaml",
+      "sha256": "ae90d4f6c56493a547bc6892b7bf0d58688b7d80ebda56d88c47956cc5b26747"
+    },
+    {
+      "path": "configs/pilot_mk_m6/manifest.json",
+      "sha256": "55b4009172ffb345292033dc0d966f4f9af655fc49bd733db0cdf4fe5fd36be5"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_identity_seed43.yaml",
+      "sha256": "7227e51560044a38874aa8bb001073f98262d8eacb3ee4d6cd67a8ab3f32c5d1"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_identity_seed44.yaml",
+      "sha256": "1460758165bf5e248f769fd9e8a3b6ff18e9ec3252517a2f806e8f9069ac600b"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_none_seed43.yaml",
+      "sha256": "7b24e29218bea9dc92b8f4065558b280cec2031557ce2ab5a580c7d437e59692"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_none_seed44.yaml",
+      "sha256": "a7e4b53868d79802a4f1ba72335f1042cc88669112ef1c8adf219713e7c6663a"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_scaled_sign_flip_seed43.yaml",
+      "sha256": "4c61022c27a95d64d93ef4ec00c01278a4502042869011dc16f13d0ef062c2d2"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_scaled_sign_flip_seed44.yaml",
+      "sha256": "8c2da453ffe0ce3e261e04302935641d5efacd7d0e2f442ed3b2970fc6438e54"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_sign_flip_seed43.yaml",
+      "sha256": "8b57af783a5195dbddad84845da4f3824df927e835187f272b93c27b974fdac9"
+    },
+    {
+      "path": "configs/pilot_mk_m6/pilot_mnist_multi_krum_m6_sign_flip_seed44.yaml",
+      "sha256": "9d749a566984a0e6b1d3545e69ff30c80e6a851b89b11f93675ba0d61f7be31d"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_clean_s43.yaml",
+      "sha256": "b4b0d19dc554a5c64b0231eddf7d725ed5b6cb5b38a59a372df82326e2920c57"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_clean_s44.yaml",
+      "sha256": "3c937762b2e75d96fb1714a23620232fbad14af221888b02b470a3eccda23cac"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_clean_s45.yaml",
+      "sha256": "4f3f9706a82c39527257bcb9ae65d9e789278953be963dd5d6e1fc86f46b0e22"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_clean_s46.yaml",
+      "sha256": "729de0a47aceb6ab175cfc1c60740ce003551b99e014a06839454a8160421b2b"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_clean_s47.yaml",
+      "sha256": "5415f8a3bfb2d28aae3674f53d55bc04df0e50800f8a25c4c8a0b936feed48b2"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_labelflip_s43.yaml",
+      "sha256": "0e6d1f6b81a1610e0053a2dd1a4d7d1d53b28a3a9c64ec771ed48f50cc619524"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_labelflip_s44.yaml",
+      "sha256": "1c14f82fc10ca06f310c77ce0906a6311058a9d0110ad2d8ed15e5bcf016d5d8"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_labelflip_s45.yaml",
+      "sha256": "ae5a0c9214d4b4ce25469cb53ad1945732e892857993d280745da5a4685451b6"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_labelflip_s46.yaml",
+      "sha256": "4c2d80f1859328e517864ed4a73767227774ed76c91972fe8ec96a4d072d1bca"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_labelflip_s47.yaml",
+      "sha256": "2991cd091b096790eecaa6f89308d2d70a79494d2bafc7d72733e1333b5e6364"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_scale_s43.yaml",
+      "sha256": "c9acdde412a8dfe4955ac2b8e2f2a808eecc98ddf268431e7da2497288e6368b"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_scale_s44.yaml",
+      "sha256": "9cc4dd84073a84ca041abf2d8eefd65461cdd01f5af70c97fd183bfca5a246a6"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_scale_s45.yaml",
+      "sha256": "9e342958d85ddecdc5a99177a188e077aee3ec1de43c81453c8e9fd4353a5e2e"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_scale_s46.yaml",
+      "sha256": "8f7db590cd6f5bc9866166487bae94ecaa23f81eee31ec7f42caca2f6cfdda6b"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_scale_s47.yaml",
+      "sha256": "7e9362f4de192af8dfa0ad296b3543f5e975b2159c72d7ee1ae479da718d2713"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_signflip_s43.yaml",
+      "sha256": "242b0fdef30faa41d088642b69933e559ce9b152cba3ea9634081bdbe72537ce"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_signflip_s44.yaml",
+      "sha256": "21b27044516fe3e50c518598ce981c295940ff382b83f09862ff4a1d01007149"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_signflip_s45.yaml",
+      "sha256": "a4bdb78bf51bc9ebcb23af77e5250f972e27386ed535c0d59f27df224ecdfa70"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_signflip_s46.yaml",
+      "sha256": "4d0f4639ae573d973a1de2d8a83430705e516102fdb2a53435298457b0001b8d"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_fedavg_signflip_s47.yaml",
+      "sha256": "a89857d556d98c2b713ab1d06b86d895ea2f1245fcfb5e487dea58464b5397c2"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_clean_s43.yaml",
+      "sha256": "f3e4efecf55d9cf17573665d00836739ae56858105c4ed9da90f57ea6b931a3c"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_clean_s44.yaml",
+      "sha256": "debc96e8e9253ddbd23986adb7a68085b807af283a6910ab34bbc9e70446c3b1"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_clean_s45.yaml",
+      "sha256": "436f92c5048c40245177facdbe5479625a40c922290426c5aaeade24fc94e198"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_clean_s46.yaml",
+      "sha256": "12b74d024f4c0f7442a1613a876933d1ae5ceb51295c68d93734c45f0497f3f2"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_clean_s47.yaml",
+      "sha256": "8147768ed31bf99a559d3c0a83c79336d8af216bca093324ed15f18f698097ed"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_labelflip_s43.yaml",
+      "sha256": "6ae919fe680621837780d1ef1475bcc6ca75eb64e4c4af2f27e95c4d3b66bb8b"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_labelflip_s44.yaml",
+      "sha256": "78743162e704a915d6bbd95aa5cfd4f450e879986f3e002292b58a5cf81d9f3a"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_labelflip_s45.yaml",
+      "sha256": "c82c5ca096d0e7c6c6e8196a47968e70f46dacbd29a4881bad5ac84a5dd57a97"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_labelflip_s46.yaml",
+      "sha256": "b56567386ab402337765ad3ce926ea2f53e4229dbe012d11cc6399767f362943"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_labelflip_s47.yaml",
+      "sha256": "e1b918edcc956febc616588805b28c74ad34e45c73a122f07d1a6599f2559ef0"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_scale_s43.yaml",
+      "sha256": "0a0786a6bdec60214c6dc89ab2a2dad3d5831a8c69c78e0340904c555e1b8e97"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_scale_s44.yaml",
+      "sha256": "d1c52f5346ec9614732feac0a56d6772400e36868b5496ac61c8a9576e73d0b6"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_scale_s45.yaml",
+      "sha256": "55d418b4a00152c5ec943690870cf19467e68aa9881c1dbc3cebb5c1c467506e"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_scale_s46.yaml",
+      "sha256": "a67b733ad1c69c0a004cf13aa6f726158bfa06f88628d5ffbfcbbbc7d26f3e13"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_scale_s47.yaml",
+      "sha256": "eb56ace03a9f25b1bd58e6d75bbee0bf0dab350c691e38e35c8d080fbc4f7358"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_signflip_s43.yaml",
+      "sha256": "eb2c2f457d78eb5d014a4b48832e4c3856230785e57fc8799ae96226525b9c9c"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_signflip_s44.yaml",
+      "sha256": "1db5a633bdbd750e2cf08b1dac254e65d923148ba1c589e79ea99007712fd4aa"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_signflip_s45.yaml",
+      "sha256": "cf16dfd1272e85bc697ee8d8c654aead804206ea8b07dc870c245ae37070ecad"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_signflip_s46.yaml",
+      "sha256": "1c0e6a994232dbe0cd4345cdaa435ad24fc7781e4bc758a31c89545da1533da9"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_krum_signflip_s47.yaml",
+      "sha256": "e746678f2b3629ed3c29d913641100e1ef5fd6b3366de1b7ab529b2c01253b65"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_clean_s43.yaml",
+      "sha256": "0be40c03d8b7691f4a275647997fd89773b79c85f395383bb7c362900e4ea50f"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_clean_s44.yaml",
+      "sha256": "4dc202615910d2ecb5d941d3ec07a7b864f822ef4d6f25086d50ac58aee37fe3"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_clean_s45.yaml",
+      "sha256": "f21bb141670bcffe70727372fed7e6ef4e54fbac5e629d3a9a9d8302311b3c8e"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_clean_s46.yaml",
+      "sha256": "4195b538228132e458bc9aabb0a82de621aba8519323756a6a21982810637fd7"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_clean_s47.yaml",
+      "sha256": "65ee9a7e0fd83ca4d96d5539f0b0f874ea92fa718fa8cca7b08c376cd11acad9"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_labelflip_s43.yaml",
+      "sha256": "2081b86e00b340ada36c7c40bd44ed6b7c82e02b2d8a04ae25b7f47975397e0b"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_labelflip_s44.yaml",
+      "sha256": "bc52a7e1953f285ff70f8e5d49f25d4d49d8c8339e4cc1cb5f1af27fbe1c7dba"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_labelflip_s45.yaml",
+      "sha256": "e7bb8e3bc56c3bf606458113e5de1ebb480ab308fdca3fefeea8034954331cc5"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_labelflip_s46.yaml",
+      "sha256": "cec23e098ffd21c14e078028e7f7b7e459a29656fa4c34f6ccee2c78653172a7"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_labelflip_s47.yaml",
+      "sha256": "0efcf3202ae6dd3ab52ef313058bdbaf34bec8184b1471d7058f643467a51d0a"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_scale_s43.yaml",
+      "sha256": "0ac1cc1994d87588972c457bd2cd9570f5e2e27f8ca4ca0c31ff05e86c223a0c"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_scale_s44.yaml",
+      "sha256": "2a47269da10cf7a662be404c217d1556b17e2747a4fc04bb856dd2fa0cdf4c7e"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_scale_s45.yaml",
+      "sha256": "97aac8b2be4df45084722274ce0969574400f0e7be3c2ad793829b3f11871eb0"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_scale_s46.yaml",
+      "sha256": "3db0c657bc499277a46ed6c9c67ed30eefb206ac70a4ed1e3b28410b193def36"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_scale_s47.yaml",
+      "sha256": "e6fe12cb686046311ea5d094c9c0cca37155d2fd53c80c0ddb807a9d653e12c7"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_signflip_s43.yaml",
+      "sha256": "2bea3b9c13bcca1000e47e5e1ef0a631fc3bb8c44e49fffe9066401541614a89"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_signflip_s44.yaml",
+      "sha256": "99f9faa2edc9ffae891adbb133467ff27e2bb5f05cf024749191e26f0d182549"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_signflip_s45.yaml",
+      "sha256": "0f30de7cb89fab423203b9465cd5bd7abc41b6aa45901225e0e8ac5dd64414fa"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_signflip_s46.yaml",
+      "sha256": "78d54903143b87dcf8d24b8d91cd606c9a32f3eff1d419d08a48950dac31032d"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid/v2_iid_multi_krum_signflip_s47.yaml",
+      "sha256": "fe912b42c9e57ff91bb9f4bf19e46c0ae4342c8fb26cec4f6f31b5f4d010d764"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_clean_s48.yaml",
+      "sha256": "adda17e9b330d2ae849b2697eefeb96b5a8a6b61676f669bf01a44128ff3b230"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_clean_s49.yaml",
+      "sha256": "e263995ff3b8087b6ab0f180bf1d69dc606d52db30faecd58153acd90f6ff947"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_clean_s50.yaml",
+      "sha256": "6828205cbd1e1dd8fac5dac485934dfb03482a0fa27c9ae2b940833fe749e992"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_clean_s51.yaml",
+      "sha256": "886c04c1430c4ffdb8ce8dca3d4e32c86e79d66f3f01b09fc203e7a05fdfbc61"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_clean_s52.yaml",
+      "sha256": "f0e3beb21d4cb031babfda1ac5b41bc394302e77c7367ee736e75360b8c24bdb"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_labelflip_s48.yaml",
+      "sha256": "cb9b54ba05ea9efab080008159f7d39447a4a6ddc0b45dceb6a552304d0e1d3f"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_labelflip_s49.yaml",
+      "sha256": "afeb63a244b5f433e860146a439a8babca20f86e8da225b4b168d7429f4f7610"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_labelflip_s50.yaml",
+      "sha256": "1e9d5ccd0d070909bf62ae74e5af144a22f417af833e07713936d962db89f12e"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_labelflip_s51.yaml",
+      "sha256": "eee580d0e1b4f1deb579fd4f49bec2091e0526a1e49eb6683f146b7ba14cad34"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_labelflip_s52.yaml",
+      "sha256": "7d62b95d3cf6c4fc6d093b3e9aa4bf5238d1837a78b2bb87b90535cf27bb364e"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_scale_s48.yaml",
+      "sha256": "07ec212f4570f44367d54908334e41c17d5ad4165bbbf1fb16f6ad2ce65b8fba"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_scale_s49.yaml",
+      "sha256": "de8ed55568099db42b58f4ce4361bfdf39dccf57a42c28b9bab170dcd9d38dcd"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_scale_s50.yaml",
+      "sha256": "02ab127e4b832bf9d52e630f4135f33809c48c7bfc31787a53416a8abc5c5fbb"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_scale_s51.yaml",
+      "sha256": "b53f6ae3172749ebe85ba810357bf8a47f8850ff81701d0faede382dfff87e6f"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_scale_s52.yaml",
+      "sha256": "2a25b34fb310f60ec5429085a558dd847e91c584717a53e191b27865e1976281"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_signflip_s48.yaml",
+      "sha256": "677bde83b2e502ac4de76ab26d15a44af455a863c3789afc83145f962d6fb8c6"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_signflip_s49.yaml",
+      "sha256": "fc4f15b99149a9429c1a54b4ff873db7c183dd35634af69c66ff1c0b6b8640c3"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_signflip_s50.yaml",
+      "sha256": "8ff4a48b6f3f1bdc0f2bc41fb4a15cdeb754df75498964305583d6c336589a44"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_signflip_s51.yaml",
+      "sha256": "f9c8e01aedeb148931169c4c33f292d665a9ce4f83d5bd2ae69c06083e2263a2"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_fedavg_signflip_s52.yaml",
+      "sha256": "76abef4c2ef0502441327b481eb738e04c3a2e9eee087a39243ec17cc155fe99"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_clean_s48.yaml",
+      "sha256": "0024d46da4143eb0360c8710125a957a61ed6585aa9dcdf8f38f93cfe5439db9"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_clean_s49.yaml",
+      "sha256": "ace955604ee02f257a5e47cf1187ec9079c1b732ec335f2a3d31129a2befa9dd"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_clean_s50.yaml",
+      "sha256": "2c59ebff0e3c957efb4a96113bb46e4232b87400f03dbae899bffc28f065b256"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_clean_s51.yaml",
+      "sha256": "c67234e5149fe5dc420667e027fc67e492a922180afdeeca73cc17426fba0ca1"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_clean_s52.yaml",
+      "sha256": "bc3844723692dffe241d811241d501cf9a54d684c0ad724718d6b3210ea5f552"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_labelflip_s48.yaml",
+      "sha256": "df57d3ec9e0e6c8114dda940304374726c4b939dd6021610849dd147999564ae"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_labelflip_s49.yaml",
+      "sha256": "0dfe94272162192d573a258973331dff01f08eb1e2fe77df4bf78458365cc359"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_labelflip_s50.yaml",
+      "sha256": "a091b601135a56bcdce55f9f8544c2428597697a6d6575ee6e13bead825dec97"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_labelflip_s51.yaml",
+      "sha256": "0b71244aaa09abac4cccec4e97add2ca8b617296da6c31dec85f0ff29af1b388"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_labelflip_s52.yaml",
+      "sha256": "db9cf5bc345650f99187d42fc364361a83ab911e73e30d874f5ecc76d7048118"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_scale_s48.yaml",
+      "sha256": "81ab5a9699b7a938e2d8317f4b5e78f6d2c0653bbc54ad96bd27284da1448eb0"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_scale_s49.yaml",
+      "sha256": "47ea30388b70b6e5b73e35a493d5c20be00f166756b27cc397d49d5576e7bab5"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_scale_s50.yaml",
+      "sha256": "19cdea6b55d1d46d54248e731ae2bc2feb9371601e779765dfb5aa28970c35aa"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_scale_s51.yaml",
+      "sha256": "2bf56aae109d1a037e81c79a19afbf50eeaed8f10a1b13d1cfdcae626671b7e5"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_scale_s52.yaml",
+      "sha256": "d74a8637321383fdb73d6ffd0b0e9fadfe57b1e1df619bd7984bc6d2c7ce8cfa"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_signflip_s48.yaml",
+      "sha256": "6ec8d9a88f9e9bd63887248d004e4bf526d2d7a48891a6b6592bf914c0cb75c3"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_signflip_s49.yaml",
+      "sha256": "db4e011443cb1184cf0c0c8581c6031b6ce72c3fbfdeb3cf5c77090d62ee6a80"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_signflip_s50.yaml",
+      "sha256": "9ffd1987dcd2f000a476ddab319f6d60ed016517e49a7e43754745a9fcc18cf7"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_signflip_s51.yaml",
+      "sha256": "378fa54dd013ea91aee6b1f22423a5f8a5149b6d3b494afe615dcfdae92f9265"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_krum_signflip_s52.yaml",
+      "sha256": "3e469d059188b70bdd573d27b70a1be2d62a7cdb6f0bb111a1f3883a7b18f961"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_clean_s48.yaml",
+      "sha256": "bc3be1377bc063d3c34e7d38836c69bafdd427b8d7d778c27c36ae258e45ab47"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_clean_s49.yaml",
+      "sha256": "e232a7a5486461195602ff2d0bac3ba26582ce4a5d421974e7f7c7eecb12b0f6"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_clean_s50.yaml",
+      "sha256": "93778f2ef3518bad4dc0815711c30faed60fbcca860c39663c90f2391c135638"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_clean_s51.yaml",
+      "sha256": "9a1379c3fa8aa9b39f30240678395cedad301c6e0fa6901c34775622c64021eb"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_clean_s52.yaml",
+      "sha256": "bcc2f3e59064b61f23ba32eb8183a2ddc7f2d56b1c77ecdfbc7001497889497e"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_labelflip_s48.yaml",
+      "sha256": "ce38cb24b56e89522e1498f06490182655446f33e4f1ab90690922e6907675dc"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_labelflip_s49.yaml",
+      "sha256": "15a677e84c82e231f0b05e7475f8c73d2bc95d3bc8ae5ad564dcc18138c145db"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_labelflip_s50.yaml",
+      "sha256": "a16a00c45dd10ea257b45c2d54de3e262e73e28c94d534636c62e98b1fd69fbc"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_labelflip_s51.yaml",
+      "sha256": "f5d0e3caecb7064bb6bc5394b470f85935812ad49fd16c6cdd7467d0718ec981"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_labelflip_s52.yaml",
+      "sha256": "d754d2d29625febe561f15386cdc57881ab39d4ed1f6be82ed47720800f8c8d5"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_scale_s48.yaml",
+      "sha256": "bd4f08c26180f948e552685d520a7b8c6b35aa30025c77fab53a2cdfe3d8cdf0"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_scale_s49.yaml",
+      "sha256": "085311df0c5bbe6dc4364941e4b8e037d5c859d24087539f9d69326e9042c857"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_scale_s50.yaml",
+      "sha256": "eeddd6a36dea4b8d493a12d5165f95fc10e9333433ff5a8a008e12277bcd4937"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_scale_s51.yaml",
+      "sha256": "b3afbe3cb28333889be85e295929dc8cf346c76f6f1cb8a2d2e1039bff303465"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_scale_s52.yaml",
+      "sha256": "15f5d81677ea204e63184a5ebff5123b625edfeccadc721b9269e8d01433debb"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_signflip_s48.yaml",
+      "sha256": "58cf697a00920b8dd23750ce6ecdc3ada394e614259f313d10ede497428985fa"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_signflip_s49.yaml",
+      "sha256": "9124eecf231ec4ec92d05d78e7b787a308692d4909197f00dd71ec83ca3052e8"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_signflip_s50.yaml",
+      "sha256": "6cd4268cfb537e795fe21e730c2b208a0dd7208d9dc8af1c5dc622dff48f3a1c"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_signflip_s51.yaml",
+      "sha256": "dd007808b45a79db3a6b225d8ab71ecfb4cff0fe11cad5d8d60df9ce545cdb62"
+    },
+    {
+      "path": "configs/protocol_v2/main_iid_ext/v2_iid_multi_krum_signflip_s52.yaml",
+      "sha256": "b712a2ffbc039cc0ebecb0e21c6902eca154598e5ee3089e1ac8760eb7c6a6aa"
+    },
+    {
+      "path": "configs/protocol_v2/manifest.json",
+      "sha256": "ff007966c54eb15635ed750f8c5a2470f4f4367cdeb21d4a0a849a41dd208721"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_clean_s43.yaml",
+      "sha256": "bed4eb8f84c4073341de64e2940021e9801b5acf35bc549c101e3a2ddf4026d9"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_clean_s44.yaml",
+      "sha256": "891d42507e5dffd40c5459922e52e20a01787a176ee117d6fc86a9b010b77659"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_clean_s45.yaml",
+      "sha256": "c9a4d7b0b8f11858742e4fcfd52296d10975cac7ae94cce9f8b18e8c785e47c4"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_clean_s46.yaml",
+      "sha256": "94d495e38309c9d47adb052489595711b5d4f1da0d2297082404ae406d087c3f"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_clean_s47.yaml",
+      "sha256": "ea2814511dc8b139e63b2e227b4050177fc7c0825777abbfbc8f0276943935a0"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_labelflip_s43.yaml",
+      "sha256": "04ef21bde7a880ed46b95081aa0268b0d8b724c011391564e2dcc0e2f3730475"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_labelflip_s44.yaml",
+      "sha256": "dad8ea0e9524531c4a6ea7e2b691dc7cb01fb34e7520c9a63b0056113b383f4a"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_labelflip_s45.yaml",
+      "sha256": "b9e89bce4b6a8c691e60325866e4c9b84842cfcfa5f2e1495605a31dca9102e3"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_labelflip_s46.yaml",
+      "sha256": "572cd32e8b927961a0b1dc199c64a2690e7c1d5980d1c9284f6af94730a1a435"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_labelflip_s47.yaml",
+      "sha256": "05fb222b2c7d6a142634ac97cb48e0dc2cbdc807f1476c32f6a7027da248a544"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_scale_s43.yaml",
+      "sha256": "86bbb199644de6e8b6e15129273a394e8cd1ec5b24eb0cc724a32408f7ee2b53"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_scale_s44.yaml",
+      "sha256": "0cd2bd3b95b77b78058d9b44adfb57b01c22e6c83a15807f8dbf4e97d2e31e86"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_scale_s45.yaml",
+      "sha256": "1ed93bb3081a1b0659ea521d75f86ee15c6eca16a810c9ce05ebc56007921290"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_scale_s46.yaml",
+      "sha256": "bd0d014ab3aa00e70ca302242abc3ff4f3e63c2ca5aef1ccecebc692dda499de"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_scale_s47.yaml",
+      "sha256": "091582f8aebaea3eabe877c7afd24f481e4aaa6e322a637504d16bf4e1a9ba3d"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_signflip_s43.yaml",
+      "sha256": "83a7600e61a1dd13138440d1710ff5a44cd011d1743adf0825fb7256beb77f06"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_signflip_s44.yaml",
+      "sha256": "5c4ca7772501a7e6e46ad864d930c1ba3cb9dad740e90790468b05eba3eb901e"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_signflip_s45.yaml",
+      "sha256": "25d16c13c360596d812fb776c0288d7d7bcaf7eeae240c7b7028e8a13c27d97a"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_signflip_s46.yaml",
+      "sha256": "c9ea6a71931a4951b5b1123053d8fc4834751e5cd18484e685a9d4bf1e847c66"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_fedavg_signflip_s47.yaml",
+      "sha256": "1859b2455221572a0b75be6e1a18af1ef8535ff7f45104992729e3015fccf9a9"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_clean_s43.yaml",
+      "sha256": "08c7c101fd7b29a5312d8c7b5457806c1805b8836110619ac0d6d140f7162e86"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_clean_s44.yaml",
+      "sha256": "2dfad76bc1d76d5a454635c8ccc96006875be4ea9c02676fee210cf4c136b506"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_clean_s45.yaml",
+      "sha256": "d89db397863881b74421fe8fd75b1691b7d4e7f8fe920f0a673e5ad4e4296d09"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_clean_s46.yaml",
+      "sha256": "7e2623fa5db12b17dfee50fc16d90a812d23b9ecfd4234aa7a125c160ac91de5"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_clean_s47.yaml",
+      "sha256": "bb0f78370c1c5e6ca51c9e9be9d8659b383d75b8c8a379ef97d8a155339788c1"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_labelflip_s43.yaml",
+      "sha256": "a5c6af1f8914cde6e54e35fa1dc0fb29afd53b446d92ea983c4391575a87192b"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_labelflip_s44.yaml",
+      "sha256": "4acff4601786cb8f06377f823c76d7a36ad947c633422ed707f213c9a16c0e98"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_labelflip_s45.yaml",
+      "sha256": "63cc1003baa4549c5e7a8ee1df44d50d87ca62e54b169d2f011a62c652d4450f"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_labelflip_s46.yaml",
+      "sha256": "4241c91f9ee1d2c5bb4b80c5a24a174a27b8b179c71d433ab9cf02ff86225195"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_labelflip_s47.yaml",
+      "sha256": "39b110df233d666edf5c968639aaa8c7d5735d411029dd4045b4d552106a4633"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_scale_s43.yaml",
+      "sha256": "567b38ef04e2b2afd3f580adbcc4454be6f8f293bee7e105fd16a5b71c848377"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_scale_s44.yaml",
+      "sha256": "e4ad13b5a82a4d98a238f211b32404c4921e9aebe11cb13e80b9a2d9ba6ac8ea"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_scale_s45.yaml",
+      "sha256": "c282506aa397cdbc18486a2d8fce946e127090cba014ead65600061c6b1e3434"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_scale_s46.yaml",
+      "sha256": "edb72b072a5cb80d08ff117026e9f911dce7f3f3901e067f3ad8dd66998ddf4b"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_scale_s47.yaml",
+      "sha256": "d23ad9ed0e04f7657d634c1fe1f28d7fe74463710ac5303230a831614ea9c504"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_signflip_s43.yaml",
+      "sha256": "e40913bceef17adb3854b167b2c55b435191c7248eea85b03fe8343c8d41299f"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_signflip_s44.yaml",
+      "sha256": "4eee2c4dacc803717d21ee2b4a192e70b4d7a0a005b59ea758d99dc3fed5ceda"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_signflip_s45.yaml",
+      "sha256": "7f7ed6be48dd5877435564a95614b32df45573454ebcd528503cf6a8637d4c12"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_signflip_s46.yaml",
+      "sha256": "3ad13885b06883bd3e54d865402eaba26d52621b0785c5fe2f7a0255e43e1edc"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_krum_signflip_s47.yaml",
+      "sha256": "198234f242257853dfb9c275c95442c625397cafd3d44e5afb91ca0e54bcca77"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_clean_s43.yaml",
+      "sha256": "153283262f1a3ba6e1a9280350ef13030a144522364e3180d2a031c1d6340702"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_clean_s44.yaml",
+      "sha256": "2249f63c324aff9d6e63c6990ca4ab6c942a1c4fc0f339eef7642cae3b515f31"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_clean_s45.yaml",
+      "sha256": "5d94aefb13c685daca2bd79091786a7b2e10e1ef0364ed211bd1697e36a6b1f0"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_clean_s46.yaml",
+      "sha256": "7e6c6f283ec449bbeeaaf994e7df5056209bc3bc8cb8a0c678e7f89efe1dc6cf"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_clean_s47.yaml",
+      "sha256": "ce03ec12db63aa13187d0be9a8ceffce8aeadc90e3003a4bca4396113605a671"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_labelflip_s43.yaml",
+      "sha256": "2bf089554610da2d2a64f151b8d8147fe5e1cd8827c42bf03ce9cf23f8794700"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_labelflip_s44.yaml",
+      "sha256": "65bb6ce9ccc6e04ce0e3a0d41c20ae5454dc2948ae7bc36259d259e80c044823"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_labelflip_s45.yaml",
+      "sha256": "acf2e2593816adb11739488aca4fcd62d9febabed200910867987b9658ac9bb2"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_labelflip_s46.yaml",
+      "sha256": "34d8e5dfb38acf59fa6c782ff542eb54a1fc6b15e81d5d665dcf34763b7f5a9c"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_labelflip_s47.yaml",
+      "sha256": "d4aa1336011a740c3bafe6ff753800319e44d6ed6c1413ca06c680fc40d1f393"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_scale_s43.yaml",
+      "sha256": "c585f828db00f5deec7e7e14305b967bc1657c8b80b8bf2470a216ba9333a29c"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_scale_s44.yaml",
+      "sha256": "09a859eb18735203c69847133867a7b4d8a950a718de8ff1c40728cd4bd05cc0"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_scale_s45.yaml",
+      "sha256": "847ac39c50c82387e9a2251dbcf21ab0f4060bae4ef8e425c9b6b564ba366d24"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_scale_s46.yaml",
+      "sha256": "84d366a8e5d240bcc5c4e66b21745dd3d8d223f0005edead63b90b24208daa79"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_scale_s47.yaml",
+      "sha256": "2c8d1bd45161a616b6605f0e4af8fb3680b1dab39490476adf71d9ecd3baa130"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_signflip_s43.yaml",
+      "sha256": "6f42cc935549f3ac2296bae254336d0a15890eb8da64de0ae3de01f4a22c3004"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_signflip_s44.yaml",
+      "sha256": "c181519afa60ca51d730da33618bffe496a3bb4271522e24cab7c65dade45d65"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_signflip_s45.yaml",
+      "sha256": "6b6b53945b0507252f5e6f8244ac5d9500d16cf8953848746c53db0ac3b430a9"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_signflip_s46.yaml",
+      "sha256": "12ccf26e4a0265499e91f1047e8ddfc13131babce7cfdd9112d0fbf3cfdb0440"
+    },
+    {
+      "path": "configs/protocol_v2/noniid/v2_dir05_multi_krum_signflip_s47.yaml",
+      "sha256": "a9748609734a0cd978e351cdef7099445673d918353093483fcce29f420552eb"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_labelflip_s43_c1.yaml",
+      "sha256": "34dcfbd70a311e5e819f12cb2b17e2ab18626e13de8a85223809adba5207e884"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_labelflip_s43_c2.yaml",
+      "sha256": "307b62aaba94d247a963ebfc4c3aa6ed9a0bcb7b004396209e3831222a24c0a0"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_labelflip_s44_c1.yaml",
+      "sha256": "c1cad01cbd42a880f6d26d2cb62550772f1513741eae504465affadedf6cbe9e"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_labelflip_s44_c2.yaml",
+      "sha256": "a5c0e4a12353c2a90509c330e300f3b51cf56c2ecbd90c9856203170aa8cd987"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_labelflip_s45_c1.yaml",
+      "sha256": "95930bbdb075a4b664244c2d96d7444063f88c5ab2698a7907895d3f4bb6252a"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_labelflip_s45_c2.yaml",
+      "sha256": "abfd3d26689a753e4161c78a7747193ea6e39ca60af5999bc21804b3913fbd20"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_scale_s43_c1.yaml",
+      "sha256": "0af6ca27d17807559dbcfac25bbe7162a522899061bae2239ae7326850e33aca"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_scale_s43_c2.yaml",
+      "sha256": "95417a750591dbec0e26caf05bca3ccd181e7ccb7bada7e7709873f7d7cb166e"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_scale_s44_c1.yaml",
+      "sha256": "51c0ca4c1aaa7cb3e43ca957490093db6c4cce262b1b198a1948f92d0d718647"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_scale_s44_c2.yaml",
+      "sha256": "85582608fa97fcf0f004577764ed226041cec26f4118ea4c5033dc8c962a35a1"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_scale_s45_c1.yaml",
+      "sha256": "73bfb3736ddbe71d8ae9e975448a139ec457539fb0a00e02a3339f3c72b46b9e"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_scale_s45_c2.yaml",
+      "sha256": "be59b9db5d0e6bd656461b1cb57a54de5b5d821c30dc7f205f83e3bfcc2bf478"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_signflip_s43_c1.yaml",
+      "sha256": "392aca9b150b9208c756b647c871bbc047c928a9e5da55002b2c259976636994"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_signflip_s43_c2.yaml",
+      "sha256": "f3f71e6f71f3d91b1bf890848841750d8af02790401c17ed09d18eb8842a1eec"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_signflip_s44_c1.yaml",
+      "sha256": "d3dc407ac520577ef3a43f7a4bfe215dc307b0956db40d245e2b11990552c322"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_signflip_s44_c2.yaml",
+      "sha256": "e86af48c620a8e7caca72e7a529354deb89253d3e909f555b9dfb4b9bd066540"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_signflip_s45_c1.yaml",
+      "sha256": "e4e242d295b311a3413de2d246117bed70f0ba074dae6bae1a504aa4042f351a"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_fedavg_signflip_s45_c2.yaml",
+      "sha256": "c497d1c668203859de60b744bb6eee0b8391e74fd3a24f88453a9b35f7613597"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_labelflip_s43_c1.yaml",
+      "sha256": "f89ae7eafd73115bd05bd74931cf927864062e8e93c71b35ae6f1c6ac8a97f70"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_labelflip_s43_c2.yaml",
+      "sha256": "3687e6a4bf09f908e6d1247325953f2d321b9fe56be92c6c71c96fe6fa11591f"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_labelflip_s44_c1.yaml",
+      "sha256": "09efecb0546ea3a5b5746bb81eb8f01fd94f16d5b30f8ae6e3c695b9016c8630"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_labelflip_s44_c2.yaml",
+      "sha256": "e4477adc1c7c71fbc641d075a0220cbdfc94b8ea2dd46e610634d6a4e68530e1"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_labelflip_s45_c1.yaml",
+      "sha256": "ca78285f429c92f30c95d295f15669cc7f23e83a2cae776e3e2c19e9e4fa1e8b"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_labelflip_s45_c2.yaml",
+      "sha256": "f131e28ab08c2fc49a23a65ecbe114454eaffe04b5b514a8ab49c994c16ce08c"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_scale_s43_c1.yaml",
+      "sha256": "bceecd6ec9f8ede5981d1854e28e9f5cbf9177762306ec9797e9d89aeacddd92"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_scale_s43_c2.yaml",
+      "sha256": "77827256a54a3e0efc8a1884874bd6d5e57b79d864b1ec2925a6531c9e3a5118"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_scale_s44_c1.yaml",
+      "sha256": "d019e005aebc61f18570bab2b684a940ff12a9cf8580231ae7576dd00387a229"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_scale_s44_c2.yaml",
+      "sha256": "75d31a95b61a03469f6884eae5f4351d9b518e700d12ed93da941d55eb223236"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_scale_s45_c1.yaml",
+      "sha256": "b6587efad88dbe4b0accb4dd91a978fbdd2bf9f4ebc470b2254f7385f41c8021"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_scale_s45_c2.yaml",
+      "sha256": "8d7798b11eeb54da97562df90654e717c5208f3283e392f712be91280f3f30dd"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_signflip_s43_c1.yaml",
+      "sha256": "9e4cf9aa17043882d72740a4d60fcedd808478f03dcaffa9ed09824bfad793fe"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_signflip_s43_c2.yaml",
+      "sha256": "b529f772569efd1c35098f92f4e93cb0340666b42006db601f202d2e188ca9b5"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_signflip_s44_c1.yaml",
+      "sha256": "d792e53e1ee94d3e116a392d4cce4febed46c03362d44072f32d2e49de76c95c"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_signflip_s44_c2.yaml",
+      "sha256": "e6e56978e03c52ea44d99f49a2ebecf34a7272b9d94842dd8ba538d9106f7660"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_signflip_s45_c1.yaml",
+      "sha256": "fa559c82207e6ff2f41cfe12a6a206988ae7d24cec6b7b160dbf02a83955eeab"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_krum_signflip_s45_c2.yaml",
+      "sha256": "fb36e26f344ef9cd5e2d895e225a68c7a69c8fc53e936712c5d740bf8adf694e"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_labelflip_s43_c1.yaml",
+      "sha256": "a85337f471b62fdc8aff87328520872db8e2b8905872f5e2d73185fb29547f2f"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_labelflip_s43_c2.yaml",
+      "sha256": "ff078df99cf4c8b545d8af6256ef294f74fa3a2c995b95bd9af451d2dec810b2"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_labelflip_s44_c1.yaml",
+      "sha256": "295a6d54ea4dd066166d103dc8c6ee6adc1330a2017791d903da0524df091d68"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_labelflip_s44_c2.yaml",
+      "sha256": "fe0d4dce060505584f9b61a6e696198b52d62d215418fad3fea5a6dbfc3f8bd3"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_labelflip_s45_c1.yaml",
+      "sha256": "dba7085e12e1ce9a4acc4228c51841094c1f1e49999ab49f6ac9ec3d6a825c5d"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_labelflip_s45_c2.yaml",
+      "sha256": "35ad37c79602491e3724573c80cc46d272a98da2dc4bfe15499ba43e22fbd64f"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_scale_s43_c1.yaml",
+      "sha256": "bc091cca5e3be66a238b4911962d35baf07dd0a640623d5af9da10cdca36c70d"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_scale_s43_c2.yaml",
+      "sha256": "ed13aa7ea24060f12ff7e446e22803cbe24ef02c3b23b0a0d4003f823d220b0a"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_scale_s44_c1.yaml",
+      "sha256": "5bc6878fed59660c60c67536526882fee770b0e599d02f16d1ccd8dfbebce5ef"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_scale_s44_c2.yaml",
+      "sha256": "3638d81a07ef04ad50a7b4c8fa50a7dfa0d4f995bce8c3810e4bb3b36903bcfb"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_scale_s45_c1.yaml",
+      "sha256": "b10260352a6199a25d0ee0ef39f1e0d14690e17c4b0f5839e6f391a0ba77bc9e"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_scale_s45_c2.yaml",
+      "sha256": "02a018038e306d9d15ba551b8c7801d6fbd07715229e991d37a216b72f8cc279"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_signflip_s43_c1.yaml",
+      "sha256": "e2dc5e9c2a004d1367308d2a68d41714d8942ecfa3c2062639a052bbda57fd3d"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_signflip_s43_c2.yaml",
+      "sha256": "3c3bc127b7ea0d09503ff2fffb97cf0fb60f77f7ac1efbea2357b5a6745acf00"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_signflip_s44_c1.yaml",
+      "sha256": "8008e516a463ceea2f3695155aa434c3210a4989ceec1bf1f48391ff988ba335"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_signflip_s44_c2.yaml",
+      "sha256": "e62dd324a66486da49defcdc15b0f0e0a6836ca608595444739ce0adde63d386"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_signflip_s45_c1.yaml",
+      "sha256": "3befd42c4829d7624b299df452609943a9b880d7d8d022a0add6d8630532b888"
+    },
+    {
+      "path": "configs/protocol_v2/pairs/v2_pair_multi_krum_signflip_s45_c2.yaml",
+      "sha256": "f06940b94627cdd1d82e2547953b9d9719c49d5baf77281abfedaa1738e4adc8"
+    },
+    {
+      "path": "configs/protocol_v2/repro/v2_iid_fedavg_labelflip_s44.yaml",
+      "sha256": "56aea2716f8f4db11e1b3625453da6cc6b438b5d0c06e97dbc934e1f7bed9cc2"
+    },
+    {
+      "path": "configs/protocol_v2/repro/v2_iid_multi_krum_scale_s43.yaml",
+      "sha256": "3bee21d7019eb444497ebea3a2a2732ac52f2fee7e8ca9a5437e5082ca384aa1"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_labelflip_mf10_s43.yaml",
+      "sha256": "aa3664ea5ca0f0b6968bc5a1c231489a9f2aecb20b6a6393288fe248e9d502c4"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_labelflip_mf10_s44.yaml",
+      "sha256": "36a60b1ba3a41bb36732102d7a69fac2b65abce2c85634dc4fdf8bb532628b27"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_labelflip_mf10_s45.yaml",
+      "sha256": "9f007617c00a291e8bef438a9f228e02a4c91bdc6071998483c4c5209e73ce47"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_labelflip_mf30_s43.yaml",
+      "sha256": "5d108e634ca794683926f84c95274554d92a306b78d20cdbd98df1e21946e408"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_labelflip_mf30_s44.yaml",
+      "sha256": "dcf28ea47d34754e484f8b2b7b947a7c66f12bb6687ad02eddb202637dc00739"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_labelflip_mf30_s45.yaml",
+      "sha256": "97361a75753b56b62af5950fac416952297b51bae65a516978721e56a625493b"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_scale_mf10_s43.yaml",
+      "sha256": "8a7befce4c253ceecc14e8d8805b3e365601f995eb1afc4cf4822bf0ff4a6beb"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_scale_mf10_s44.yaml",
+      "sha256": "d1e1965521990f88dd952a5bc998b1c28b1c620ec4e146107e47c2f34d0e7c77"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_scale_mf10_s45.yaml",
+      "sha256": "6eae6e4dc9d70d989a9dcdb61218713022d0b72825f1ee0df81cf05984bddab8"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_scale_mf30_s43.yaml",
+      "sha256": "dac18fe5e9c9989ae16de1306f89ecc855ed6a9bf3b13686e9b40a47321022ab"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_scale_mf30_s44.yaml",
+      "sha256": "017ea647cfd848d84aeef73ae62a61955f24e457dc52a8c77487182f7145600f"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_scale_mf30_s45.yaml",
+      "sha256": "fe3f2a9de460cf18f0599a4efdb52f5dc5b6b8011fcfd2e82f1f780578ed1c07"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_signflip_mf10_s43.yaml",
+      "sha256": "05d18e23efa4da466355b7361756f6483a7a7a9d8978bcf12c584b0458fb6eaa"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_signflip_mf10_s44.yaml",
+      "sha256": "1a382598fd9edc774230b185b5fedd16037d57f4d926c27bcd6e7d543279dcf1"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_signflip_mf10_s45.yaml",
+      "sha256": "6bfa620c637437333f190ccddb163b3b8b05803ace5a1535fd51b9168ee12758"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_signflip_mf30_s43.yaml",
+      "sha256": "d56dbcaf626e76b1e2e9ab53685e6c5b7ad47974e528afaf45982a55bd2663dd"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_signflip_mf30_s44.yaml",
+      "sha256": "22dc65222b13709a2e9d7002d48e4b115ec9bf9b09a75f1c164200839256c71d"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_fedavg_signflip_mf30_s45.yaml",
+      "sha256": "6667079b8e68e9321d8232e31f07f75fc3d236957688d191a5c1f25d46759161"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_labelflip_mf10_s43.yaml",
+      "sha256": "3a36db41dd3a035c4d3d44589e6e5a1c0725ea3fb206b2c5e2e0b482c34964cf"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_labelflip_mf10_s44.yaml",
+      "sha256": "a259ce802f72f0aa34f2b2fb933dda58ddb59df6cf93fd0b2b943f33ecc11ac9"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_labelflip_mf10_s45.yaml",
+      "sha256": "c2a7eb918d3695141b9eb28ca470721f98e8217b332e5d32bf130f04f6e1e719"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_labelflip_mf30_s43.yaml",
+      "sha256": "10cc0476de845fd34e80df3ce4772d22f5d2f2506a62937f46e9613bde343a83"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_labelflip_mf30_s44.yaml",
+      "sha256": "12b6e2200ad84ad52e0345c50db996a3ff8fdd4be6fd3df1810e6d140c5eb2bf"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_labelflip_mf30_s45.yaml",
+      "sha256": "d8c95437fe656e890d4afa2a40fad1eb23b87973b2df67a50e604dd28eafa7b4"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_scale_mf10_s43.yaml",
+      "sha256": "01a7fe10586c493fdbcb4a9329e7dd36618105a63cee65101d3b84115ee6b6ee"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_scale_mf10_s44.yaml",
+      "sha256": "58c4206b2522d711761ce355d767dea474f19f5bb9ad9d29ee32796b4ca5100b"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_scale_mf10_s45.yaml",
+      "sha256": "2c78bf09b991b003da84a669ae47914a842013821f29d7dca14d14b9531d6d2e"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_scale_mf30_s43.yaml",
+      "sha256": "e2efc69810fcbf35e405d5f9d46b7560356c4cf117c6993383947b9fd1e5c063"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_scale_mf30_s44.yaml",
+      "sha256": "78936948d6cbb87f95c936b5fa3a6fd0a169872e2d66db790030447b072be3c2"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_scale_mf30_s45.yaml",
+      "sha256": "5631cf2c8b2d1d3c9f02eba8704308266717cb7257eaf3dc2fed391ba1b39831"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_signflip_mf10_s43.yaml",
+      "sha256": "6b7970fc6fd960ae27ccbd70201929d801d76446b8dcff7b1aa61b5c119be4ee"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_signflip_mf10_s44.yaml",
+      "sha256": "178f14ff84153cd209e13e4c6b4d2f65c2a6d87ee6c5bd8beaf43ae836dba5f4"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_signflip_mf10_s45.yaml",
+      "sha256": "40b73cea1bbebc19d766e3267fcb1ddaa4e2cf0e09b73454ae8e0dd351626992"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_signflip_mf30_s43.yaml",
+      "sha256": "a7db72ed42d68114a35ced29695ff9eac744282ab02bf4137373f990e30adb5e"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_signflip_mf30_s44.yaml",
+      "sha256": "1c085426d256f7b046fff65f69b4ae2e7c2d4c51ed3b91a6a5bb1105df3ec75d"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_krum_signflip_mf30_s45.yaml",
+      "sha256": "1b7318e4dd3512ab5ef735e03c57d7d85b5142e8bf203ad0fd1da5173d7205ce"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_labelflip_mf10_s43.yaml",
+      "sha256": "4d677a0ddf535c6c885a8c1494e2b83d37c5cdeefbedfc44cee06e88de30514f"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_labelflip_mf10_s44.yaml",
+      "sha256": "667c07cbd357bcd53be3bf6f4da5885edbe158d7270037afffef21096ad879a0"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_labelflip_mf10_s45.yaml",
+      "sha256": "b8f8262fcddf764ee6b4dbd688d1dc3da71595bc08b116c66bd2b35d10600e74"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_labelflip_mf30_s43.yaml",
+      "sha256": "c394f4fe846b27c25e559aab00ca72112f0a18c3cce9fa63fa3fe051be56eeee"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_labelflip_mf30_s44.yaml",
+      "sha256": "aaa028c7b43fc75f30a1aca9fc69cbf35b528c3b59bb21c1ee8ff4ebf2296a43"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_labelflip_mf30_s45.yaml",
+      "sha256": "591eb53c95c4484e83781845b56cc6f42f62896a0737d9b05d2f7f66c7d4d2fe"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_scale_mf10_s43.yaml",
+      "sha256": "911249bed939b2919751cba55f82d29aca57f946701c6e38dc216c73100f0478"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_scale_mf10_s44.yaml",
+      "sha256": "a7b16cf9a3d5871db61335084e27efd2315cfac1cca18086550de5a186561b71"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_scale_mf10_s45.yaml",
+      "sha256": "9f3fa68bfb0645d045b7832b17017d8b0ddcf697f094f5409ea2d2b707a7f5ad"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_scale_mf30_s43.yaml",
+      "sha256": "e21602940c2dbacc5fec085871b7f35115e82d76a559d31c0cf608ea709bedb6"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_scale_mf30_s44.yaml",
+      "sha256": "cec90e1b55272c3e7e787331436f528bba3b90fb82738bef8b18e60dfbb9ec55"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_scale_mf30_s45.yaml",
+      "sha256": "1fa5e04077b41eecdf395530b95c33e03505158438fac044897c6fb16ded8fdb"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_signflip_mf10_s43.yaml",
+      "sha256": "a2a6be13f512a7c93c547c01a1b801f3fb0541da40ee117b3c3087475bedce37"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_signflip_mf10_s44.yaml",
+      "sha256": "db20a8a5805e130e9190293ad65fb21ab46e9ca4890834681c6b2599b02270ba"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_signflip_mf10_s45.yaml",
+      "sha256": "84406e77dee477bbe58bff12da6867dcc31a38ac71b1d959a5846ab341f4dd37"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_signflip_mf30_s43.yaml",
+      "sha256": "25b6fb7a40e38e5b8dc84bf076c4117d23e7ef0ba52d1fa657b5f792533fb7af"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_signflip_mf30_s44.yaml",
+      "sha256": "ada29ff9951c18b3fc010d647bab95722f7470808bff9abc1dd3ed46cd6bc746"
+    },
+    {
+      "path": "configs/protocol_v2/sens_fraction/v2_iid_multi_krum_signflip_mf30_s45.yaml",
+      "sha256": "8413898700334b2b3853475c8f5f2dcf55a53b5f13614fd10b221b63ff91c4af"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_clean_s43.yaml",
+      "sha256": "4fdee8a069b92974522d501e13cf81aefd9fff0699adf9a364498f532cf11075"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_clean_s44.yaml",
+      "sha256": "44a381ec22bcc98b65f09a8daa37d452ef45288730775604c7fbfc0858afe159"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_clean_s45.yaml",
+      "sha256": "50513f4800608ef1adf0811d7c8dfbfac21b57ce003d92a673b8bbc2ade97a8d"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_labelflip_s43.yaml",
+      "sha256": "3205f458c5a7a8fbd2848e9a2307548c58c602dc363c8b20fe0eb5d90cfbb1d3"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_labelflip_s44.yaml",
+      "sha256": "d86c63b2c66ffa1d6c36e4cf3f5d7080c8ed6c627a6e5fbc0a746809366a34ec"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_labelflip_s45.yaml",
+      "sha256": "ea03398904ce30e0dcd2c39e4110aca6d8d880dc48e6ab8c6bef1021ba2953d0"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_scale_s43.yaml",
+      "sha256": "8bec26f94e9c98911fa74fd27703c069782c80873ffdfb94e85fd4ba4d9f9f09"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_scale_s44.yaml",
+      "sha256": "6cc9a14763bf0249fdf31c76fa7359fb890f55b77b014fc47ad0b1670f04c0ee"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_scale_s45.yaml",
+      "sha256": "de046348bf6a0c970843cb6a672b46b7520d08ff1cd011f155ea96c48e54a7a8"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_signflip_s43.yaml",
+      "sha256": "76cb3890ff1d953bffea1caaf6bdcbf64566b95f6d16f150cd5a0615d14979b1"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_signflip_s44.yaml",
+      "sha256": "3683c7939c21481ec4935114f4ba1355b50a5c83b5b8f5e4fcfbdce49814f48f"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m2_signflip_s45.yaml",
+      "sha256": "969ae0acd63c70611706a448fd7446d932ad6bfd2778b476ea6f1c53b72fecbd"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_clean_s43.yaml",
+      "sha256": "b68d46fc9ad25d414d16c0d7db3e013e7e49ef792699205c2b162bb8ef1fdb94"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_clean_s44.yaml",
+      "sha256": "95e1052c85088ee109eed402cf09dd14fbcb7ad9dd8b2071bca5b84c6626d8e6"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_clean_s45.yaml",
+      "sha256": "d6078f790871b8d20b8c7c68e92230c48953a76d7bae48c5fd6fcead3dcb80b4"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_labelflip_s43.yaml",
+      "sha256": "5ae3ce68a612bfab0e5c672de5841b70c0729a2a6e9a56a76d311a7f6024b5fb"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_labelflip_s44.yaml",
+      "sha256": "477fbfd8bfde08d03d409a8bd30aee42212b0d7950bf3389553fe69470a3f465"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_labelflip_s45.yaml",
+      "sha256": "b486fc8180d5d40ef1ce99d7a5c8d13fdfd516165a589b15256256d4e2b4960e"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_scale_s43.yaml",
+      "sha256": "c079e7762e8cd7401eaff294422f4709cae57ba48e4f808563d3285f05860a71"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_scale_s44.yaml",
+      "sha256": "e720021f70b007f71dc4d162bd29cc10d0bbf001c421e29cedda611432feff41"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_scale_s45.yaml",
+      "sha256": "2a6936601aad9a8eb519a6794d24588cc83ed7226ae1da320341aaa07d833fe5"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_signflip_s43.yaml",
+      "sha256": "b520597ddab6d87404d84ff4b12f8a730fc2c18469c0220a0cd608e9f6694684"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_signflip_s44.yaml",
+      "sha256": "a427ae3221ef9012a98236915d2e511dfc471cb5360a3c81a3bc4b13097e054a"
+    },
+    {
+      "path": "configs/protocol_v2/sens_m/v2_iid_multi_krum_m4_signflip_s45.yaml",
+      "sha256": "c493f28b8695cb958358f8b93f9fdeddfa2de3b007b101fc91ee9ff8bdc37662"
+    },
+    {
+      "path": "data/README.md",
+      "sha256": "4984429f5cea4604861c9ff1c2b84ffddd8efd99320b99613bbea02f92c1eb3c"
+    },
+    {
+      "path": "docs/UI_GUIDE.md",
+      "sha256": "5c5c6a3f51e09fdc0eaba6e1a73d2044310c89c89e60b95772d9cdeb0c1c1fca"
+    },
+    {
+      "path": "experiments/README.md",
+      "sha256": "5cbb129f31679adfdc2868e9ae4d508ee1f16e2c15d50277b120342477f83771"
+    },
+    {
+      "path": "frontend/index.html",
+      "sha256": "37a83fad99f4ea60343834bf2e7f968059d947ee885ab1fe03871b34c7d06a39"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "sha256": "7bdd3929b715fca264ebaae699fface60cfdabebc261cb228c14e17792177f35"
+    },
+    {
+      "path": "frontend/package.json",
+      "sha256": "f46623be2889c745cd2ffbe20170b6a8742899f21c566d6d70963bd4e37e6e83"
+    },
+    {
+      "path": "frontend/src/App.tsx",
+      "sha256": "82dd4073919248a08fba7ccbf96b8cf134e441baccbbbf5b42a0868106899e53"
+    },
+    {
+      "path": "frontend/src/components.tsx",
+      "sha256": "61a284becd2439bddf8942e3635d7d9aa4123c9aa731c1b49eedd1a3d2838186"
+    },
+    {
+      "path": "frontend/src/lib.ts",
+      "sha256": "4e30d48c024ccc8e99b2eb8d2684df8e65abd6c3953ccb0fb6b7f7114f81554c"
+    },
+    {
+      "path": "frontend/src/main.tsx",
+      "sha256": "26210b6a01ea35ab17cc467c59d16c11176e15725301c0bcc5a767b6ce03c2e4"
+    },
+    {
+      "path": "frontend/src/pages/ArchitecturePage.tsx",
+      "sha256": "c2c64c215f59447c078d4bc15081c817e3642afb2965e13fdc883122802c0131"
+    },
+    {
+      "path": "frontend/src/pages/AttackPage.tsx",
+      "sha256": "1b828883d63c430d2e81b2973138d39bfc91a17b8bdc00c48185a71a70fb7436"
+    },
+    {
+      "path": "frontend/src/pages/ComparisonPage.tsx",
+      "sha256": "71353533f5a08423d46df57f43adeafdfcfee574675899977e60a636b188c3c9"
+    },
+    {
+      "path": "frontend/src/pages/ConfigurationPage.tsx",
+      "sha256": "e4003be7d9e353708de3e43ee3d2a0c204eefd5474aef4839cf0476943a942b1"
+    },
+    {
+      "path": "frontend/src/pages/DocumentationPage.tsx",
+      "sha256": "3cf5ba4ae715f84e0c42eba4a6acd856c1908d59ad2752beef8d1e194df9f8ee"
+    },
+    {
+      "path": "frontend/src/pages/OverviewPage.tsx",
+      "sha256": "da6e1ecb4a42ac4af25733537655ca10a9f59bd0e4fe08184de8caf615ff2b58"
+    },
+    {
+      "path": "frontend/src/pages/ProvenancePage.tsx",
+      "sha256": "e0cf0cef310a8c745e56bae5fdbed06ed05df602e28e05b302cea024610d3095"
+    },
+    {
+      "path": "frontend/src/pages/ResultsPage.tsx",
+      "sha256": "00d8577e95cd645f7ffe0fdf9c0459878e46177a2dec8f1fafa3b4f1fca159ea"
+    },
+    {
+      "path": "frontend/src/pages/SimulationPage.tsx",
+      "sha256": "14da9d9971362e47f1589793481b2ca6de0db1443da9e4ed17dbdae898de5d34"
+    },
+    {
+      "path": "frontend/src/routes.ts",
+      "sha256": "c14f2f406ba4e8865c7ca4bf4978198f48ca8851dd95c461906b6c3814a10094"
+    },
+    {
+      "path": "frontend/src/styles.css",
+      "sha256": "168ee57d0c1039774cd89710b90dfad8c6b98052ce48e4c8ef9c84c526108578"
+    },
+    {
+      "path": "frontend/src/vite-env.d.ts",
+      "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+    },
+    {
+      "path": "frontend/tsconfig.json",
+      "sha256": "b6d5d5044392331b0f29e15fe09e72c5df3f8f5346cc01505529533e126b2671"
+    },
+    {
+      "path": "frontend/vite.config.ts",
+      "sha256": "529b04382bef593ee7f38a3725bcdba0ee01ec6498edbf91e13bc11386fed63b"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "0af6dc4fd0f192728cf0b13c42fc52de4f93787cfe6dc6262c5e89b970ded2fd"
+    },
+    {
+      "path": "reports/90_PERCENT_COMPLETION_REPORT.md",
+      "sha256": "28242bcc52d1ec01f513ec9b185faab0d6ba334e1054a3891d8a9c3341e7458e"
+    },
+    {
+      "path": "reports/C1_C2_CONFIGURATION_VALIDATION.md",
+      "sha256": "e80f0c1aaa104ecb8edc506528f53a1f5ff98b07cfff9bfdf08c90bb47da0c84"
+    },
+    {
+      "path": "reports/C1_C2_RUNTIME_ARTIFACT_VALIDATION.md",
+      "sha256": "da711ed1adfde322e344a47ad95a725c2dfc95a17bf73cc03b96cd5f10b17318"
+    },
+    {
+      "path": "reports/C1_C2_RUNTIME_INDEPENDENT_AUDIT.md",
+      "sha256": "f542726af09fbe5fdccde018294c5d165a113f3cb1de7bdeea1d3acfa4403e99"
+    },
+    {
+      "path": "reports/COUNTERFACTUAL_INDEPENDENT_AUDIT.md",
+      "sha256": "f1b638a92be718f15eb4b6325faf7bc9047f4970d389ef7814cd6839e622ebaf"
+    },
+    {
+      "path": "reports/COUNTERFACTUAL_INTEGRATION_REPORT.md",
+      "sha256": "90be2368b8740216588f6c7a591ae45378e90bcd38973731fc8f3c54f97b6535"
+    },
+    {
+      "path": "reports/COUNTERFACTUAL_REMEDIATION_PLAN.md",
+      "sha256": "a804e17b242c126a9e9703fbde6e951b4c809c470ed9841204404b75b95fca43"
+    },
+    {
+      "path": "reports/DATASET_SHA256SUMS.txt",
+      "sha256": "fb3d827866a1b173eef4f4f1462b20c77859caf136106f8113e052c563c9425f"
+    },
+    {
+      "path": "reports/FINAL_ACCEPTANCE_REPORT.md",
+      "sha256": "0f96b76f0d70ca53a6967a2e62ddcd19d5d160f661e9605f864589a14e73578d"
+    },
+    {
+      "path": "reports/FINAL_RESEARCH_REPORT.md",
+      "sha256": "5f4e8475e9c9c59bbc9f9a2ee72675b0381a30eb18f99614c25bee0e2978768b"
+    },
+    {
+      "path": "reports/INTERIM_85_PERCENT_REPORT.md",
+      "sha256": "ca3dfd326f8ac95ba65db666b8089a3e462eba102dd66efa3c8da241c146f242"
+    },
+    {
+      "path": "reports/MANUSCRIPT_READINESS.md",
+      "sha256": "8bbc49894c25d1aae00eb6d0821aafa3a0fe50f7a041ab6506bb51a788c0b81c"
+    },
+    {
+      "path": "reports/PHASE1_PHASE2_PROGRESS.md",
+      "sha256": "339b5851a527157c3016d9bd17b48f8a8a9101003cb51850149522ffb6833ae7"
+    },
+    {
+      "path": "reports/PILOT_MK_M6_PRE-RUN_VALIDATION.md",
+      "sha256": "ca9fad03ff1ce31f63e2ad33fcfcb2fe230747517e51c8032ca949e6fc65973c"
+    },
+    {
+      "path": "reports/PILOT_RECONCILIATION.md",
+      "sha256": "d4fe4db2af174f674c7127951bddd87932d155696486ed0b554565efd8520502"
+    },
+    {
+      "path": "reports/PROJECT_BASELINE_AUDIT.md",
+      "sha256": "1af153a4fe092389347a76ae56981fcb3a40eb0d4716dd054bf9fb516db62fa5"
+    },
+    {
+      "path": "reports/README.md",
+      "sha256": "4227cfa0616cfb348385c9dd33713c70333d9f0d04d606c15766f8640f5c36d7"
+    },
+    {
+      "path": "reports/STAGED_EXPERIMENT_PLAN.md",
+      "sha256": "31ba8af687c35e6fc31f55c7b2368cf3a8b54df62c5af2e39775ae55686d3643"
+    },
+    {
+      "path": "reports/STATISTICAL_ANALYSIS.md",
+      "sha256": "2cd3834d0c1d46736fda18c01209fbfaf2cc0f32f1a51b08dc746db98c09921d"
+    },
+    {
+      "path": "reports/SecureFLResearch_Final_Report.md",
+      "sha256": "aafe1e194a01d7fb9eaf862fc4d30a34cc77479003c620cd8ecbd30bab49b279"
+    },
+    {
+      "path": "reports/TESTING_AND_REPRODUCIBILITY.md",
+      "sha256": "3babbf62de141e582e095c2a35ae24f6c7b67d38c6a5685485d882e488ad9a19"
+    },
+    {
+      "path": "reports/figures/figure_manifest.json",
+      "sha256": "ef68fbab082a534a662c7414a0362a236eb8c0fece4f6581e781ad6f5311bf4d"
+    },
+    {
+      "path": "reports/figures/protocol_v2/figure_manifest.json",
+      "sha256": "1b69160ceceba3925b731f410961ead7a5cdd0a4f34b2c4d420684e114592b37"
+    },
+    {
+      "path": "reports/final_verified_dataset_manifest.json",
+      "sha256": "0430aaedfa4040992a54322085d70dd5f19f84788e30ccb0e01200b57ddc9451"
+    },
+    {
+      "path": "reports/protocol_v2/analysis_overview.json",
+      "sha256": "f796b3448babea922140fa25d68ecbb19fb276f466b1a14427dc69c4259eeac7"
+    },
+    {
+      "path": "requirements.lock.protocol_v2.txt",
+      "sha256": "bdd86454f1265d08605849d0f767b80b4c3b85bcbf9bcf21428275d8e1c2e305"
+    },
+    {
+      "path": "requirements.lock.txt",
+      "sha256": "552a0fa21b1aba7b96d942793b8c0584124d5775f24a90c682e1a62284c5f7e1"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "37b970f634b9f23bf00d6c0e02a8bed55553a02e1089e9f82604bc57102b77af"
+    },
+    {
+      "path": "research/EXPERIMENTAL_PROTOCOL.md",
+      "sha256": "768593d65bfacd4d7ad4bbca05d1ddc4ba9dd8577cb04d7248aa97820ee7555f"
+    },
+    {
+      "path": "research/LITERATURE_REVIEW.md",
+      "sha256": "03429b1e1fb1cb67f2b6996cf54291ce4fe64d505d2ce5f823b24c997e79e6ab"
+    },
+    {
+      "path": "research/MANUSCRIPT.md",
+      "sha256": "4d236457f5b26366a736ddec20770009e4c91c7ac35a75d06e0dc47a41f684fe"
+    },
+    {
+      "path": "research/NOVELTY_ASSESSMENT.md",
+      "sha256": "9386ce0b2cb6cb7538ad685e64af9702ede09441b649a65fbfb4ded072dbf04a"
+    },
+    {
+      "path": "research/REFERENCE_VERIFICATION_2026-12-06.md",
+      "sha256": "f3dbfafb247b3834c2f439eecb3ace42f36045e263cacb99e1b3bee4462b47fc"
+    },
+    {
+      "path": "research/RELATED_WORK.md",
+      "sha256": "2415508e43db43bec66322216d97346a58927ee8cc9cd34307c1ffd3eeea91af"
+    },
+    {
+      "path": "scripts/analyze_all_experiments.py",
+      "sha256": "b9385a92e90cb4fef1252aadb2ef1ec1c6ce710fed30ca529439ac3361efb6d4"
+    },
+    {
+      "path": "scripts/analyze_clean_baselines.py",
+      "sha256": "8d0637784c342df7825ffa719475992c42488983bafa091fe2de02a3dd0afe95"
+    },
+    {
+      "path": "scripts/analyze_protocol_v2.py",
+      "sha256": "cb8b610adfb350e282aabae68b281947d5e3bcb5200c6f79e4319c819215e3f3"
+    },
+    {
+      "path": "scripts/capture_ui_screenshots.sh",
+      "sha256": "f56d75aca23e27f387154e3dd33ca0682fb74d4e5be0af0a80c5925a93c62fd7"
+    },
+    {
+      "path": "scripts/create_dataset_identity.py",
+      "sha256": "e0cc7ccbf821e0524438f9f5b4fb9f58a8fa1c5b6d7f50fb3e14f99c9ac261d7"
+    },
+    {
+      "path": "scripts/create_final_research_figures.py",
+      "sha256": "6c162195844d8965a526b2208e8ab45f81e2842b484ccf8f2e4e20702a8f64cc"
+    },
+    {
+      "path": "scripts/create_source_manifest.py",
+      "sha256": "edb891bc8e7c3db7af28c56b27b3cf2815d70435d37ae0dad8640d7ef9b78853"
+    },
+    {
+      "path": "scripts/diagnose_krum_scores_seeds44_46.py",
+      "sha256": "b9f69c2727a632da94a1374a8e7f4bba3128fe28cc44961f36a71b0edd91f0c9"
+    },
+    {
+      "path": "scripts/diagnose_krum_scores_seeds44_46_recovery.py",
+      "sha256": "22f31d35667d6d398cd318975ae3e4b18725fcbd15e104961ad4079448076b78"
+    },
+    {
+      "path": "scripts/diagnose_seed43_benign_updates.py",
+      "sha256": "3d7eb433548259ba6a487d0888f3ca1552f0b13ae99513fdbba4b35a77d64498"
+    },
+    {
+      "path": "scripts/diagnose_seed43_krum_scores.py",
+      "sha256": "73f58587ff7978e496a64bb28b7184e74eb6a556524add5e939c178c28deded1"
+    },
+    {
+      "path": "scripts/diagnose_seed43_malicious_updates.py",
+      "sha256": "7a478d1594c2f3fe834a5378d6f52ab257d3283fae6eab85157961e7b7fcae30"
+    },
+    {
+      "path": "scripts/generate_pilot_configs.py",
+      "sha256": "215f086d3ecafd26bff9252871b67f909296b3864aec43d5245f6a8934567ffb"
+    },
+    {
+      "path": "scripts/generate_pilot_mk_m6_configs.py",
+      "sha256": "ddbe78182e7cec053edaa5fac22fd3565bde547013043035c1feb461077a55f5"
+    },
+    {
+      "path": "scripts/reproduce_verified_analysis.py",
+      "sha256": "98bc90b838868cf71bf2fe1f6845efaa8903683dd3c719d5962afc98ec0c4f1d"
+    },
+    {
+      "path": "scripts/run_pilot.py",
+      "sha256": "3ff86147d0e69312867ce2b20ca48948c8e8a05052663c56644bc5b0076df100"
+    },
+    {
+      "path": "scripts/run_protocol_v2.py",
+      "sha256": "709da2930363fa8fdb8628f35f0a71a69c6d2faf7097ad97fb9c0d0e337988f0"
+    },
+    {
+      "path": "scripts/run_verified_statistical_analysis.py",
+      "sha256": "0adf8895b40038b347a71847f0a0fdba1a858555c0cc99f1f3123ea606ed01f9"
+    },
+    {
+      "path": "src/securefl/__init__.py",
+      "sha256": "91447944015cec709e8aa7655f7e9d64e1e4508e7023a57fe3746911c0fc6fed"
+    },
+    {
+      "path": "src/securefl/aggregators/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/aggregators/aggregation.py",
+      "sha256": "dcefad8bbba7a39a84741ac4af6ac2a72162cf10f6e6a1a9c634563a12f0230f"
+    },
+    {
+      "path": "src/securefl/api.py",
+      "sha256": "7b51596513fad196cdeac9714eb912c699d64eb709e06d1d1d7cfae597ab8f00"
+    },
+    {
+      "path": "src/securefl/attacks/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/attacks/attacks.py",
+      "sha256": "42fe3762a48783ed7d04dfef7981ee86057599d03328f6f84fddb83090a2512e"
+    },
+    {
+      "path": "src/securefl/cli.py",
+      "sha256": "96b8726608336deab3579e6deb3531d59f9dfc1f4793e0cd7424fcbec2dbb3d0"
+    },
+    {
+      "path": "src/securefl/clients/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/clients/models.py",
+      "sha256": "5ce5efab79e7667ac4234965cadc4f4eaac612c9244e848ac7120504f23f14af"
+    },
+    {
+      "path": "src/securefl/clients/train.py",
+      "sha256": "39c94f008cb970f92eab0591d1ba06965c70f8c3d95600a96814f6d5b65a4ff8"
+    },
+    {
+      "path": "src/securefl/counterfactual.py",
+      "sha256": "2eca207498fe9a7f3292be4e2d4b9afec5482d369fecc4f4619a835faf8fa04c"
+    },
+    {
+      "path": "src/securefl/counterfactual_pair.py",
+      "sha256": "0a481cd8ca7e296f24de6b91134dc95b12ae40da3eaff3779b884dca9074a545"
+    },
+    {
+      "path": "src/securefl/data/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/data/datasets.py",
+      "sha256": "bde3c4661e2c9116620ec82136220b15419716fe4a6a350a086577e7599139cd"
+    },
+    {
+      "path": "src/securefl/data/partition.py",
+      "sha256": "231fa4cf87ca7a69bbf923303516024a7b2846e976b61a07e095588f7a2a1762"
+    },
+    {
+      "path": "src/securefl/data/splits.py",
+      "sha256": "295a3c5c62742e6c293a18d8603d2abad0c9dfafe1c7a94a455f20d44e48409d"
+    },
+    {
+      "path": "src/securefl/evaluation/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/evaluation/metrics.py",
+      "sha256": "648f4eb3d66a0209a49d60bdf06d60031acf1a8bbab30bb70e60ff36f78a464b"
+    },
+    {
+      "path": "src/securefl/provenance.py",
+      "sha256": "1a19d9c48334244241d9db378dac3af493324f217a74121e7f0935025bd0a4d2"
+    },
+    {
+      "path": "src/securefl/server/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/securefl/server/simulation.py",
+      "sha256": "271a7cbc56b1fbff9875cdaf37f252da2261b82918dd06d62eda301899c8159d"
+    },
+    {
+      "path": "src/securefl/utils.py",
+      "sha256": "1494fb969db54977bd7626fa813ea3857be6869a119bf978c24fbdcca6c765f9"
+    },
+    {
+      "path": "src/securefl/validation.py",
+      "sha256": "2f7403dd194e689d9ab92bca553ce08ec7d8fc732de044a602161c9a432ae863"
+    },
+    {
+      "path": "tests/test_aggregation.py",
+      "sha256": "ef41d1b8923e7d3ff44c870be3a535050e90700e5faf03953768dfd9b60e3e12"
+    },
+    {
+      "path": "tests/test_analysis_v2.py",
+      "sha256": "ccc7caae3f3e8cf994f2c7cca708d411c24cb9df6ac4470f1655f80b9f0a5c32"
+    },
+    {
+      "path": "tests/test_api.py",
+      "sha256": "6f96f1e1eb23de4d75a5072bae4de10a9bf334b9c57abfbc4aa7eebd7414d5b8"
+    },
+    {
+      "path": "tests/test_api_v2.py",
+      "sha256": "2b7844cebacecf8b6dcf426b0fcce004fd656019bc1744873077fa53fa290985"
+    },
+    {
+      "path": "tests/test_attacks.py",
+      "sha256": "6b8117685dedf6de7389c9b41a6470183b6d82ddbf9407aa31d706e782756f6b"
+    },
+    {
+      "path": "tests/test_counterfactual.py",
+      "sha256": "f72619a7f339313550058c2bb616f8eee27051561599afa70b45b957b6b04aab"
+    },
+    {
+      "path": "tests/test_counterfactual_pair.py",
+      "sha256": "37ad7afa0e7472dcddbc8b1dff7f23641550e8b1649260042078a034842bb561"
+    },
+    {
+      "path": "tests/test_fedavg_weight_validation.py",
+      "sha256": "062da69930f9a71c028cc3abff50f65ae52ff544bbac96cbb97455691ee7ec21"
+    },
+    {
+      "path": "tests/test_krum_feasibility.py",
+      "sha256": "7d48c68207c9723cbf4b41af181858179cd1c0a1242fe69a1395a261112b55c6"
+    },
+    {
+      "path": "tests/test_partition.py",
+      "sha256": "a2a7e760bef01a7a6cc661595d73a671e05354a7e44ab529aa736ae0097207ab"
+    },
+    {
+      "path": "tests/test_protocol_v2_units.py",
+      "sha256": "184af7a454b90befffad9c8fd85cbe1683a44c0fbf14382826cb5db09c086371"
+    },
+    {
+      "path": "tests/test_provenance.py",
+      "sha256": "24149a20ffe2500bf2c64f9c477ffc922abe9014fee3e64472a4cf5c67865d83"
+    },
+    {
+      "path": "tests/test_simulation_integration.py",
+      "sha256": "aa421cdbd6cf9f4be5f23b484013a535e36ae59e9cc260fa7f78f310427968b8"
+    },
+    {
+      "path": "tests/test_validation.py",
+      "sha256": "c957209ff838e4fb840459a9b89d7faf27cfffd54fb674a55ef81226b5156993"
+    }
+  ]
+}
