@@ -528,6 +528,33 @@ def _is_sha256(value: Any) -> bool:
     return isinstance(value, str) and _SHA256_RE.fullmatch(value) is not None
 
 
+def dataset_root_matches(recorded: Any, configured: Any) -> bool:
+    """Return True when a run's recorded absolute dataset root agrees with its config.
+
+    An absolute configured root must equal the recorded root exactly. A relative
+    configured root (the normal case, e.g. ``data/raw``) was resolved against the
+    working directory of the execution, so it must equal the trailing components
+    of the recorded root. This keeps validation independent of where the
+    repository is checked out; dataset byte identity is enforced separately by
+    ``dataset_manifest_sha256``.
+    """
+    if not isinstance(recorded, str) or not recorded or not isinstance(configured, str):
+        return False
+    configured_path = Path(configured)
+    recorded_path = Path(recorded)
+    if configured_path.is_absolute():
+        return recorded_path == configured_path.resolve(strict=False)
+    if not recorded_path.is_absolute():
+        return False
+    relative_parts = [part for part in configured_path.parts if part not in ("", ".")]
+    if not relative_parts or ".." in relative_parts:
+        return recorded_path == configured_path.resolve(strict=False)
+    tail = recorded_path.parts[-len(relative_parts):]
+    if os.name == "nt":
+        return [p.lower() for p in tail] == [p.lower() for p in relative_parts]
+    return list(tail) == relative_parts
+
+
 def _validate_run_artifacts(
     label: str,
     run_dir: Path,
@@ -624,7 +651,7 @@ def _validate_run_artifacts(
         "partition"
     ):
         errors.append(f"{label}: dataset identity does not match persisted configuration")
-    if summary.get("dataset_root") != str(Path(data.get("root", "")).resolve(strict=False)):
+    if not dataset_root_matches(summary.get("dataset_root"), data.get("root", "")):
         errors.append(f"{label}: dataset root does not match persisted configuration")
     if summary.get("model") != config.get("model", {}).get("name"):
         errors.append(f"{label}: model identity does not match persisted configuration")
@@ -1015,7 +1042,7 @@ def _validate_run_artifacts(
         "status_sha256": hashlib.sha256((run_dir / "run_status.json").read_bytes()).hexdigest(),
         "seed": run.get("seed"),
         "dataset": data.get("name"),
-        "dataset_root": str(Path(data.get("root", "")).resolve(strict=False)),
+        "dataset_root": summary.get("dataset_root"),
         "dataset_manifest_sha256": summary.get("dataset_manifest_sha256"),
         "dataset_split_sha256": summary.get("dataset_split_sha256"),
         "source_sha256": summary.get("source_sha256"),
