@@ -1,0 +1,9 @@
+run,status,condition,seed,malicious_clients,f_assumed,m,rounds,multi_krum_accuracy,multi_krum_macro_f1,malicious_selected,selections,source_sha256,source_manifest_verified,historical_fedavg_accuracy,historical_krum_accuracy
+pilot_mnist_multi_krum_m6_identity_seed43,completed,identity,43,4 6,2,6,3,0.896,0.8944019624944672,5,18,a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f,True,0.896,0.8766
+pilot_mnist_multi_krum_m6_identity_seed44,completed,identity,44,1 6,2,6,3,0.8987,0.8970401831138772,2,18,a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f,True,0.9024,0.8898
+pilot_mnist_multi_krum_m6_none_seed43,completed,none,43,,2,6,3,0.896,0.8944019624944672,0,18,a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f,True,0.896,0.8766
+pilot_mnist_multi_krum_m6_none_seed44,completed,none,44,,2,6,3,0.8987,0.8970401831138772,0,18,a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f,True,0.9024,0.8898
+pilot_mnist_multi_krum_m6_scaled_sign_flip_seed43,completed,scaled_sign_flip,43,4 6,2,6,3,0.8995,0.8979822913030631,0,18,a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f,True,0.0136,0.8766
+pilot_mnist_multi_krum_m6_scaled_sign_flip_seed44,completed,scaled_sign_flip,44,1 6,2,6,3,0.8996,0.8979423814105301,0,18,a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f,True,0.0238,0.8882
+pilot_mnist_multi_krum_m6_sign_flip_seed43,completed,sign_flip,43,4 6,2,6,3,0.8995,0.8979822913030631,0,18,a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f,True,0.8718,0.8766
+pilot_mnist_multi_krum_m6_sign_flip_seed44,completed,sign_flip,44,1 6,2,6,3,0.8996,0.8979423814105301,0,18,a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f,True,0.874,0.8882

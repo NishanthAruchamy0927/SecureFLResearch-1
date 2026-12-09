@@ -1,0 +1,185 @@
+{
+  "run_name": "pilot_mnist_multi_krum_m6_scaled_sign_flip_seed43",
+  "seed": 43,
+  "dataset": "mnist",
+  "dataset_root": "D:\\SecureFLResearch-main\\data\\raw",
+  "dataset_manifest_sha256": "57f2b0517acdacf89ab3d34f1acaa00be2e505ed995904773248cf152e8829fc",
+  "dataset_identity": {
+    "acquisition_note": "The local artifact bytes were hashed; the URL used for this local copy was not recorded.",
+    "acquisition_url": null,
+    "artifact_directory": "MNIST",
+    "artifacts": [
+      {
+        "bytes": 7840016,
+        "relative_path": "raw/t10k-images-idx3-ubyte",
+        "sha256": "0fa7898d509279e482958e8ce81c8e77db3f2f8254e26661ceb7762c4d494ce7"
+      },
+      {
+        "bytes": 1648877,
+        "relative_path": "raw/t10k-images-idx3-ubyte.gz",
+        "sha256": "8d422c7b0a1c1c79245a5bcf07fe86e33eeafee792b84584aec276f5a2dbc4e6"
+      },
+      {
+        "bytes": 10008,
+        "relative_path": "raw/t10k-labels-idx1-ubyte",
+        "sha256": "ff7bcfd416de33731a308c3f266cc351222c34898ecbeaf847f06e48f7ec33f2"
+      },
+      {
+        "bytes": 4542,
+        "relative_path": "raw/t10k-labels-idx1-ubyte.gz",
+        "sha256": "f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6"
+      },
+      {
+        "bytes": 47040016,
+        "relative_path": "raw/train-images-idx3-ubyte",
+        "sha256": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db"
+      },
+      {
+        "bytes": 9912422,
+        "relative_path": "raw/train-images-idx3-ubyte.gz",
+        "sha256": "440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609"
+      },
+      {
+        "bytes": 60008,
+        "relative_path": "raw/train-labels-idx1-ubyte",
+        "sha256": "65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5"
+      },
+      {
+        "bytes": 28881,
+        "relative_path": "raw/train-labels-idx1-ubyte.gz",
+        "sha256": "3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c"
+      }
+    ],
+    "dataset": "mnist",
+    "dataset_version": null,
+    "loader": "torchvision.datasets.MNIST",
+    "manifest_type": "SecureFLResearch dataset-byte identity",
+    "official_source_urls": [
+      "https://ossci-datasets.s3.amazonaws.com/mnist/",
+      "http://yann.lecun.com/exdb/mnist/"
+    ],
+    "processing": {
+      "mode": "runtime transform",
+      "processed_artifact_note": "Any local legacy processed-cache files are included in the artifact inventory; no separate hash of transformed in-memory tensors is asserted.",
+      "transform": "torchvision.transforms.Compose(ToTensor, Normalize(mean=(0.1307,), std=(0.3081,)))"
+    },
+    "schema_version": 1,
+    "torchvision_version": "0.29.2",
+    "version_note": "The inspected upstream loader lists IDX resources but no release version."
+  },
+  "dataset_split_sha256": "28d4e7cbd315a69d44ded515d0ec42a2a02f78f577ebe403500a2d9e149299b0",
+  "dataset_split": {
+    "schema_version": 1,
+    "algorithm": "securefl.data.partition.iid_partition/v1",
+    "numpy_version": "2.5.4",
+    "mode": "iid",
+    "seed": 43,
+    "num_clients": 10,
+    "training_samples": 60000,
+    "validation_samples": 0,
+    "dirichlet_alpha": null,
+    "min_samples_per_client": null,
+    "client_sample_counts": {
+      "0": 6000,
+      "1": 6000,
+      "2": 6000,
+      "3": 6000,
+      "4": 6000,
+      "5": 6000,
+      "6": 6000,
+      "7": 6000,
+      "8": 6000,
+      "9": 6000
+    },
+    "assignments_sha256": "28d4e7cbd315a69d44ded515d0ec42a2a02f78f577ebe403500a2d9e149299b0",
+    "test_samples": 10000,
+    "validation_holdout": null,
+    "train_test_boundary": {
+      "training_samples": 60000,
+      "validation_samples": 0,
+      "test_samples": 10000
+    },
+    "source_training_file_samples": 60000,
+    "test_source": "official test file; never partitioned or used for selection"
+  },
+  "partition": "iid",
+  "model": "mnist_cnn",
+  "aggregator": "multi_krum",
+  "malicious_clients": [
+    4,
+    6
+  ],
+  "device": "cpu",
+  "designated_malicious_clients": [
+    4,
+    6
+  ],
+  "removed_client_ids": [],
+  "active_client_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "actual_malicious_fraction": 0.2,
+  "configured_malicious_fraction": 0.2,
+  "designated_malicious_fraction": 0.2,
+  "assumed_byzantine_count": 2,
+  "attack_type": "scaled_sign_flip",
+  "attack_execution": "legacy",
+  "counterfactual_condition": null,
+  "pair_id": null,
+  "counterfactual_diagnostics": null,
+  "shadow_aggregate_hashes": [],
+  "random_stream_scheme": "legacy_global_seed",
+  "execution_id": null,
+  "multi_krum_m": 6,
+  "attack_parameters": {
+    "scale_factor": 10.0,
+    "flip_source": 1,
+    "flip_target": 7,
+    "z": 1.0,
+    "epsilon": 0.1
+  },
+  "training": {
+    "local_epochs": 1,
+    "batch_size": 64,
+    "learning_rate": 0.01,
+    "momentum": 0.0,
+    "mu": 0.01
+  },
+  "final_metrics": {
+    "accuracy": 0.8995,
+    "macro_f1": 0.8979822913030631,
+    "test_loss": 0.3666954022884369,
+    "val_accuracy": null,
+    "val_macro_f1": null,
+    "val_loss": null,
+    "train_loss": 0.4961321741779645,
+    "targeted_flip_rate": 0.0
+  },
+  "round_diagnostics": "round_diagnostics.jsonl",
+  "deterministic_algorithms": true,
+  "cuda_device": null,
+  "clients_per_round": 10,
+  "num_clients": 10,
+  "rounds": 3,
+  "config_sha256": "46ae4a66cf1af47d4348671049609ffc41e4510cc761810fd8714e8994fdc3af",
+  "source_sha256": "a460a7a2b24e13666088e7bd3194bfd846f32e7fcc0004604fd7b4ac621df92f",
+  "source_manifest_sha256": "7652598e7d6492e8a1715ad50989af2369083331a63a9b801b63604e0a0b23dd",
+  "source_revision_sha256": "115e2148d055fe6d6b5d36bacff8bce95f254aa952a9c9965e222800ff1c754d",
+  "source_manifest_schema_version": 1,
+  "source_manifest_verified": true,
+  "started_at_utc": "2026-12-09T16:32:14.214655+00:00",
+  "finished_at_utc": "2026-12-09T16:34:58.648701+00:00",
+  "runtime_seconds": 164.421,
+  "python": "3.12.13 (main, Mar 10 2026, 18:15:39) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch_version": "2.11.0+cu128"
+}

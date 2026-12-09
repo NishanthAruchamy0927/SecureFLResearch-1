@@ -1,6 +1,6 @@
 from fastapi.testclient import TestClient
 
-from securefl.api import app
+from securefl.api import ROOT, app
 
 client = TestClient(app)
 
@@ -92,7 +92,16 @@ def test_experiment_filters_and_multi_krum_metadata_are_returned():
     assert all(item["aggregator"] == "multi_krum" for item in records)
     assert all(item["evidence_class"] == "pilot" for item in records)
     assert all(item["attack"] == "none" for item in records)
-    assert {item["multi_krum_m"] for item in records} == {8}
+    # The historical pilot used m = 8; the m = 6 pilot (configs/pilot_mk_m6) was
+    # executed for release 1.0 and is also pilot evidence.
+    m8 = {item["name"] for item in records if item["multi_krum_m"] == 8}
+    m6 = {item["name"] for item in records if item["multi_krum_m"] == 6}
+    assert {item["multi_krum_m"] for item in records} <= {6, 8}
+    assert m8 == {"pilot_mnist_multi_krum_none_seed43", "pilot_mnist_multi_krum_none_seed44"}
+    if (ROOT / "results_pilot_mk_m6").is_dir():
+        assert m6 == {"pilot_mnist_multi_krum_m6_none_seed43", "pilot_mnist_multi_krum_m6_none_seed44"}
+    else:
+        assert m6 == set()
 
 
 def test_nested_m6_config_is_runnable_but_infeasible_historical_config_is_blocked():
@@ -101,7 +110,13 @@ def test_nested_m6_config_is_runnable_but_infeasible_historical_config_is_blocke
     configs = {item["name"]: item for item in response.json()}
 
     approved = configs["pilot_mk_m6/pilot_mnist_multi_krum_m6_identity_seed43.yaml"]
-    assert approved["runnable"] is True
+    if (ROOT / "results_pilot_mk_m6" / "pilot_mnist_multi_krum_m6_identity_seed43").exists():
+        # Executed for release 1.0: the config is valid, and the only block is
+        # the refusal to overwrite existing evidence.
+        assert approved["runnable"] is False
+        assert approved["validation_error"].startswith("Output already exists; refusing to overwrite")
+    else:
+        assert approved["runnable"] is True
     assert approved["config"]["federation"]["m"] == 6
     assert approved["output_reference"].startswith("results_pilot_mk_m6/")
 
