@@ -19,6 +19,8 @@
 | `AGENT_TOOLS.md` | How the model uses the 12 tools; execution policy, limits, audit |
 | `SECURITY.md` | Security model through Stage 4: secrets, input validation, patient-data guard, injection, cost safety |
 | `STAGE_4_REPORT.md` | What Stage 4 created, tests, API integration status, security checks, integrity |
+| `FRONTEND.md` | Stage 5 web page: data flow, what each part shows, the evidence-quote endpoint, safe rendering of model output, privacy, limits |
+| `STAGE_5_REPORT.md` | What Stage 5 created, tests, end-to-end check, integrity, limitations |
 
 ## Integrity manifest format
 `root`, `git_head`, `hashing` (raw bytes, SHA-256), `excluded_dirs`

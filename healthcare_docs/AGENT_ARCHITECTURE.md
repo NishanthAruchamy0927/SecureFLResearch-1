@@ -123,6 +123,7 @@ No response is ever generated without the LLM.
 | `POST /conversations` | Create a conversation |
 | `GET /conversations/{id}` | Summary and history (text, tool activity, validation) |
 | `GET /conversations/{id}/activity` | All tool activity and token usage |
+| `GET /conversations/{id}/evidence?cite=` | Stage 5: the exact lines behind a citation that a tool returned in this conversation (ledger-checked, read-only sandbox, at most 80 lines, with a file-unchanged check); anything else is `404 evidence_not_found` |
 | `POST /conversations/{id}/reset` | Clear history, evidence ledger and usage |
 | `DELETE /conversations/{id}` | Delete the conversation |
 | `GET /tools`, `POST /tools/{name}` | List tools, or call one directly; works offline |
@@ -147,5 +148,5 @@ Errors always have the form `{"error": {"type": "...", "message": "...", "retry_
 ## 7. Design decisions
 
 - **Hosting the loop ourselves instead of Managed Agents or the SDK tool runner.** The tools read local files read-only, and offline mode is required. Every tool call also needs a permission check, a timeout, audit logging and per-request caps, and a manual loop is the documented pattern for that.
-- **Non-streaming requests.** There is no frontend yet, and output per round is limited to 16k tokens, well inside the SDK's HTTP timeouts. Streaming can be added with the frontend.
+- **Non-streaming requests.** The Stage 5 web page shows an elapsed-time indicator while waiting, and output per round is limited to 16k tokens, well inside the SDK's HTTP timeouts. Streaming can be added with the frontend.
 - **Evidence ids unique per conversation (`K<search>.E<rank>`).** Citations from different searches cannot collide, and every id resolves to one passage, file, line range and SHA-256.

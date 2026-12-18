@@ -13,7 +13,7 @@ import re
 from dataclasses import dataclass, field
 from typing import Any
 
-_FILE_CITE = re.compile(
+FILE_CITE = _FILE_CITE = re.compile(
     r"(?<![\w/.\-])((?:[A-Za-z0-9_\-]+/)*[A-Za-z0-9_\-.]+\.(?:md|csv|json|jsonl|log|bib))"
     r"#L(\d+)(?:\s*-\s*L?(\d+))?")
 _EVIDENCE_ID = re.compile(r"\bK(\d+)\.E(\d+)\b")

@@ -33,7 +33,15 @@ from ..llm.redaction import redact, redact_obj
 from ..rag.untrusted import render_evidence
 from ..tools.base import ToolRegistry, ToolResult
 from .conversations import Conversation, ConversationBusy, ConversationLimit, ConversationStore
-from .evidence import Passage, validate_answer
+
+MAX_QUOTE_LINES = 80
+
+
+class EvidenceNotFound(AgentError):
+    """The citation was not returned by any tool in this conversation."""
+
+    code = "evidence_not_found"
+from .evidence import FILE_CITE, Passage, validate_answer
 from .prompts import FINAL_ROUND_NOTE, PREFETCH_HEADER, PREFETCH_NONE, SYSTEM_PROMPT
 
 KNOWLEDGE_TOOL = "search_knowledge_base"
@@ -129,6 +137,43 @@ class ResearchAgent:
             "max_message_chars": self.cfg.max_message_chars, "max_turns": self.cfg.max_turns,
             "max_tokens_per_conversation": self.cfg.max_tokens_per_conversation},
             "rag_prefetch": self.cfg.rag_prefetch, "tools": sorted(self.auto_tools)}
+
+    def quote_evidence(self, conversation_id: str, citation: str) -> dict[str, Any]:
+        """The exact lines behind a citation that a tool returned in this conversation.
+
+        Only citations recorded in the conversation's ledger can be quoted, so this cannot
+        be used to read arbitrary files; reads go through the read-only sandbox. The file's
+        current SHA-256 is compared with the hash recorded when the tool read it.
+        """
+        conv = self.store.get(conversation_id)
+        citation = (citation or "").strip()[:300]
+        passage = conv.ledger.passages.get(citation)
+        if passage is not None:
+            path, start, end = passage.path, passage.line_start, passage.line_end
+            recorded, kind = passage.source_sha256, "knowledge_passage"
+        else:
+            m = FILE_CITE.fullmatch(citation)
+            if not m:
+                raise EvidenceNotFound(f"{citation!r} is not a citation returned in this "
+                                       "conversation.")
+            path, start = m.group(1), int(m.group(2))
+            end = int(m.group(3) or start)
+            if not conv.ledger.knows_range(path, start, end):
+                raise EvidenceNotFound(f"{citation!r} was not returned by any tool in this "
+                                       "conversation.")
+            recorded, kind = conv.ledger.files.get(path), "file_range"
+        current = self.registry.sandbox.sha256(path)
+        lines = self.registry.sandbox.read_text(path).splitlines()
+        stop = min(end, start + MAX_QUOTE_LINES - 1, len(lines))
+        return {
+            "citation": citation, "kind": kind, "path": path, "lines": [start, stop],
+            "truncated": stop < end,
+            "heading": passage.heading if passage else None,
+            "text": "\n".join(lines[start - 1:stop]),
+            "source_sha256": recorded, "current_sha256": current,
+            "unchanged": recorded is None or recorded == current,
+            "notice": "Quoted from a project file (MNIST research data); not clinical evidence.",
+        }
 
     def chat(self, message: Any, conversation_id: str | None = None) -> dict[str, Any]:
         text = check_message(message, self.cfg.max_message_chars)

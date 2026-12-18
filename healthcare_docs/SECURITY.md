@@ -1,4 +1,4 @@
-# Security model (through Stage 4)
+# Security model (through Stage 5)
 
 ## Assets and boundaries
 
@@ -13,7 +13,7 @@
 
 **Network exposure**
 - Bound to `127.0.0.1:8100` only. Port 8000 (the original backend) is refused.
-- CORS allows only `http://localhost:5174` and `http://127.0.0.1:5174` (the future frontend), with no credentials.
+- CORS allows only `http://localhost:5174` and `http://127.0.0.1:5174` (the Stage 5 web page), with no credentials. The page itself calls the API through its own origin (Vite proxy), so CORS is a second line of defence. Web-page controls (no raw HTML, no image loading, http(s)-only links, CSP, nothing stored in the browser) are described in `FRONTEND.md`. The evidence-quote endpoint only quotes citations already in the conversation's ledger.
 - No authentication layer yet. The service is local-only; add authentication before any non-local exposure.
 
 **Input validation**

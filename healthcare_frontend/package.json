@@ -1,0 +1,31 @@
+{
+  "name": "securefl-agent-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Chat workspace for the SecureFL Research Agent (healthcare extension). Research prototype on MNIST; not a clinical system.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b --pretty",
+    "test": "vitest run",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "6.3.1",
+    "lucide-react": "1.87.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0",
+    "remark-gfm": "4.0.1",
+    "typescript": "7.0.2",
+    "vite": "8.4.1"
+  },
+  "devDependencies": {
+    "@testing-library/react": "16.3.3",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "jsdom": "29.1.1",
+    "vitest": "4.1.12"
+  }
+}

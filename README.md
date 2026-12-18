@@ -17,10 +17,10 @@ An additive, **separate** extension to the SecureFLResearch project
 | 2 | Read-only sandbox, data layer, 11 research tools, audit log | Done (`healthcare_docs/STAGE_2_REPORT.md`, `healthcare_docs/TOOLS.md`) |
 | 3 | RAG knowledge engine: local pinned embeddings, hybrid retrieval, incremental index, tool 12 | Done (`healthcare_docs/STAGE_3_REPORT.md`, `healthcare_docs/RAG_ARCHITECTURE.md`) |
 | 4 | LLM agent: provider interface (Google Gemini by default / Anthropic / offline), controlled tool loop, citation checks, conversations, FastAPI on 8100 | Done (`healthcare_docs/STAGE_4_REPORT.md`, `healthcare_docs/AGENT_ARCHITECTURE.md`) |
-| 5+ | Frontend | Not started; needs approval |
+| 5 | Web page: chat with citation chips and quoted evidence, activity panel, knowledge search, status (React on 5174) | Done (`healthcare_docs/STAGE_5_REPORT.md`, `healthcare_docs/FRONTEND.md`) |
 
-There is **no frontend yet**. The agent API runs on `http://127.0.0.1:8100` (see below). Without an
-Anthropic key it runs offline: the 12 tools and knowledge search work, conversation does not.
+The web page runs on `http://127.0.0.1:5174` and the agent API on `http://127.0.0.1:8100` (see below). Without a
+Gemini key or model the agent runs offline: the 12 tools and knowledge search work, conversation does not.
 The tools can also be called from Python:
 
 ```python
@@ -40,7 +40,7 @@ healthcare_extension/   Python package `securefl_agent` (own venv, own pyproject
   scripts/              verify_original_integrity.py, rag_examples.py, live_smoke_test.py
   var/                  (git-ignored) audit log, embedding model, RAG index
   tests/
-healthcare_frontend/    placeholder; the React app is created in a later stage
+healthcare_frontend/    the web page (React 19 + Vite, port 5174); see healthcare_frontend/README.md
 healthcare_docs/        integrity manifest, architecture report, safety, environment, tools, stage reports
 ```
 
@@ -79,8 +79,18 @@ cd D:\SecureFLResearch-healthcare\healthcare_extension
 ```
 
 Setup, costs and troubleshooting: `healthcare_docs/GEMINI_API_SETUP.md`. All automated tests
-use a mocked Anthropic API; `scripts/live_smoke_test.py` makes one paid call and runs only
+use mocked LLM APIs; `scripts/live_smoke_test.py` makes one real call and runs only
 with `--i-approve-a-paid-api-call`.
+
+## Web page (Stage 5)
+
+```powershell
+# with the agent API running (above), in a second terminal:
+cd D:\SecureFLResearch-healthcare\healthcare_frontend
+npm install        # first time only
+npm run dev        # http://127.0.0.1:5174
+npm test           # mocked API, no Gemini quota
+```
 
 ## Check
 
@@ -92,5 +102,5 @@ cd D:\SecureFLResearch-healthcare\healthcare_extension
 .\.venv\Scripts\python.exe scripts\verify_original_integrity.py --provenance --tests
 ```
 
-Ports: this extension uses **8100** (API) and will use **5174** (frontend). The original project
+Ports: this extension uses **8100** (API) and **5174** (web page). The original project
 keeps 8000 and 5173.

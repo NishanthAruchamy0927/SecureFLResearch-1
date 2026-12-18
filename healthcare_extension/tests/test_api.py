@@ -164,3 +164,46 @@ def test_system_prompt_asks_for_plain_text_math():
     from securefl_agent.agent.prompts import SYSTEM_PROMPT
 
     assert "Do not use LaTeX" in SYSTEM_PROMPT
+
+
+def test_evidence_quotes_only_citations_returned_in_the_conversation(api, real_root):
+    client, _, _ = api(
+        message(tool_use("get_experiment_results", {"run": "v2_iid_fedavg_scale_s43"}, "t1")),
+        message(text("FedAvg under scaling: FINAL_RESULTS.csv#L22.")))
+    cid = client.post("/agent/chat", json={"message": "Run v2_iid_fedavg_scale_s43?"}).json()[
+        "conversation_id"]
+    r = client.get(f"/conversations/{cid}/evidence", params={"cite": "FINAL_RESULTS.csv#L22"})
+    assert r.status_code == 200, r.text
+    body = r.json()
+    expected = (real_root / "FINAL_RESULTS.csv").read_text(encoding="utf-8").splitlines()[21]
+    assert body["text"] == expected and body["lines"] == [22, 22]
+    assert body["kind"] == "file_range" and body["unchanged"] is True
+    # never quoted: a range no tool returned, another file, path tricks, unknown ids
+    for cite in ("FINAL_RESULTS.csv#L999", "README.md#L1", "../.env#L1", "K9.E9",
+                 "src/securefl/server.py#L1"):
+        r = client.get(f"/conversations/{cid}/evidence", params={"cite": cite})
+        assert r.status_code == 404 and r.json()["error"]["type"] == "evidence_not_found", cite
+    r = client.get("/conversations/nope/evidence", params={"cite": "FINAL_RESULTS.csv#L22"})
+    assert r.json()["error"]["type"] == "conversation_not_found"
+
+
+def test_evidence_quotes_knowledge_passage_and_detects_changed_file(api, real_root):
+    import hashlib
+
+    from securefl_agent.agent.evidence import Passage
+
+    client, _, agent = api(message(text("Hello.")))
+    cid = client.post("/agent/chat", json={"message": "hello"}).json()["conversation_id"]
+    path = real_root / "FINAL_RESULTS.csv"
+    digest = hashlib.sha256(path.read_bytes()).hexdigest()
+    ledger = agent.store.get(cid).ledger
+    ledger.add_passage(Passage("K1.E1", "FINAL_RESULTS.csv#L1-L3", "FINAL_RESULTS.csv", 1, 3,
+                               digest, "c1", "header"))
+    body = client.get(f"/conversations/{cid}/evidence", params={"cite": "K1.E1"}).json()
+    assert body["kind"] == "knowledge_passage" and body["heading"] == "header"
+    assert body["text"].splitlines() == path.read_text(encoding="utf-8").splitlines()[:3]
+    assert body["unchanged"] is True
+    ledger.add_passage(Passage("K1.E2", "FINAL_RESULTS.csv#L1", "FINAL_RESULTS.csv", 1, 1,
+                               "0" * 64, "c2", "stale"))
+    stale = client.get(f"/conversations/{cid}/evidence", params={"cite": "K1.E2"}).json()
+    assert stale["unchanged"] is False and stale["current_sha256"] == digest

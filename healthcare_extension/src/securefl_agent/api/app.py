@@ -28,7 +28,7 @@ from ..llm.redaction import install_log_redaction, redact, redact_obj
 MAX_BODY_BYTES = 64 * 1024
 STATUS_BY_CODE = {
     "invalid_request": 400, "invalid_arguments": 422, "patient_data_rejected": 422,
-    "conversation_not_found": 404, "unknown_tool": 404, "conversation_busy": 409,
+    "conversation_not_found": 404, "evidence_not_found": 404, "unknown_tool": 404, "conversation_busy": 409,
     "conversation_limit": 409, "too_many_conversations": 429, "access_denied": 403,
     "data_unavailable": 404, "data_invalid": 422, "index_mismatch": 409, "tool_timeout": 504,
     "request_too_large": 413, "not_found": 404, "method_not_allowed": 405,
@@ -226,6 +226,12 @@ def create_app(settings: Settings | None = None, agent: ResearchAgent | None = N
                     for a in t.get("tool_activity", [])]
         return {"conversation_id": conv.id, "tool_activity": activity,
                 "usage": conv.usage.as_dict()}
+
+    @app.get("/conversations/{conversation_id}/evidence")
+    def conversation_evidence(conversation_id: str,
+                              cite: Annotated[str, Query(min_length=2, max_length=300)]
+                              ) -> dict[str, Any]:
+        return agent.quote_evidence(conversation_id, cite)
 
     @app.post("/conversations/{conversation_id}/reset")
     def reset_conversation(conversation_id: str) -> dict[str, Any]:
