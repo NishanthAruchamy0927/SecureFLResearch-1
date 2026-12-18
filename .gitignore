@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Extension runtime state (index, audit log, conversations)
+healthcare_extension/var/
+
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+
+# Frontend
+healthcare_frontend/node_modules/
+healthcare_frontend/dist/
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db

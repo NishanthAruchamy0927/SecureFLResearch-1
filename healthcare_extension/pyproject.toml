@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "securefl-agent"
+version = "0.0.1"
+description = "SecureFL AI Research Agent: an additive, read-only research assistant for the SecureFLResearch project (research prototype, not a clinical system)"
+requires-python = ">=3.12,<3.13"
+# Stage 2: argument validation. Stage 3: local embeddings (ONNX on CPU) and vectors.
+# Stage 4: the official Anthropic SDK, and FastAPI + uvicorn for the local API (port 8100).
+# The frontend's dependencies are added in a later approved stage.
+dependencies = [
+  "pydantic>=2.7,<3",
+  "onnxruntime>=1.20,<2",
+  "tokenizers>=0.20,<1",
+  "numpy>=2.0,<3",
+  "anthropic>=2.22,<3",
+  "google-genai>=3.11,<4",
+  "fastapi>=0.168,<1",
+  "uvicorn>=0.58,<1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.4", "httpx>=0.28,<1"]  # httpx: FastAPI TestClient
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

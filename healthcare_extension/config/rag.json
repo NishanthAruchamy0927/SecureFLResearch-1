@@ -1,0 +1,39 @@
+{
+  "_comment": "SecureFL RAG configuration. Changing 'embedding_model' or 'chunking' requires an explicit full rebuild (python -m securefl_agent.rag update --rebuild); the index refuses a silent model switch.",
+  "embedding_model": {
+    "provider": "onnx-bge",
+    "name": "BAAI/bge-small-en-v1.5",
+    "license": "MIT",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "base_url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve",
+    "files": {
+      "onnx/model.onnx": {"sha256": "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35", "bytes": 133093490},
+      "tokenizer.json": {"sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66", "bytes": 711396},
+      "1_Pooling/config.json": {"sha256": "d1caf60c96f5fba2157c0c26b76d80818fad6cf0b8eb5e73ec372ff9818eba5c", "bytes": 190}
+    },
+    "dimension": 384,
+    "pooling": "cls",
+    "normalize": true,
+    "max_tokens": 512,
+    "query_instruction": "Represent this sentence for searching relevant passages: ",
+    "batch_size": 16
+  },
+  "chunking": {
+    "chunk_size_chars": 1200,
+    "chunk_overlap_chars": 200,
+    "min_chunk_chars": 20
+  },
+  "retrieval": {
+    "default_top_k": 5,
+    "max_top_k": 20,
+    "candidates_per_retriever": 50,
+    "rrf_k": 60,
+    "vector_weight": 1.0,
+    "bm25_weight": 1.0,
+    "min_similarity": 0.55,
+    "min_bm25_score": 8.0,
+    "near_duplicate_similarity": 0.97,
+    "max_results_per_source": 2,
+    "identifier_match_bonus": 1.0
+  }
+}
